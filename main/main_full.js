@@ -267,7 +267,70 @@ Ext.override(Ext.menu.Item,
 */
 audiojs.events.ready(function() {audioList = audiojs.createAll(); audio = audioList[0];});
 
+function quickConfirm(message) {
+    return new Promise((resolve) => {
+        // 1. Create native browser dialog element
+        const dialog = document.createElement('dialog');
+        dialog.innerHTML = `
+            <p style="margin: 0 0 20px 0; font-family: sans-serif; font-size: 16px; color: #333;">${message}</p>
+            <div style="display: flex; justify-content: flex-end; gap: 10px;">
+                <button id="no" style="background: #dc3545; color: white; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-weight: bold;">Cancel</button>
+                <button id="yes" style="background: #28a745; color: white; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-weight: bold;">Confirm</button>
+            </div>
+        `;
+        
+        // 2. Clear default browser borders and center it
+        //dialog.style.cssText = "border: none; border-radius: 8px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);";
+        
+		dialog.style.cssText = `
+		    position: fixed;
+		    top: 30px;    /* Distance from the top edge */
+		    left: 40px;   /* Distance from the left edge */
+		    margin: 0;    /* Overrides the default browser center alignment */
+		    border: none;
+		    border-radius: 8px;
+		    padding: 20px;
+		    box-shadow: 0 4px 12px rgba(0,0,0,0.15);		    
+		`;        
+        document.body.appendChild(dialog);
+        dialog.showModal();
 
+        // 3. Handle button clicks and return true/false
+        dialog.querySelector('#no').onclick = () => { dialog.close(); resolve(false); };
+        dialog.querySelector('#yes').onclick = () => { dialog.close(); resolve(true); };
+        
+        // 4. Remove element from page after closing
+        dialog.onclose = () => dialog.remove();
+    });
+}
+
+async function handleListe() {
+	    var message = "Listening to the chapter?";
+	    if(audio && audio.playing)
+	    {
+	    	message = "Pause listening to the chapter?";
+		    vReadChapter(true);
+		    return;
+    	}
+	    	
+	    	
+ 		// A single line of code that pauses execution until clicked!
+    	const isOk = await quickConfirm(message);
+
+    	if (isOk) {
+        	vReadChapter(true);
+	    }	
+	    
+		/*	        	
+		const userConfirmed = confirm(message);
+
+		// Handle the user's choice
+		if (userConfirmed) {
+			vReadChapter(true);
+		}	      
+	      */	
+}
+	
 function vHideTabs(sMode)
 {
 		var cTabs = cMainLayout.getRegion('east').getTabs();
@@ -1204,11 +1267,14 @@ cBibleOrWordsButton = new Ext.Toolbar.Button({
       id: 'searchtextfield',
       name: 'searchword'
     });  
-
+  
+    
   cSearchText.on("specialkey", function(field, e)
   {
     e.preventDefault();
-    if (e.getKey() == e.ENTER) 
+        
+    if (e.getKey() == e.ENTER || e.getKey() == '13' || e.getKey() == 'Enter') 
+    //if (e.getKey() == e.ENTER) 
     {
 	  if(e.shiftKey)
 	  	vSearchMap();
@@ -1389,11 +1455,23 @@ cMainToolBar.add({
 	        		id: 'searchTypeMenu',
 	        		items: cSearchBibleMenuItem })
        	 			}        		
+       	 			
         		]
    			})  // assign menu by instance
         }, '-');    
         
-cMainToolBar.add(cBibleOrWordsButton,'-',
+cMainToolBar.add(
+    {
+      handler: function(){ vShowTopics(); },
+      id: 'topics',
+      icon: sImagePath + 'hash.png',
+      cls: 'x-btn-text-icon save',
+      //text: '<b>Topics</b>',
+      tooltip: 'Browse the <b>Topics</b>'
+    },
+    '-');
+        
+cMainToolBar.add( //cBibleOrWordsButton,'-',
     {
       handler: function(){ 
 	    if(audio && audio.playing)	
@@ -1410,7 +1488,9 @@ cMainToolBar.add(cBibleOrWordsButton,'-',
       tooltip: 'Select a <b>Book and a chapter</b>'
     },
     {
-      handler: function(){vReadChapter(true);},
+      handler: function(){
+		handleListe();	      
+	  },
       id: 'readChapter',
       icon: sImagePath + 'play_red.png',
       cls: 'x-btn-text-icon save',
@@ -1424,7 +1504,8 @@ cMainToolBar.add(cBibleOrWordsButton,'-',
       id: 'prevchapter',
       icon: sImagePath + 'back-arrow.png',
       cls: 'x-btn-text-icon save',
-      text:bGlobalLabel?'Prev':'',
+      //text:bGlobalLabel?'Prev':'',
+      text:'Prev',
       //cls: 'x-btn-icon',
       tooltip: '<b>Previous</b> chapter'
     },    
@@ -1433,7 +1514,7 @@ cMainToolBar.add(cBibleOrWordsButton,'-',
       id: 'nextchapter',
       icon: sImagePath + 'forward.png',
       cls: 'x-btn-text-icon save',
-      //text:bGlobalLabel?'Next':'',		 
+      //text:bGlobalLabel?'Next':'',
       text:'Next',
       //cls: 'x-btn-icon',
       tooltip: '<b>Next</b> chapter'
@@ -1886,6 +1967,7 @@ cMainToolBar.add('->',
   cSearchEastCenterPanel = new Ext.ContentPanel('mainSearchEastCenter', {title:"<img src=" + sImagePath + 'book2.png' + "> " + '<b>Dictionary</b>', fitToFrame: true, fitContainer: true, autoCreate: {tag: 'iframe', src: ''}}); 
   cOtherEastCenterPanel = new Ext.ContentPanel('mainOtherEastCenter', {title:"<img src=" + sImagePath + 'word.png' + "> " + '<b>Word</b>', fitToFrame: true, fitContainer: true, autoCreate: {tag: 'iframe', src: ''}}); 
   cStrongEastCenterPanel = new Ext.ContentPanel('mainStrongEastCenter', {title:"<img src=" + sImagePath + 'numbered-list.png' + "> " + '<b>Strongs</b>', fitToFrame: true, fitContainer: true, autoCreate: {tag: 'iframe', src: ''}}); 
+  cSourceEastCenterPanel = new Ext.ContentPanel('mainSourceEastCenter', {title:"<img src=" + sImagePath + 'text-file.png' + "> " + '<b>Source</b>', fitToFrame: true, fitContainer: true, autoCreate: {tag: 'iframe', src: ''}}); 
 
           
   cCenterPanel = new Ext.ContentPanel('mainCenter', {title:'<b>NET</b>', fitToFrame: true, fitContainer: true, autoCreate: {tag: 'iframe', src: ''}});   
@@ -1909,8 +1991,9 @@ cMainToolBar.add('->',
   cMainLayout.add('east', cSearchEastCenterPanel);
   cMainLayout.add('east', cOtherEastCenterPanel);
   cMainLayout.add('east', cStrongEastCenterPanel);
+  cMainLayout.add('east', cSourceEastCenterPanel);
   
-  cMainLayout.endUpdate();                  
+  cMainLayout.endUpdate(); vWatchFrames(); vHideSourceTab();                  
     
 
    cMainLayout.getRegion('east').resizeTo(iSideWidth);
@@ -3955,3 +4038,350 @@ eventer(messageEvent,function(event)
 
 
 
+/* ---------- Topics popup: button in the toolbar, list with a filter ---------- */
+var caTopics = null;
+var cTopicsOverlay = null;
+var cTopicsList = null;
+var cTopicsFilter = null;
+var caTopicsShown = [];
+var iTopicsIndex = -1;
+
+function vTopicsEscape(sText)
+{
+	return String(sText == null ? '' : sText).replace(/[&<>"']/g, function(c){
+		return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+	});
+}
+
+function vTopicsStyles()
+{
+	if(document.getElementById('topics-style'))
+		return;
+	var cStyle = document.createElement('style');
+	cStyle.id = 'topics-style';
+	cStyle.textContent = [
+		'.topics-overlay{position:fixed;top:0;right:0;bottom:0;left:0;z-index:100000;display:none;background:rgba(0,0,0,.68);}',
+		'.topics-overlay.open{display:block;}',
+		'.topics-box{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:560px;max-width:92vw;height:80vh;display:flex;flex-direction:column;background:#1b1b16;color:#ece8df;border:1px solid #3b3a31;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.7);font-family:verdana,sans-serif;overflow:hidden;color-scheme:dark;}',
+		'.topics-head{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-bottom:1px solid #3b3a31;font-size:15px;font-weight:bold;color:#f0e4d4;}',
+		'.topics-close{border:0;background:transparent;font-size:24px;line-height:1;cursor:pointer;color:#c9c3b7;}',
+		'.topics-close:hover{color:#fff;}',
+		'.topics-filter{margin:10px 14px;padding:8px 10px;font-size:14px;background:#26261f;color:#ece8df;border:1px solid #4d4c40;border-radius:6px;width:calc(100% - 28px);box-sizing:border-box;}',
+		'.topics-filter::placeholder{color:#8d877b;}',
+		'.topics-filter:focus{outline:2px solid #c98a4b;outline-offset:0;}',
+		'.topics-list{flex:1;overflow:auto;padding:0 6px 10px;}',
+		'.topics-item{display:flex;justify-content:space-between;gap:12px;padding:8px 10px;border-radius:6px;cursor:pointer;font-size:13px;}',
+		'.topics-item:hover,.topics-item.active{background:#2f2a21;}',
+		'.topics-item .count{color:#9e988c;white-space:nowrap;}',
+		'.topics-empty{padding:14px;color:#9e988c;font-size:13px;}'
+	].join('\n');
+	document.head.appendChild(cStyle);
+}
+
+function vTopicsLoad(vCallback)
+{
+	if(caTopics)
+	{
+		vCallback();
+		return;
+	}
+	var cScript = document.createElement('script');
+	cScript.src = '../topics/topics.js';
+	cScript.onload = function()
+	{
+		caTopics = (typeof caTopicList !== 'undefined') ? caTopicList : [];
+		vCallback();
+	};
+	cScript.onerror = function()
+	{
+		caTopics = [];
+		vCallback();
+	};
+	document.head.appendChild(cScript);
+}
+
+function vShowTopics()
+{
+	vTopicsStyles();
+	vTopicsLoad(vTopicsBuild);
+}
+
+function vTopicsBuild()
+{
+	if(cTopicsOverlay && cTopicsOverlay.parentNode)
+		cTopicsOverlay.parentNode.removeChild(cTopicsOverlay);
+
+	var cOverlay = document.createElement('div');
+	cOverlay.className = 'topics-overlay open';
+	cOverlay.innerHTML =
+		'<div class="topics-box" role="dialog" aria-modal="true">'
+		+ '<div class="topics-head"><span>Topics</span>'
+		+ '<button class="topics-close" type="button" aria-label="Close">&times;</button></div>'
+		+ '<input class="topics-filter" type="text" placeholder="Filter topics">'
+		+ '<div class="topics-list"></div>'
+		+ '</div>';
+	document.body.appendChild(cOverlay);
+
+	cTopicsOverlay = cOverlay;
+	cTopicsFilter = cOverlay.querySelector('.topics-filter');
+	cTopicsList = cOverlay.querySelector('.topics-list');
+	cOverlay.querySelector('.topics-close').onclick = vCloseTopics;
+	// The box stays open until a topic is chosen or the close button is used.
+	cOverlay.addEventListener('click', function(e){ if(e.target === cOverlay) cTopicsFilter.focus(); });
+	cOverlay.addEventListener('keydown', function(e){
+		if(e.key === 'Escape'){ e.preventDefault(); cTopicsFilter.focus(); }
+		else if(e.key === 'ArrowDown'){ e.preventDefault(); vTopicsMove(1); }
+		else if(e.key === 'ArrowUp'){ e.preventDefault(); vTopicsMove(-1); }
+		else if(e.key === 'Enter'){ e.preventDefault(); vTopicsOpenSelected(); }
+	});
+	cTopicsFilter.addEventListener('input', vTopicsFill);
+	vTopicsFill();
+	cTopicsFilter.focus();
+}
+
+function vTopicsFill()
+{
+	iTopicsIndex = -1;
+	caTopicsShown = [];
+	if(!caTopics || !caTopics.length)
+	{
+		cTopicsList.innerHTML = '<div class="topics-empty">No topic list found. Build the pages first: '
+			+ 'build_html.py writes topics.js into site/topics.</div>';
+		return;
+	}
+	var sFilter = (cTopicsFilter.value || '').toLowerCase().replace(/^\s+|\s+$/g, '');
+	for(var i = 0; i < caTopics.length; i++)
+	{
+		var cTopic = caTopics[i];
+		if(sFilter && cTopic.name.toLowerCase().indexOf(sFilter) === -1 && cTopic.slug.indexOf(sFilter) === -1)
+			continue;
+		caTopicsShown.push(cTopic);
+	}
+	if(!caTopicsShown.length)
+	{
+		cTopicsList.innerHTML = '<div class="topics-empty">No topic matches that text.</div>';
+		return;
+	}
+
+	var sHtml = '';
+	for(var j = 0; j < caTopicsShown.length; j++)
+	{
+		var cEach = caTopicsShown[j];
+		sHtml += '<div class="topics-item" data-slug="' + vTopicsEscape(cEach.slug) + '">'
+			+ '<span>' + vTopicsEscape(cEach.name) + '</span>'
+			+ '<span class="count">' + cEach.articles + ' article' + (cEach.articles === 1 ? '' : 's') + '</span>'
+			+ '</div>';
+	}
+	cTopicsList.innerHTML = sHtml;
+
+	var caItems = cTopicsList.querySelectorAll('.topics-item');
+	for(var k = 0; k < caItems.length; k++)
+	{
+		caItems[k].onclick = (function(sSlug){
+			return function(){ vTopicsOpen(sSlug); };
+		})(caItems[k].getAttribute('data-slug'));
+	}
+}
+
+function vTopicsMove(iDelta)
+{
+	if(!caTopicsShown.length)
+		return;
+	iTopicsIndex += iDelta;
+	if(iTopicsIndex < 0)
+		iTopicsIndex = 0;
+	if(iTopicsIndex > caTopicsShown.length - 1)
+		iTopicsIndex = caTopicsShown.length - 1;
+	var caItems = cTopicsList.querySelectorAll('.topics-item');
+	for(var i = 0; i < caItems.length; i++)
+	{
+		if(i === iTopicsIndex)
+		{
+			caItems[i].className = 'topics-item active';
+			caItems[i].scrollIntoView({block: 'nearest'});
+		}
+		else
+			caItems[i].className = 'topics-item';
+	}
+}
+
+function vTopicsOpenSelected()
+{
+	if(iTopicsIndex >= 0 && iTopicsIndex < caTopicsShown.length)
+		vTopicsOpen(caTopicsShown[iTopicsIndex].slug);
+}
+
+function vTopicsName(sSlug)
+{
+	if(!caTopics)
+		return sSlug;
+	for(var i = 0; i < caTopics.length; i++)
+	{
+		if(caTopics[i].slug === sSlug)
+			return caTopics[i].name;
+	}
+	return sSlug;
+}
+
+function vTopicsOpen(sSlug)
+{
+	var sName = vTopicsName(sSlug);
+	vCloseTopics();
+
+	var cFrame = document.getElementById('mainCenter');
+	if(!cFrame)
+	{
+		window.open('../topics/' + sSlug + '.html', '_blank');
+		return;
+	}
+	if(audio && audio.playing)
+	{
+		audio.pause();
+		cWestInnerLayout.getRegion('south').hide();
+	}
+	sMode = '';
+	cFrame.src = '../topics/' + sSlug + '.html';
+	sOldCenterFileName = cFrame.src;
+	bShowBible = false;
+	if(cCenterPanel)
+		cCenterPanel.setTitle('<b>Topic</b> - <font size=4>' + vTopicsEscape(sName) + '</font>');
+}
+
+function vCloseTopics()
+{
+	if(cTopicsOverlay && cTopicsOverlay.parentNode)
+		cTopicsOverlay.parentNode.removeChild(cTopicsOverlay);
+	cTopicsOverlay = null;
+	cTopicsList = null;
+	cTopicsFilter = null;
+	iTopicsIndex = -1;
+}
+
+
+/* ---------- Hide the empty bar at the top of a frame ---------- */
+function vFrameBgStyle()
+{
+	if (document.getElementById('frame-bg-style'))
+		return;
+	var cStyle = document.createElement('style');
+	cStyle.id = 'frame-bg-style';
+	cStyle.textContent = 'iframe{background-color:#000;}'
+		+ '.x-layout-panel,.x-layout-panel-body,.x-layout-container{background-color:#4f4f4f !important;}'
+		+ '#mainWest{top:22px !important;height:calc(100% - 22px) !important;}';
+	document.head.appendChild(cStyle);
+}
+
+function vFixFrameTop()
+{
+	try
+	{
+		var cDoc = this.contentDocument;
+		if (!cDoc || !cDoc.body || !cDoc.documentElement)
+			return;
+		if (cDoc.getElementById('frame-top-fix'))
+			return;
+		var sBg = cDoc.defaultView.getComputedStyle(cDoc.body).backgroundColor;
+		if (!sBg || sBg === 'rgba(0, 0, 0, 0)' || sBg === 'transparent')
+			return;
+		var cStyle = cDoc.createElement('style');
+		cStyle.id = 'frame-top-fix';
+		cStyle.textContent = 'html{background-color:' + sBg + ' !important;}';
+		cDoc.documentElement.appendChild(cStyle);
+	}
+	catch (e) {}
+}
+
+function vWatchFrames()
+{
+	vFrameBgStyle();
+	var caFrames = document.getElementsByTagName('iframe');
+	for (var i = 0; i < caFrames.length; i++)
+	{
+		if (!caFrames[i].getAttribute('data-top-fix'))
+		{
+			caFrames[i].setAttribute('data-top-fix', '1');
+			caFrames[i].addEventListener('load', vFixFrameTop);
+		}
+		vFixFrameTop.call(caFrames[i]);
+	}
+}
+
+var iFrameWatch = 0;
+function vWatchFramesLoop()
+{
+	vWatchFrames();
+	iFrameWatch++;
+	if (iFrameWatch < 240)
+		setTimeout(vWatchFramesLoop, 500);
+}
+
+if (window.addEventListener)
+	window.addEventListener('load', function () { setTimeout(vWatchFramesLoop, 200); });
+
+
+/* ---------- Source article in the right panel ---------- */
+var bSourceTabShown = false;
+
+function vFindTab(cTabs, sId)
+{
+	for (var i = 0; i < cTabs.getCount(); i++)
+	{
+		var cTab = cTabs.getTab(i);
+		if (cTab && cTab.id == sId)
+			return cTab;
+	}
+	return null;
+}
+
+function vHideSourceTab()
+{
+	try
+	{
+		if (bSourceTabShown)
+			return;
+		var cTabs = cMainLayout.getRegion('east').getTabs();
+		if (cTabs)
+			cTabs.hideTab('mainSourceEastCenter');
+	}
+	catch (e) {}
+}
+
+function vShowSource(sId, sTitle)
+{
+	var cFrame = document.getElementById('mainSourceEastCenter');
+	if (!cFrame)
+		return;
+	var cTabs = cMainLayout.getRegion('east').getTabs();
+	bSourceTabShown = true;
+	try { cMainLayout.getRegion('east').expand(); } catch (e) {}
+	try { cTabs.unhideTab('mainSourceEastCenter'); } catch (e) {}
+	cFrame.src = '../topics/source.html?id=' + encodeURIComponent(sId);
+	var cTab = vFindTab(cTabs, 'mainSourceEastCenter');
+	if (cTab)
+	{
+		cTab.setText("<img src=" + sImagePath + 'text-file.png' + "> " + '<b>Source</b>'
+			+ (sTitle ? ' - <font size=2>' + vTopicsEscape(sTitle) + '</font>' : ''));
+		cTab.activate();
+	}
+}
+
+function vSourceMessage(event)
+{
+	var sData = event.data;
+	if (typeof sData !== 'string' || sData.indexOf('vSource:') !== 0)
+		return;
+	var sBody = sData.substring(8);
+	var iSplit = sBody.indexOf('|');
+	var sId = iSplit === -1 ? sBody : sBody.substring(0, iSplit);
+	var sTitle = iSplit === -1 ? '' : sBody.substring(iSplit + 1);
+	sTitle = sTitle.replace(/^Source:\s*/i, '');
+	if (sId)
+		vShowSource(sId, sTitle);
+	if (event.source && event.source.postMessage)
+	{
+		try { event.source.postMessage('vSourceOk', '*'); } catch (e) {}
+	}
+}
+
+if (window.addEventListener)
+	window.addEventListener('message', vSourceMessage);
