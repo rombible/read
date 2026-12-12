@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing and Temptation</title>
+<meta name="description" content="A test is not the same as a sin. The Greek word pictures a puncture made to prove the quality of a thing, and James tells the reader to count that pressure as joy. God sets the limit on every trial and supplies the strength to stand inside it. Desire is the hook that turns a test into sin, so the wo">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Testing and Temptation</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Testing and Temptation</h1>
+    <p class="lead">A test is not the same as a sin. The Greek word pictures a puncture made to prove the quality of a thing, and James tells the reader to count that pressure as joy. God sets the limit on every trial and supplies the strength to stand inside it. Desire is the hook that turns a test into sin, so the work is to watch the want. The study ends with a tested faith that shows itself in love, justice and honesty.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A test, not a sin</h2></div><div class="section-body"><p>The word for temptation comes from peira, which means to puncture a thing to prove its quality. A test is not the same as the wound that sin leaves <sup class="cite"><a href="#source-dialog" data-cite="2007-03-08-corinthians-10-13-puncture-wounds" title="Source: Puncture Wounds">1</a></sup>. James tells his readers to count trials as joy, because the proving of faith produces patience <sup class="cite"><a href="#source-dialog" data-cite="2004-11-11-james-1-2-joy-4" title="Source: Joy">2</a></sup>. He calls the trials various, and the Greek word poikilos describes many colours, so no single shape of trouble is in view <sup class="cite"><a href="#source-dialog" data-cite="2012-08-13-1-peter-1-6-the-spice-of-life" title="Source: The Spice of Life">3</a></sup>.</p><figure class="pullquote"><blockquote>It comes from a root word (peira) that means, “to puncture or perforate for the purpose of testing quality.” Temptation is not the bloody gash of sin.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2007-03-08-corinthians-10-13-puncture-wounds">Puncture Wounds</a> <span class="refnum">[1]</span></figcaption></figure><p>James adds that endurance has a goal: a person who lacks nothing <sup class="cite"><a href="#source-dialog" data-cite="2007-03-04-james-1-3-4-much-prayer-about-nothing" title="Source: Much Prayer About Nothing">4</a></sup>. The old word for testing also names a watchtower, which is a place to see the attack before it lands <sup class="cite"><a href="#source-dialog" data-cite="2008-10-05-isaiah-32-14-whos-looking-out-for-you" title="Source: Who’s Looking Out For You">5</a></sup>. Joy in this sense is not a happy feeling. It is the choice to look at the trial as a chance to prove faith <sup class="cite"><a href="#source-dialog" data-cite="2019-06-10-james-1-2-joyful-joyful-we-adore-thee-2-2" title="Source: Joyful, Joyful, We Adore Thee (2)">6</a></sup>. Learning to swim felt unnatural at first, and patience grows the same way <sup class="cite"><a href="#source-dialog" data-cite="2007-10-08-james-1-2-learning-to-swim" title="Source: Learning to Swim">7</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The way through</h2></div><div class="section-body"><p>Paul promises that no test is beyond human strength, because God limits the weight and keeps faith with the one who is tried <sup class="cite"><a href="#source-dialog" data-cite="2007-03-10-corinthians-10-13-in-over-your-head" title="Source: In Over Your Head">8</a></sup>. The way out is often misread as a trapdoor. Paul says God gives the strength to carry the load, not a trick to avoid it <sup class="cite"><a href="#source-dialog" data-cite="2013-09-15-1-corinthians-10-13-the-houdini-god" title="Source: The Houdini God">9</a></sup>. Perseverance means staying where you were put, and the Hebrew picture is a person who refuses to give up ground <sup class="cite"><a href="#source-dialog" data-cite="2012-03-19-romans-5-3-staying-put" title="Source: Staying Put">10</a></sup>.</p><figure class="pullquote"><blockquote>We think that God is going to show us how to escape from our temptations.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2013-09-15-1-corinthians-10-13-the-houdini-god">The Houdini God</a> <span class="refnum">[9]</span></figcaption></figure><p>Planning still has a place. Paul tells the Romans to make no provision for the flesh, which is a deliberate plan to keep the occasion of sin out of reach <sup class="cite"><a href="#source-dialog" data-cite="2006-09-07-romans-13-14-planning-ahead" title="Source: Planning Ahead">11</a></sup>. The same advice fits a modern diary. Temptation grows in the space called anticipation, so the wise person closes that space before the day begins <sup class="cite"><a href="#source-dialog" data-cite="2006-09-07-romans-13-14-planning-ahead" title="Source: Planning Ahead">11</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Desire is the hook</h2></div><div class="section-body"><p>James traces the path from want to death. Each person is pulled away by his own desire, and the Greek verb pictures bait on a hook <sup class="cite"><a href="#source-dialog" data-cite="2016-04-24-james-1-14-15-did-you-pass" title="Source: Did You Pass?">12</a></sup>. Desire conceives, then gives birth to sin, and sin grows into death <sup class="cite"><a href="#source-dialog" data-cite="2016-04-24-james-1-14-15-did-you-pass" title="Source: Did You Pass?">12</a></sup>. David says he kept himself from his own iniquity, which is harder than fighting an enemy outside <sup class="cite"><a href="#source-dialog" data-cite="2015-12-25-psalm-18-23-the-beast-within" title="Source: The Beast Within">13</a></sup>. The tongue is the small member that starts many of these fires <sup class="cite"><a href="#source-dialog" data-cite="2004-09-03-james-1-26-bridle" title="Source: Bridle">14</a></sup>. A person can claim to know God and deny him by his conduct <sup class="cite"><a href="#source-dialog" data-cite="2008-07-06-titus-1-16-qualitative-conditions" title="Source: Qualitative Conditions">15</a></sup>. Jesus answers Peter with a command to get behind him, because a mind set on human comfort becomes an adversary <sup class="cite"><a href="#source-dialog" data-cite="2004-11-05-mark-8-33-get-behind" title="Source: Get behind">16</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Do not test God</h2></div><div class="section-body"><p>The direction of the test matters. Israel tested God at Massah, and the command remembers that failure <sup class="cite"><a href="#source-dialog" data-cite="2010-07-20-deuteronomy-6-16-and-9-22-history-lesson" title="Source: History Lesson">17</a></sup>. Jesus was led by the Spirit into the wilderness to be tested, and the account assumes a world of honour and shame that readers must learn <sup class="cite"><a href="#source-dialog" data-cite="2007-09-09-matthew-4-1-court-of-appeals" title="Source: Court of Appeals">18</a></sup>. Abraham was tested with the one thing he could not replace, and the test reached past the habit of obedience <sup class="cite"><a href="#source-dialog" data-cite="2007-07-12-genesis-22-12-a-man-of-principle-2" title="Source: A Man Of Principle (2)">19</a></sup>. The disciple prays to be led away from the test, not into it <sup class="cite"><a href="#source-dialog" data-cite="2009-03-04-matthew-6-13-street-signs" title="Source: Street Signs">20</a></sup>. The second half of that prayer asks for deliverance from evil, which is a request for God to go to war <sup class="cite"><a href="#source-dialog" data-cite="2014-03-30-matthew-6-13-the-god-of-war-rewind" title="Source: The God of War (Rewind)">21</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>One who knows our weakness</h2></div><div class="section-body"><p>The high priest of the new covenant was tested in every way and did not sin <sup class="cite"><a href="#source-dialog" data-cite="2009-11-20-hebrews-4-15-nails" title="Source: Nails">22</a></sup>. The word for sympathy is stronger than pity. It means that he feels the weakness from inside <sup class="cite"><a href="#source-dialog" data-cite="2017-11-22-hebrews-4-15-is-that-all" title="Source: Is That All?">23</a></sup>. Hebrews adds that he suffered when he was tested, so he can help those who are tested <sup class="cite"><a href="#source-dialog" data-cite="2018-07-01-hebrews-2-18-davids-letter-to-the-hebrews" title="Source: David’s Letter to the Hebrews">24</a></sup>. Death itself is the last enemy, and a dying friend can show what it means to be baptized into it <sup class="cite"><a href="#source-dialog" data-cite="2014-12-20-i-corinthians-15-55-baptized" title="Source: Baptized">25</a></sup>. The roll of faith in Hebrews 11 is a list of tested people, not of untroubled ones <sup class="cite"><a href="#source-dialog" data-cite="2015-04-04-hebrew-11-32-the-view-from-35000-feet" title="Source: The View from 35,000 Feet">26</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Prove what is good</h2></div><div class="section-body"><p>Testing also belongs to discernment. David asks God to examine his heart, and the psalm knows that a test cannot fully read a person <sup class="cite"><a href="#source-dialog" data-cite="2018-11-09-psalm-26-2-definitively-mistaken" title="Source: Definitively Mistaken">27</a></sup>. Paul tells the church to renew the mind so that it can prove the will of God <sup class="cite"><a href="#source-dialog" data-cite="2008-08-23-romans-12-2-tested" title="Source: Tested">28</a></sup>. The same verb carries both testing and discerning, which is why the renewal has a goal <sup class="cite"><a href="#source-dialog" data-cite="2013-06-21-romans-12-2-the-logic-of-discovery" title="Source: The Logic of Discovery">29</a></sup>. The prayer of Philippians asks for a tested sense of the difference between good and bad <sup class="cite"><a href="#source-dialog" data-cite="2005-02-27-philippians-1-10-excellent" title="Source: Excellent">30</a></sup>. John tells the church to test the spirits, because many false teachers have gone out <sup class="cite"><a href="#source-dialog" data-cite="2011-04-25-1-john-4-1-the-great-deceiver" title="Source: The Great Deceiver">31</a></sup>. Paul adds a short rule: examine everything and hold on to what is good <sup class="cite"><a href="#source-dialog" data-cite="2013-02-13-1-thessalonians-5-21-15273-2" title="Source: Spiritual Forensics">32</a></sup>. Some questions stay closed, and even the Son does not know the day <sup class="cite"><a href="#source-dialog" data-cite="2011-11-26-matthew-24-36-the-final-days" title="Source: The Final Days">33</a></sup>. God keeps his glory for himself, so no image and no nation takes his place <sup class="cite"><a href="#source-dialog" data-cite="2014-08-31-isaiah-42-8-the-test-of-glory" title="Source: The Test of Glory">34</a></sup>. A seer pays for his sight with trouble <sup class="cite"><a href="#source-dialog" data-cite="2011-08-09-2-samuel-24-11-window-shopping" title="Source: Window Shopping">35</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>Where the test lands</h2></div><div class="section-body"><p>Jesus gives the church one public test: love among his followers <sup class="cite"><a href="#source-dialog" data-cite="2016-10-02-john-13-35-the-test" title="Source: The Test">36</a></sup>. Jeremiah says that to know God is to plead the cause of the poor <sup class="cite"><a href="#source-dialog" data-cite="2017-03-28-jeremiah-22-16-the-litmus-test" title="Source: The Litmus Test">37</a></sup>. A sermon passes its test when it can be turned into prayer <sup class="cite"><a href="#source-dialog" data-cite="2015-04-29-matthew-5-2-delivery-test" title="Source: Delivery Test">38</a></sup>. A community passes when it carries a member through a hard year <sup class="cite"><a href="#source-dialog" data-cite="2014-09-10-amazing-for-amanda" title="Source: AMAZING! for Amanda">39</a></sup>. Teachers who say one thing and do another fail the test that matters <sup class="cite"><a href="#source-dialog" data-cite="2014-02-10-matthew-23-2-3-material-witness" title="Source: Material Witness">40</a></sup>. The transfer out of darkness is the ground of the whole walk <sup class="cite"><a href="#source-dialog" data-cite="2003-02-10-colossians-1-13-transferred" title="Source: Transferred">41</a></sup>. God is at home even in a dry place, so the desert is not a sign that he left <sup class="cite"><a href="#source-dialog" data-cite="2005-08-24-psalm-9-11-god-at-home" title="Source: God at Home">42</a></sup>. The sheep know the voice that calls them by name <sup class="cite"><a href="#source-dialog" data-cite="2007-03-19-john-10-3-divine-audiology" title="Source: Divine Audiology">43</a></sup>. A step ordered by the Lord can still include a fall <sup class="cite"><a href="#source-dialog" data-cite="2010-10-27-psalm-37-23-no-one-in-particular" title="Source: No One In Particular?">44</a></sup>. Slander was the weapon at the trial of Jesus, and it still wounds the innocent <sup class="cite"><a href="#source-dialog" data-cite="2004-12-24-leviticus-19-16-slanderer" title="Source: Slanderer">45</a></sup>. Ask for a tested heart, then let the test show in how you treat the person beside you.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

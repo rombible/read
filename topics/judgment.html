@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judgment</title>
+<meta name="description" content="Judgment is the act by which God decides what is right and puts the wrong aside. The Bible holds wrath and mercy in one hand, so correction is a form of care. Shame falls on the guilty, yet those who wait on the Lord are promised they will not be put to shame. Human judging has a narrow place, insid">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Judgment</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Judgment</h1>
+    <p class="lead">Judgment is the act by which God decides what is right and puts the wrong aside. The Bible holds wrath and mercy in one hand, so correction is a form of care. Shame falls on the guilty, yet those who wait on the Lord are promised they will not be put to shame. Human judging has a narrow place, inside the community and with care. The final account belongs to God, and it turns the believer toward a steady, teachable life.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>What judgment means</h2></div><div class="section-body"><p>Judgment is the act by which God decides what is right and sets the wrong aside. The Hebrew word mishpat covers the decision and the way it is carried out, so a fair verdict must also produce a fair result <sup class="cite"><a href="#source-dialog" data-cite="2011-08-20-genesis-18-25-who-will-judge" title="Source: Who Will Judge?">1</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2007-05-06-deuteronomy-1-17-alien-justic" title="Source: Alien Justice">2</a></sup>. Abraham builds his appeal on that single point, and the text lets him ask whether the Judge of all the earth will do right <sup class="cite"><a href="#source-dialog" data-cite="2011-08-20-genesis-18-25-who-will-judge" title="Source: Who Will Judge?">1</a></sup>.</p><p>People often picture judgment as fire from heaven, but Jeremiah asks for something else. He pleads for correction with judgment and not with anger, because mercy is the ground of his plea <sup class="cite"><a href="#source-dialog" data-cite="2005-02-18-jeremiah-10-24-judgment" title="Source: Judgment">3</a></sup>. Habakkuk prays in the same way: in wrath, remember mercy <sup class="cite"><a href="#source-dialog" data-cite="2010-10-21-habakkuk-3-2-the-righteous-judge" title="Source: The Righteous Judge">4</a></sup>. The God who judges is also the God who calls himself gracious and slow to anger <sup class="cite"><a href="#source-dialog" data-cite="2017-09-27-exodus-34-6-give-and-it-shall-be-given" title="Source: Give and It Shall Be Given">5</a></sup>.</p><figure class="pullquote"><blockquote>But he knows that God is merciful and it is on the basis of mercy that he desires correction.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-02-18-jeremiah-10-24-judgment">Judgment</a> <span class="refnum">[3]</span></figcaption></figure><p>The New Testament keeps that tension. Paul says the righteousness of God is being revealed now, from faith to faith, and not only at the end of the age <sup class="cite"><a href="#source-dialog" data-cite="2014-09-22-habakkuk-2-4-pulling-back-the-covers-2" title="Source: Pulling Back the Covers">6</a></sup>. Judgment begins as light on a life that is already being read.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Wrath, shame and the ground</h2></div><div class="section-body"><p>Wrath is not a figure of speech in these articles. The Hebrew ḥēmâ can name the heat of a fever or the heat of anger, and the psalmist feels it rest on him <sup class="cite"><a href="#source-dialog" data-cite="2021-09-20-psalm-88-7-under-his-thumb" title="Source: Under His Thumb">7</a></sup>. Lamentations calls the same weight a rod that drives a man into darkness <sup class="cite"><a href="#source-dialog" data-cite="2013-08-26-lamentations-3-1-2-divine-affliction" title="Source: Divine Affliction">8</a></sup>. A stubborn heart stores wrath the way a bank holds deposits <sup class="cite"><a href="#source-dialog" data-cite="2007-06-26-romans-2-5-piggy-bank" title="Source: Piggy Bank">9</a></sup>.</p><p>Judgment also falls on the ground. When Amos hears the lion roar, the pastures mourn, because people and land share one life <sup class="cite"><a href="#source-dialog" data-cite="2008-11-02-amos-1-2-the-sky-is-crying" title="Source: The Sky Is Crying">10</a></sup>. The plagues on Egypt worked the same way, turning the water of a foreign god into blood <sup class="cite"><a href="#source-dialog" data-cite="2006-02-16-psalm-102-1-blood-bath" title="Source: Blood Bath">11</a></sup>.</p><p>Shame is judgment seen from inside. Nahum strips Nineveh in public and ties that shame to God&#x27;s rule over human deceit <sup class="cite"><a href="#source-dialog" data-cite="2006-07-17-nahum-3-5-political-prostitution" title="Source: Political Prostitution">12</a></sup>. David answers with a promise: those who wait on the Lord will not be ashamed <sup class="cite"><a href="#source-dialog" data-cite="2007-11-22-psalm-25-3-judgment-call" title="Source: Judgment Call">13</a></sup>. Micah bears the indignation and waits for God to plead his case, because resistance is useless once guilt is admitted <sup class="cite"><a href="#source-dialog" data-cite="2008-04-09-micah-7-9-the-god-of-justice-4" title="Source: The God of Justice (4)">14</a></sup>.</p><p>Jonah knew this about God, and it is why he ran. His name means dove, the sign of peace, and he feared that Nineveh would repent and be forgiven <sup class="cite"><a href="#source-dialog" data-cite="2012-12-01-jonah-1-1-14778-2" title="Source: A Peaceful Demonstration">15</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Who may judge</h2></div><div class="section-body"><p>Paul draws a line around human judgment. He tells the Corinthians to judge those inside the community and to leave outsiders to God <sup class="cite"><a href="#source-dialog" data-cite="2013-04-26-1-corinthians-5-12-13-cultural-no-nos" title="Source: Cultural No-No’s">16</a></sup>. Teachers carry more weight, not less, because James says they will face a stricter judgment <sup class="cite"><a href="#source-dialog" data-cite="2022-04-25-james-3-1-the-edge-of-belief" title="Source: The Edge of Belief">17</a></sup>.</p><p>Jesus shows how quickly a verdict goes wrong. Simon decided that a prophet would know what kind of woman touched him, and he read the whole scene backwards <sup class="cite"><a href="#source-dialog" data-cite="2012-01-10-luke-7-39-wrapping-paper" title="Source: Wrapping Paper">18</a></sup>. The tax collector in the next story asks for mercy instead of offering a verdict <sup class="cite"><a href="#source-dialog" data-cite="2015-10-22-luke-18-13-im-tore-down" title="Source: I’m Tore Down">19</a></sup>. Anger works the same way, since rage and guilt feed each other and love is the better road <sup class="cite"><a href="#source-dialog" data-cite="2009-02-01-anger-a-chapter-from-mind-fields" title="Source: Anger – a chapter from “Mind Fields”">20</a></sup>.</p><p>The Bible holds one standard for every wrong. Lying, theft and abuse of power stand under the same condemnation as any other sin <sup class="cite"><a href="#source-dialog" data-cite="2009-06-25-homosexuality-dealing-with-the-text" title="Source: Homosexuality: Dealing with the Text">21</a></sup>.</p><p>Israel asked for a king to judge them like the other nations, and the Hebrew verb is shapat, the same verb used of the judges <sup class="cite"><a href="#source-dialog" data-cite="2017-05-02-1-samuel-8-5-a-curious-case-of-coronation" title="Source: A Curious Case of Coronation">22</a></sup>. Ruth opens in the days when the judges governed, when the land went hungry <sup class="cite"><a href="#source-dialog" data-cite="2018-03-15-ruth-1-1-the-ides-have-it" title="Source: The Ides Have It">23</a></sup>. Power without a just judge becomes the will to dominate.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The day of account</h2></div><div class="section-body"><p>Paul says that every believer will stand before the judgment seat of Christ and answer for deeds done in the body <sup class="cite"><a href="#source-dialog" data-cite="2015-07-05-2-corinthians-5-10-ignoring-the-truth" title="Source: Ignoring the Truth">24</a></sup>. Obadiah states the rule as a mirror: as you have done, it will be done to you <sup class="cite"><a href="#source-dialog" data-cite="2020-10-22-matthew-18-23-the-great-debt-rewind" title="Source: The Great Debt (Rewind)">25</a></sup>.</p><p>God&#x27;s motive in that day is his own name. Ezekiel says he acts for the sake of his holy name, which Israel profaned among the nations <sup class="cite"><a href="#source-dialog" data-cite="2014-12-13-ezekiel-36-22-judgment-day-2" title="Source: Judgment Day">26</a></sup>. Vengeance belongs to him alone, and Hebrews quotes the claim that he will repay <sup class="cite"><a href="#source-dialog" data-cite="2020-01-24-hebrews-10-30-the-last-word-2" title="Source: The Last Word">27</a></sup>.</p><p>Some orders in the Old Testament trouble the reader, such as the command to destroy Amalek completely <sup class="cite"><a href="#source-dialog" data-cite="2012-06-07-1-samuel-15-2-3-god-of-vengeance" title="Source: God of Vengeance">28</a></sup>. The article faces that text and notes that the ancient world judged whatever God did as good.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Living under the judge</h2></div><div class="section-body"><p>The judge is also the one who withholds what guilt deserves. Psalm 103 says he does not deal with us according to our sins, and the Hebrew packs that phrase into one word <sup class="cite"><a href="#source-dialog" data-cite="2011-02-09-psalm-103-10-all-mixed-up" title="Source: All Mixed Up">29</a></sup>.</p><p>Paul reaches the same place from the other side. There is now no condemnation for those in Christ Jesus, and katakrima carries the weight of a sentence already decided <sup class="cite"><a href="#source-dialog" data-cite="2016-06-06-romans-8-1-theoretical-community-2" title="Source: Theoretical Community (2)">30</a></sup>. Some manuscripts add a clause about walking in the Spirit, and the article asks what that clause changes <sup class="cite"><a href="#source-dialog" data-cite="2005-08-28-romans-8-1-whats-in-the-margin-a-comment-on-digging-deeper" title="Source: What’s in the Margin? A comment on digging deeper.">31</a></sup>.</p><p>The law of the Spirit sets a person free from the law of sin and death <sup class="cite"><a href="#source-dialog" data-cite="2020-04-13-romans-8-2-but-why" title="Source: But Why?">32</a></sup>. Redemption comes through blood, and the forgiveness is measured by the riches of grace rather than by the size of the debt <sup class="cite"><a href="#source-dialog" data-cite="2015-04-24-ephesians-1-7-whom-or-him" title="Source: Whom or Him?">33</a></sup>. The statutes were given so that a person could live by them, and faith holds to that life <sup class="cite"><a href="#source-dialog" data-cite="2010-01-06-habakkuk-2-4-the-man-of-faith" title="Source: The Man of Faith">34</a></sup>.</p><p>Freedom does not make conduct small. A little disobedience at the start of Judges changed the land for good <sup class="cite"><a href="#source-dialog" data-cite="2005-05-04-judges-2-2-obeyed" title="Source: Just a Little Change">35</a></sup>. One generation later the people did not know the Lord or his works <sup class="cite"><a href="#source-dialog" data-cite="2017-06-06-judges-2-10-the-art-of-forgetting" title="Source: The Art of Forgetting">36</a></sup>.</p><figure class="pullquote"><blockquote>The consequences of disobedience alter the environment forever.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-05-04-judges-2-2-obeyed">Just a Little Change</a> <span class="refnum">[35]</span></figcaption></figure><p>So teach the next generation while you can. Moses calls his teaching rain on grass, a slow soak rather than a flood <sup class="cite"><a href="#source-dialog" data-cite="2016-11-28-deuteronomy-32-2-setting-us-up" title="Source: Setting Us Up">37</a></sup>. Keep a daily habit too: David set the Lord before him at all times, as a continual offering <sup class="cite"><a href="#source-dialog" data-cite="2014-03-19-psalm-25-15-face-backwards" title="Source: Face Backwards">38</a></sup>, and the old prayers said three times a day confessed that God owns heaven and earth <sup class="cite"><a href="#source-dialog" data-cite="2006-10-12-psalm-51-15-the-eighteen-benedictions" title="Source: The Eighteen Benedictions">39</a></sup>. Even Jesus left the crowd for a lonely place <sup class="cite"><a href="#source-dialog" data-cite="2004-08-16-luke-4-42-lonely" title="Source: Lonely">40</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>A steady life</h2></div><div class="section-body"><p>Set your mind on things above, because the verdict of that day shapes what you value now <sup class="cite"><a href="#source-dialog" data-cite="2018-08-02-colossians-3-2-heaven-speak" title="Source: Heaven Speak">41</a></sup>. Character tested under fire is what the judge finds reliable <sup class="cite"><a href="#source-dialog" data-cite="2012-03-20-romans-5-4-battlefield-tested" title="Source: Battlefield Tested">42</a></sup>. Even when the hand of God feels like capture, it still leads <sup class="cite"><a href="#source-dialog" data-cite="2019-01-15-psalm-139-10-the-essential-ambiguity" title="Source: The Essential Ambiguity">43</a></sup>. The path of the righteous is like the dawn, brighter as the day goes on <sup class="cite"><a href="#source-dialog" data-cite="2003-02-15-proverbs-4-18-righteous" title="Source: Righteous">44</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

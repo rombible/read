@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Good and Evil</title>
+<meta name="description" content="The Bible uses one short word, `ra`, for harm, disaster and moral wrong, and it never treats evil as a harmless idea. Evil is real, personal and costly, and it starts in the heart before it reaches the hand. Righteousness is not public opinion but conformity to the character of God. The answer to ev">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Good and Evil</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Good and Evil</h1>
+    <p class="lead">The Bible uses one short word, `ra`, for harm, disaster and moral wrong, and it never treats evil as a harmless idea. Evil is real, personal and costly, and it starts in the heart before it reaches the hand. Righteousness is not public opinion but conformity to the character of God. The answer to evil is not a theory but a direction: turn, do good, and trust the God who cares.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A word wider than wickedness</h2></div><div class="section-body"><p>Hebrew uses `ra` for many kinds of wrong. The word covers cruelty, disaster and moral failure, so a single English term will not do <sup class="cite"><a href="#source-dialog" data-cite="2005-03-30-jeremiah-15-21-evil-ones" title="Source: Ruthless People">1</a></sup>. The ruthless person is the clear case, because ruthlessness stands against the compassion that marks God himself <sup class="cite"><a href="#source-dialog" data-cite="2005-03-30-jeremiah-15-21-evil-ones" title="Source: Ruthless People">1</a></sup>. Old superstitions made evil a spell cast by a hostile eye <sup class="cite"><a href="#source-dialog" data-cite="2004-09-01-galatians-3-1-bewitched" title="Source: Bewitched">2</a></sup>. The Bible makes it a matter of character instead.</p><p>God does not watch evil from a distance. He hates it and he limits its effects <sup class="cite"><a href="#source-dialog" data-cite="2006-11-22-1-samuel-5-11-the-politics-of-god" title="Source: The Politics of God">3</a></sup>. He also takes no pleasure in the death of a wicked person, and he calls that person to turn and live <sup class="cite"><a href="#source-dialog" data-cite="2008-01-30-ezekiel-33-11-the-first-law" title="Source: The First Law">4</a></sup>. Evil people cannot read justice, because justice is learned from the Lord <sup class="cite"><a href="#source-dialog" data-cite="2007-08-15-proverbs-28-5-a-closed-universe-3" title="Source: A Closed Universe (3)">5</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Where evil came from</h2></div><div class="section-body"><p>One reading of Genesis 1:2 says the world began in a conflict between good and evil, and that the creation carries marks of that struggle <sup class="cite"><a href="#source-dialog" data-cite="2008-11-22-genesis-1-2-gods-of-war" title="Source: Gods of War">6</a></sup>. Yet the Bible never explains where evil came from. It says instead that the deeper problem is a person&#x27;s relation to God <sup class="cite"><a href="#source-dialog" data-cite="2010-12-08-deuteronomy-30-14-moses-lied" title="Source: Moses Lied">7</a></sup>. That shift matters. A question about origins becomes a question about standing.</p><p>Job puts the question in a person. He is blameless, upright and God-fearing, and trouble still comes to him <sup class="cite"><a href="#source-dialog" data-cite="2025-03-10-job-1-1-perfection" title="Source: Perfection">8</a></sup>. His friend Eliphaz offers a tidy answer, that God always finishes the wicked <sup class="cite"><a href="#source-dialog" data-cite="2025-05-06-job-4-9-god-gets-even" title="Source: God Gets Even">9</a></sup>. The story refuses that comfort. A good man suffers, and the neat rule fails.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The heart and its habits</h2></div><div class="section-body"><p>Evil begins inside. Jeremiah calls the heart sick, and the Hebrew adjective is plain: `ʾānaš`, sick <sup class="cite"><a href="#source-dialog" data-cite="2019-05-21-isaiah-64-6-are-we-really-sick-2" title="Source: Are We Really Sick? (2)">10</a></sup>. The psalmist says that a person who regards wickedness in the heart will not be heard <sup class="cite"><a href="#source-dialog" data-cite="2020-01-13-psalm-66-18-im-lost" title="Source: I’m Lost">11</a></sup>. Thoughts come first, and the fruit follows the thought <sup class="cite"><a href="#source-dialog" data-cite="2010-01-22-jeremiah-6-19-mental-telepathy" title="Source: Mental Telepathy">12</a></sup>. Desire then takes hold, and Paul describes people enslaved to lusts and pleasures <sup class="cite"><a href="#source-dialog" data-cite="2022-03-03-titus-3-3-gardening-2" title="Source: Gardening">13</a></sup>.</p><p>Habit turns a bad choice into a road. Jeremiah sees people charging into evil like a horse into battle, never asking what they have done <sup class="cite"><a href="#source-dialog" data-cite="2017-03-22-jeremiah-8-6-force-of-habit" title="Source: Force of Habit">14</a></sup>. A loose tongue is one sign of that rush, and the psalm calls it a tongue that struts through the earth <sup class="cite"><a href="#source-dialog" data-cite="2012-04-04-psalm-73-9-lets-take-a-walk" title="Source: Let’s Take a Walk">15</a></sup>. The cure is a change of direction and not a feeling of regret <sup class="cite"><a href="#source-dialog" data-cite="2013-10-31-isaiah-1-16-the-cure-3" title="Source: The Cure (3)">16</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Righteousness is conformity</h2></div><div class="section-body"><p>The Hebrew `sedeq` means conformity to a standard, and the standard is the character of God <sup class="cite"><a href="#source-dialog" data-cite="2003-02-15-proverbs-4-18-righteous" title="Source: Righteous">17</a></sup>. Conformity sounds like a dirty word today, yet it is the shape of a rescue <sup class="cite"><a href="#source-dialog" data-cite="2022-08-01-psalm-71-2-biblical-conformity" title="Source: Biblical Conformity">18</a></sup>. A king is praised for doing what is good, right and true, and the order of a nation rests on those three <sup class="cite"><a href="#source-dialog" data-cite="2014-01-22-2-chronicles-31-20-god-and-politics" title="Source: God and Politics">19</a></sup>.</p><figure class="pullquote"><blockquote>But the history of God’s interaction with men shows that law without righteousness is nothing more than the pendulum of opinion.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2003-02-15-proverbs-4-18-righteous">Righteous</a> <span class="refnum">[17]</span></figcaption></figure><p>Morality without a command from God turns into a code of its own, and even a good code can become sin when it loses that ground <sup class="cite"><a href="#source-dialog" data-cite="2019-09-08-hebrews-4-15-applying-the-definition" title="Source: Applying the Definition">20</a></sup>. Two systems stand side by side: one trusts reason, the other bows to God and lets reason serve <sup class="cite"><a href="#source-dialog" data-cite="2023-04-11-psalm-34-11-the-ethics-of-fear" title="Source: The Ethics of Fear">21</a></sup>. Greek perfectionism adds another trap, because it aims at a flawless state and not at steady character <sup class="cite"><a href="#source-dialog" data-cite="2021-05-24-james-1-4-good-enough-most-of-the-time" title="Source: Good Enough Most of the Time">22</a></sup>. The rule book is not the goal; wisdom is <sup class="cite"><a href="#source-dialog" data-cite="2026-02-24-deuteronomy-11-22-the-rule-book" title="Source: The Rule Book">23</a></sup>. Micah settles the matter with justice, mercy and a humble walk <sup class="cite"><a href="#source-dialog" data-cite="2010-10-09-micah-6-8-worship-the-king" title="Source: Worship The King">24</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>What evil does to a people</h2></div><div class="section-body"><p>Evil damages the ground under a community. Jeremiah ties harlotry and wickedness to a polluted land and to rain that stops falling <sup class="cite"><a href="#source-dialog" data-cite="2005-12-08-jeremiah-3-2-3-cause-and-effect" title="Source: Cause and Effect">25</a></sup>. When leaders drop the moral compass of Torah, the fall of a whole civilization follows <sup class="cite"><a href="#source-dialog" data-cite="2022-12-09-jeremiah-9-11-14a-inevitable-consequences" title="Source: Inevitable Consequences">26</a></sup>. God does not spare his own people from that judgment <sup class="cite"><a href="#source-dialog" data-cite="2016-11-25-jeremiah-27-8-a-history-lesson-2" title="Source: A History Lesson">27</a></sup>.</p><p>The measure fits the act. Biblical justice answers an injury with an exact return, an eye for an eye <sup class="cite"><a href="#source-dialog" data-cite="2023-09-06-jeremiah-17-9-eye-for-an-eye" title="Source: Eye for an Eye">28</a></sup>. Sometimes the righteous are taken away before the worst comes, and nobody takes it to heart <sup class="cite"><a href="#source-dialog" data-cite="2011-08-26-isaiah-57-1-pay-attention" title="Source: Pay Attention">29</a></sup>. Decay in public life follows a path, and obscene speech is often a step toward violence <sup class="cite"><a href="#source-dialog" data-cite="2009-03-03-the-obscene-truth" title="Source: The Obscene Truth">30</a></sup>. A culture that trades sex for consumption pays in its own bodies <sup class="cite"><a href="#source-dialog" data-cite="2006-08-16-ezekiel-23-20-sexual-idolatry" title="Source: Sexual Idolatry">31</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to answer evil</h2></div><div class="section-body"><p>Do not cheer when an enemy falls, because gloating misreads the heart of God <sup class="cite"><a href="#source-dialog" data-cite="2007-04-03-proverbs-24-17-18-he-got-what-he-deserved" title="Source: He Got What He Deserved">32</a></sup>. Jesus goes further and tells his hearers to love enemies and to do good to those who hate them <sup class="cite"><a href="#source-dialog" data-cite="2016-05-30-luke-6-27-satisfaction" title="Source: Satisfaction">33</a></sup>. Doing good is the daily form of that love, and it is rich work, not a gesture <sup class="cite"><a href="#source-dialog" data-cite="2008-08-11-timothy-6-18-wake-up-call-1" title="Source: Wake Up Call (1)">34</a></sup>.</p><p>Come into the light. People avoid it because their deeds are evil, and the exposure is the cure <sup class="cite"><a href="#source-dialog" data-cite="2015-04-05-john-3-19-good-enough-2" title="Source: Good Enough">35</a></sup>. The old self belongs on the cross, not in charge of the day <sup class="cite"><a href="#source-dialog" data-cite="2025-11-09-ephesians-4-22-good-riddance" title="Source: Good Riddance">36</a></sup>. Weakness is not a disqualification either, since strength arrives where a person stops pretending <sup class="cite"><a href="#source-dialog" data-cite="2018-03-09-2-corinthians-12-10-i-just-cant-do-it" title="Source: I Just Can’t Do It!">37</a></sup>. God cares for the anxious, and that care is a place to put the weight <sup class="cite"><a href="#source-dialog" data-cite="2020-07-27-1-peter-5-6-7-empathy" title="Source: Empathy">38</a></sup>.</p><p>Keep your hope honest. Wisdom brings grief, and the grief is part of seeing clearly <sup class="cite"><a href="#source-dialog" data-cite="2021-01-07-ecclesiastes-1-18-carry-that-weight" title="Source: Carry That Weight">39</a></sup>. The grievous evil of losing what you built is real <sup class="cite"><a href="#source-dialog" data-cite="2017-08-24-ecclesiastes-5-15-16-the-myth-of-success" title="Source: The Myth of Success">40</a></sup>. So take the portion God gives: food, drink and joy in the work of today <sup class="cite"><a href="#source-dialog" data-cite="2011-12-01-ecclesiastes-5-17-east-of-eden" title="Source: East of Eden">41</a></sup>. Nobody sees what is done in the dark, or so the wicked tell themselves <sup class="cite"><a href="#source-dialog" data-cite="2010-07-16-idolatria-isaias-47-10-viendo-lo-invisible" title="Source: Viendo lo Invisible">42</a></sup>. God sees, and his desire for you is good, not evil <sup class="cite"><a href="#source-dialog" data-cite="2014-10-15-romans-8-29-foreknowledge" title="Source: Foreknowledge">43</a></sup>. You are not a beast; you can know him <sup class="cite"><a href="#source-dialog" data-cite="2012-04-30-psalm-73-22-the-lesson-of-nebuchadnezzar" title="Source: The Lesson of Nebuchadnezzar">44</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

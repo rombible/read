@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Government and Authority</title>
+<meta name="description" content="Authority in Scripture is not the same as force. God rules by right of creation and invites willing submission, while human rulers hold power on loan. The kingdom is a reign over agendas, not a voting system, and every throne stands under the one who made the powers. The articles also face the churc">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Government and Authority</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Government and Authority</h1>
+    <p class="lead">Authority in Scripture is not the same as force. God rules by right of creation and invites willing submission, while human rulers hold power on loan. The kingdom is a reign over agendas, not a voting system, and every throne stands under the one who made the powers. The articles also face the church&#x27;s own abuse of power and the freedom that law was meant to guard. The practice is to obey where we can, speak where we must, and keep the King in view.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Authority is not power</h2></div><div class="section-body"><p>Jude ends with dominion and authority, and the study separates the two: power can force a person, while authority asks for consent <sup class="cite"><a href="#source-dialog" data-cite="2005-03-08-authority" title="Source: Authority">1</a></sup>. Jesus taught as one who had authority, and the crowd heard the difference from the scribes <sup class="cite"><a href="#source-dialog" data-cite="2005-04-08-matthew-7-29-authority-3" title="Source: Authority By Inspiration">2</a></sup>. The centurion describes himself as a man set under authority, a phrase built on tasso, the word for ordered arrangement <sup class="cite"><a href="#source-dialog" data-cite="2009-07-31-luke-7-8-taking-orders" title="Source: Taking Orders">3</a></sup>. Paul had the right to command Philemon and chose to ask instead <sup class="cite"><a href="#source-dialog" data-cite="2022-01-16-philemon-1-8-seal-of-approval" title="Source: Seal of Approval">4</a></sup>.</p><figure class="pullquote"><blockquote>Instead of forcing His will on creation, God exercises His authority by inviting voluntary submission to His claim.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-03-08-authority">Authority</a> <span class="refnum">[1]</span></figcaption></figure><p>The throne belongs to God before it belongs to anyone else. David names dominion as God&#x27;s own, with royal power behind the word <sup class="cite"><a href="#source-dialog" data-cite="2004-10-16-1-chronicles-29-11-dominion-3" title="Source: Dominion">5</a></sup>. Paul lists thrones, dominions, rulers and authorities and says all of them were created through Christ <sup class="cite"><a href="#source-dialog" data-cite="2007-08-11-colossians-1-16-the-order-of-things" title="Source: The Order of “Things”">6</a></sup>. God holds authority by right of creation, but the authority he exercises in his kingdom is another matter <sup class="cite"><a href="#source-dialog" data-cite="2008-05-20-matthew-6-10-where-god-reigns" title="Source: Where God Reigns">7</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The kingdom is a reign</h2></div><div class="section-body"><p>The kingdom is not a democracy. It is a reign, and it comes when a person hands over the agenda <sup class="cite"><a href="#source-dialog" data-cite="2006-07-21-matthew-6-10-heaven-is-not-a-democracy" title="Source: Heaven Is Not A Democracy">8</a></sup>. A democratic habit changes how people feel about hierarchy and dependence, and the study says that change has a cost <sup class="cite"><a href="#source-dialog" data-cite="2006-12-22-psalm-24-8-what-democracy-cannot-give" title="Source: What Democracy Cannot Give">9</a></sup>. To seek the kingdom first means to look for every way to stand under the Lord&#x27;s authority <sup class="cite"><a href="#source-dialog" data-cite="2009-01-05-matthew-6-33-seek-first-part-2" title="Source: SEEK FIRST (Part 2)">10</a></sup>.</p><p>Jesus tells Pilate that his kingdom is not from this world. The study warns that readers turn that sentence into a private spiritual realm that leaves earthly empires alone <sup class="cite"><a href="#source-dialog" data-cite="2010-04-28-john-18-36-a-matter-of-origin" title="Source: A Matter of Origin">11</a></sup>. The early church treated the Hebrew Scripture as its authority, which is a different ground from the empire&#x27;s <sup class="cite"><a href="#source-dialog" data-cite="2009-12-17-james-4-5-thematic-interpretation" title="Source: Thematic Interpretation">12</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Government has a job</h2></div><div class="section-body"><p>The Hebrew word mishpat covers all the functions of government, and the servant of Isaiah 42 brings it to the nations <sup class="cite"><a href="#source-dialog" data-cite="2012-09-14-isaiah-42-1-the-government-of-god-2" title="Source: The Government of God">13</a></sup>. The verb shapat means to act out the functions of government, so a judge is an officer before he is a court <sup class="cite"><a href="#source-dialog" data-cite="2014-09-26-genesis-18-25-tolerance-2" title="Source: Tolerance">14</a></sup>. Jeremiah names the test: deliver the robbed from the oppressor, and do not harm the stranger, the orphan or the widow <sup class="cite"><a href="#source-dialog" data-cite="2017-03-27-jeremiah-22-3-the-fate-of-the-nation" title="Source: The Fate of the Nation">15</a></sup>.</p><p>A government that grows fat while it ignores the fatherless has failed its office <sup class="cite"><a href="#source-dialog" data-cite="2010-10-10-jeremiah-5-27-28-government-for-the-people" title="Source: Government For The People">16</a></sup>. When the wicked rule, the people groan, and the study says the groan comes before repentance <sup class="cite"><a href="#source-dialog" data-cite="2013-03-15-proverbs-29-2-the-ides-of-march" title="Source: The Ides of March">17</a></sup>. The command against stealing assumes private property, and it makes the owner responsible to use it for God&#x27;s glory <sup class="cite"><a href="#source-dialog" data-cite="2014-12-04-exodus-20-15-inalienable-right" title="Source: Inalienable Right">18</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Rulers stand under God</h2></div><div class="section-body"><p>Paul says the governing authorities, the exousiai huperechousai, derive their authority from God <sup class="cite"><a href="#source-dialog" data-cite="2010-12-04-romans-13-1-conflict-of-interest" title="Source: Conflict Of Interest">19</a></sup>. Peter&#x27;s command to submit to every human institution is harder than it looks, and the study calls the usual translation close to ridiculous <sup class="cite"><a href="#source-dialog" data-cite="2022-04-04-1-peter-2-13-14-a-problem-with-authority" title="Source: A Problem with Authority">20</a></sup>. One scholar reads the Roman audience as a synagogue, which changes what submission meant in that setting <sup class="cite"><a href="#source-dialog" data-cite="2023-07-31-romans-13-1-civil-obedience" title="Source: Civil Obedience?">21</a></sup>.</p><p>Israel asked for a king to judge them like the other nations, and the request itself was the problem <sup class="cite"><a href="#source-dialog" data-cite="2017-05-02-1-samuel-8-5-a-curious-case-of-coronation" title="Source: A Curious Case of Coronation">22</a></sup>. Samuel warns that the day comes when the people cry out because of the king they chose <sup class="cite"><a href="#source-dialog" data-cite="2017-08-28-divine-politics" title="Source: Divine Politics">23</a></sup>. Nebuchadnezzar looks at his city and says that he built it, and the study treats that sentence as the root of a fall <sup class="cite"><a href="#source-dialog" data-cite="2023-05-23-daniel-4-30-the-decline-of-the-west" title="Source: The Decline of the West">24</a></sup>. Edom&#x27;s arrogance deceives the heart before it ruins the nation <sup class="cite"><a href="#source-dialog" data-cite="2023-01-18-obadiah-1-2-3a-telltale-signs" title="Source: Telltale Signs">25</a></sup>. The hunger of the powerful never reaches satisfaction <sup class="cite"><a href="#source-dialog" data-cite="2018-08-22-zephaniah-3-3-the-pursuit-of-power-2-2" title="Source: The Pursuit of Power (2)">26</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>The church and its own power</h2></div><div class="section-body"><p>The record includes the church&#x27;s own cruelty. Calvin had Servetus burned in Geneva for a doctrine he rejected, and the study does not soften the fact <sup class="cite"><a href="#source-dialog" data-cite="2016-10-27-leviticus-21-9-the-weight-of-authority" title="Source: The Weight of Authority">27</a></sup>. The word ekklesia appears only twice in the gospels, and the study traces how imperial power backed the later meaning of church <sup class="cite"><a href="#source-dialog" data-cite="2017-05-01-matthew-16-18-required-ruether-not-religiously-correct" title="Source: Required Ruether (Not Religiously Correct)">28</a></sup>.</p><p>Jesus defines greatness as service, and the study notes that diakonos is not the same as doulos <sup class="cite"><a href="#source-dialog" data-cite="2011-11-12-matthew-23-11-a-popular-mythology" title="Source: A Popular Mythology">29</a></sup>. Moses could not lead alone, and Jethro gave him the shape of shared work <sup class="cite"><a href="#source-dialog" data-cite="2008-02-28-exodus-18-18-powerless-leadership" title="Source: Powerless Leadership">30</a></sup>. Genesis describes order between the man and the woman, and the study warns that Western readers confuse order with authority <sup class="cite"><a href="#source-dialog" data-cite="2019-05-12-genesis-2-18-the-order-of-existence" title="Source: The Order of Existence">31</a></sup>. Luke calls Jesus Christ the Lord, a title that outranks the church&#x27;s own tradition <sup class="cite"><a href="#source-dialog" data-cite="2017-12-24-luke-2-11-willingness-2" title="Source: Willingness">32</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Freedom under law</h2></div><div class="section-body"><p>Greeks spoke of freedom under law, while Paul uses eleutheros in another sense entirely <sup class="cite"><a href="#source-dialog" data-cite="2009-07-04-galatians-5-1-the-delusion-of-freedom" title="Source: The Delusion of Freedom">33</a></sup>. For an observant Jew, freedom means doing what Torah allows and requires without hindrance <sup class="cite"><a href="#source-dialog" data-cite="2012-01-28-1-corinthians-10-23-patently-absurd" title="Source: Patently Absurd">34</a></sup>. Paul connects obedience to the verb dikaioo, so doing the law and being made right belong together <sup class="cite"><a href="#source-dialog" data-cite="2012-05-07-romans-2-13-rabbi-paul" title="Source: Rabbi Paul">35</a></sup>.</p><p>Political liberty answers to structures of law and votes, and the Spirit answers to something else <sup class="cite"><a href="#source-dialog" data-cite="2005-10-30-2-corinthians-3-17-the-politics-of-freedom" title="Source: The Politics of Freedom">36</a></sup>. Death was the last master, and the resurrection broke that claim <sup class="cite"><a href="#source-dialog" data-cite="2013-01-29-john-3-14-cross-over" title="Source: Cross-over">37</a></sup>. Paul says Christ disarmed the rulers and authorities in public <sup class="cite"><a href="#source-dialog" data-cite="2013-05-22-colossians-2-15-a-public-display" title="Source: A Public Display">38</a></sup>. The cross destroys the power of death, which the study calls the enemy&#x27;s final stronghold <sup class="cite"><a href="#source-dialog" data-cite="2013-10-04-for-this-purpose" title="Source: For This Purpose">39</a></sup>. The one who overcomes is given a seat on the throne <sup class="cite"><a href="#source-dialog" data-cite="2013-12-25-revelation-3-21-and-the-winner-is" title="Source: And the Winner Is . . .">40</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>How to live as a citizen</h2></div><div class="section-body"><p>Confessing Jesus as Lord was a public act in Rome, and it named a rival to Caesar <sup class="cite"><a href="#source-dialog" data-cite="2004-01-07-romans-10-9-confess" title="Source: Confess">41</a></sup>. The psalms pray about enemies, and the study treats those prayers as political speech <sup class="cite"><a href="#source-dialog" data-cite="2022-09-29-psalm-3-1-political-prayer" title="Source: Political Prayer">42</a></sup>. Isaiah pronounces woe on leaders who call evil good <sup class="cite"><a href="#source-dialog" data-cite="2021-03-14-isaiah-5-20-the-fall-3" title="Source: The Fall">43</a></sup>. The prophets cry out against rebellion rather than mistake <sup class="cite"><a href="#source-dialog" data-cite="2021-07-21-isaiah-58-1-unconscionable-lightness" title="Source: Unconscionable Lightness">44</a></sup>. Creation itself waits under futility, so no political arrangement can fix everything <sup class="cite"><a href="#source-dialog" data-cite="2020-05-13-romans-8-20-whose-fault-is-it" title="Source: Whose Fault Is It?">45</a></sup>.</p><p>Rome looked like peace from a distance and ran on violence underneath <sup class="cite"><a href="#source-dialog" data-cite="2019-10-31-pax-romana" title="Source: Pax Romana">46</a></sup>. Paul writes to a community that had been traumatized, and the study asks what that does to his words about power <sup class="cite"><a href="#source-dialog" data-cite="2020-08-11-romans-7-14-15-paul-of-tarsus-lcp" title="Source: Paul of Tarsus, LCP">47</a></sup>. A city clerk once calmed a crowd by naming the charge against the believers: they proclaim customs Romans may not accept <sup class="cite"><a href="#source-dialog" data-cite="2011-06-29-acts-16-20-10658-2" title="Source: Déjà Vu All Over Again">48</a></sup>. The pressure has not changed much.</p><figure class="pullquote"><blockquote>The world replaced common law (and the Golden Rule) with political law.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2017-10-11-1-samuel-8-18-divine-politics-2">Divine Politics</a> <span class="refnum">[49]</span></figcaption></figure><p>The study behind that line says political power grows out of a gun barrel, and that a law backed only by force cannot make a people good <sup class="cite"><a href="#source-dialog" data-cite="2017-10-11-1-samuel-8-18-divine-politics-2" title="Source: Divine Politics">49</a></sup>. That is why a vote is not the same as a covenant.</p><p>So obey where you can, speak when a law demands what God forbids, and keep the King above the king. Government is a servant with a job, and the job is justice.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soul and Body</title>
+<meta name="description" content="The Bible does not split a person into a soul inside and a body outside. Nephesh names the whole living person, made of dust and breath. The body is where worship happens, and the flesh is a way of living rather than a part of the body. The soul can be sick, tired and thirsty, and God knows its trou">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Soul and Body</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Soul and Body</h1>
+    <p class="lead">The Bible does not split a person into a soul inside and a body outside. Nephesh names the whole living person, made of dust and breath. The body is where worship happens, and the flesh is a way of living rather than a part of the body. The soul can be sick, tired and thirsty, and God knows its trouble. The study ends with the practice of presenting the body, guarding the soul and resting in the yoke of Christ.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A whole person, not a ghost</h2></div><div class="section-body"><p>Man became a living being in Genesis 2:7, and the Hebrew is nefesh hayyah. It covers will, emotions, mind, body and spirit, so it names a total person rather than a soul trapped in a body <sup class="cite"><a href="#source-dialog" data-cite="2008-05-19-day-13" title="Source: Day 13">1</a></sup>. The Targum even renders the phrase as a speaking spirit <sup class="cite"><a href="#source-dialog" data-cite="2019-05-22-genesis-2-7-speaking-your-mind" title="Source: Speaking Your Mind">2</a></sup>. God formed the man from dust and breathed life into him, and the result is not a spirit but a living person <sup class="cite"><a href="#source-dialog" data-cite="2011-05-21-genesis-2-7-poetic-justice" title="Source: Poetic Justice">3</a></sup>. The same breath animates the beasts, and the Preacher asks who knows where it goes <sup class="cite"><a href="#source-dialog" data-cite="2011-11-25-ecclesiastes-3-21-heaven-above" title="Source: Heaven Above">4</a></sup>.</p><figure class="pullquote"><blockquote>Man was made nephesh (the Hebrew word that encompasses will, emotions, mind, body and spirit – a total person).</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2008-05-19-day-13">Day 13</a> <span class="refnum">[1]</span></figcaption></figure></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Dust that carries glory</h2></div><div class="section-body"><p>The link between a person and the ground runs through Scripture. Adam is a form of adama, the word for soil, and Israel is a people of the land <sup class="cite"><a href="#source-dialog" data-cite="2006-11-27-jeremiah-14-4-the-living-dirt" title="Source: The Living Dirt">5</a></sup>. God&#x27;s breath produced inspired words and also inspired dirt, and he can make either one reflect his glory <sup class="cite"><a href="#source-dialog" data-cite="2008-03-20-genesis-2-7-inspired-dirt" title="Source: Inspired Dirt">6</a></sup>. The Word became flesh and lived among us, so the body is not a lower floor of the building <sup class="cite"><a href="#source-dialog" data-cite="2007-12-18-john-1-14-an-incarnated-life" title="Source: An Incarnated Life">7</a></sup>. Paul expects Christ to be exalted in his body, and that exaltation grows out of obedient humility <sup class="cite"><a href="#source-dialog" data-cite="2005-03-15-philippians-1-20-exalted" title="Source: The Glory of the Flesh">8</a></sup>.</p><p>The face shows the state of the soul. Mark says the rich man&#x27;s face fell, and the article calls the face the weather map of the inner life <sup class="cite"><a href="#source-dialog" data-cite="2004-06-19-mark-10-22-11476-2" title="Source: Face fell">9</a></sup>. Blood also speaks from the ground after murder, because a body has a claim that outlives it <sup class="cite"><a href="#source-dialog" data-cite="2021-12-26-genesis-4-10-divine-genocide" title="Source: Divine Genocide">10</a></sup>. Psalm 49:12 puts people beside the animals in death, and the psalm does not soften the biology <sup class="cite"><a href="#source-dialog" data-cite="2021-04-30-psalm-49-12-biology-101" title="Source: Biology 101">11</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The body as an offering</h2></div><div class="section-body"><p>Paul asks for bodies, not only for good intentions. To present the body is to say, here is my embodied self, ready for instruction <sup class="cite"><a href="#source-dialog" data-cite="2004-03-15-romans-1-21-present" title="Source: Present">12</a></sup>. The renewed mind follows the offered body, since a person who will not give the body cannot renew the mind <sup class="cite"><a href="#source-dialog" data-cite="2009-08-26-romans-12-2-connected" title="Source: Connected">13</a></sup>. The body of Christ grows through service, as each member supplies what the others need <sup class="cite"><a href="#source-dialog" data-cite="2004-11-12-ephesians-4-12-service" title="Source: Service">14</a></sup>.</p><figure class="pullquote"><blockquote>If you won’t sacrifice your body, you cannot renew your mind.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2009-08-26-romans-12-2-connected">Connected</a> <span class="refnum">[13]</span></figcaption></figure><p>Paul&#x27;s word for sexual sin comes from pornos, a man who sells his body for money. He widens the charge: wherever a person gives himself away for selfish gain, he acts like that <sup class="cite"><a href="#source-dialog" data-cite="2005-12-06-1-corinthians-6-18-the-christian-definition-of-porno" title="Source: The Christian Definition of Porno">15</a></sup>. The body matters because it is the place where a person either serves or sells himself.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Flesh is not the body</h2></div><div class="section-body"><p>The New Testament uses sarx, flesh, for a way of living that trusts itself. Paul pairs the lusts of the flesh with the desires of the mind, using sarx and dianoia together <sup class="cite"><a href="#source-dialog" data-cite="2008-10-12-ephesians-2-3-head-trips" title="Source: Head Trips">16</a></sup>. He tells the Galatians to walk by the Spirit and so refuse the desire of the flesh <sup class="cite"><a href="#source-dialog" data-cite="2009-07-20-galatians-5-16-but-how-do-i-do-that" title="Source: But How Do I Do That?">17</a></sup>. Romans 7:14 says the law is spiritual while the speaker is flesh, sold under sin <sup class="cite"><a href="#source-dialog" data-cite="2018-03-27-romans-7-14-what-about-paul-1" title="Source: What About Paul? (1)">18</a></sup>, and Romans 7:5-6 describes passions at work in the members of the body that bear fruit for death <sup class="cite"><a href="#source-dialog" data-cite="2018-04-19-romans-7-5-6-this-one-is-not-for-you-2" title="Source: This One Is Not For You (2)">19</a></sup>.</p><p>God sent his Son in the likeness of sinful flesh and condemned sin in the flesh, which answers the question of how a sinless Messiah can stand in that place <sup class="cite"><a href="#source-dialog" data-cite="2020-04-15-romans-8-3-same-same" title="Source: Same-Same">20</a></sup>. A mind set on the flesh breathes hostility toward God, and it cannot submit to his law <sup class="cite"><a href="#source-dialog" data-cite="2020-04-27-romans-8-7-8-essential-connections" title="Source: Essential Connections">21</a></sup>. Paul calls the Corinthians fleshly when jealousy and strife rule them <sup class="cite"><a href="#source-dialog" data-cite="2010-03-28-1-corinthians-3-3-diagnosis-confirmed" title="Source: Diagnosis Confirmed">22</a></sup>, and he says plainly that believers are not controlled by the sinful nature <sup class="cite"><a href="#source-dialog" data-cite="2010-09-28-romans-8-9-a-philosophy-of-sin" title="Source: A Philosophy of Sin">23</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>The soul can be sick</h2></div><div class="section-body"><p>Sin and sickness of body belong together in the Psalter. Psalm 38:3 says there is no soundness in the flesh and no peace in the bones because of sin <sup class="cite"><a href="#source-dialog" data-cite="2010-03-23-psalm-38-3-the-source" title="Source: The Source">24</a></sup>. God knows the trouble of a soul, since yada covers the widest range of knowing, from facts to intimacy <sup class="cite"><a href="#source-dialog" data-cite="2010-02-28-psalm-31-7-who-knows-me" title="Source: Who Knows Me?">25</a></sup>. Psalm 88:3 says the soul has had enough troubles, and the verse refuses cheap comfort <sup class="cite"><a href="#source-dialog" data-cite="2021-09-14-psalm-88-3-the-abundant-life-december-19-2017" title="Source: The Abundant Life (December 19, 2017)">26</a></sup>. The word ataph describes a person faint with affliction, and the psalm of the faint is still a prayer <sup class="cite"><a href="#source-dialog" data-cite="2006-02-14-genesis-30-42-birth-defects" title="Source: Birth Defects">27</a></sup>.</p><p>Thirst is the picture of that need. Psalm 63:1 has the soul thirsting and the flesh yearning in a dry land <sup class="cite"><a href="#source-dialog" data-cite="2019-07-15-psalm-63-1-just-think-about-it-2" title="Source: Just Think About It">28</a></sup> <sup class="cite"><a href="#source-dialog" data-cite="2020-11-15-psalm-63-1-favorites" title="Source: Favorites">29</a></sup>. Doubt makes a person double-minded, and James calls it a refusal to act on what God has said <sup class="cite"><a href="#source-dialog" data-cite="2007-03-03-james-4-8-a-man-in-the-middle" title="Source: A Man in the Middle">30</a></sup>. Fear shrinks the body too, and the psalmist answers it with light and rescue <sup class="cite"><a href="#source-dialog" data-cite="2009-09-26-matthew-10-28-but-im-afraid" title="Source: But I’m Afraid">31</a></sup>. Loneliness damages a person, and the studies cited on that point treat it as a public health problem <sup class="cite"><a href="#source-dialog" data-cite="2009-03-21-an-epidemic-of-loneliness" title="Source: An Epidemic of Loneliness">32</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Rest for the soul</h2></div><div class="section-body"><p>Jesus promises rest for the soul, and the Greek word is anapausis, a release from labour <sup class="cite"><a href="#source-dialog" data-cite="2003-01-09-matthew-11-29-rest-4" title="Source: Rest">33</a></sup>. The rest does not come from trying harder. It arrives when a person submits with confidence to the will of the Father <sup class="cite"><a href="#source-dialog" data-cite="2005-08-21-matthew-11-29-but-you-werent-looking" title="Source: But You Weren’t Looking">34</a></sup>. Jeremiah&#x27;s call to walk in the old paths carries the same yoke and the same rest <sup class="cite"><a href="#source-dialog" data-cite="2011-04-18-jeremiah-6-16-reading-the-shema" title="Source: Reading the Shema">35</a></sup>. The law of the Lord restores the soul, and the Hebrew verb means to bring it back <sup class="cite"><a href="#source-dialog" data-cite="2011-01-14-psalm-19-7-perfection-perfected" title="Source: Perfection Perfected">36</a></sup>.</p><p>Psalm 121:7 promises that God will keep the soul, and the verb can mean watch over as well as protect <sup class="cite"><a href="#source-dialog" data-cite="2019-12-01-psalm-121-7-wishful-thinking" title="Source: Wishful Thinking">37</a></sup>. The wise man fears and turns from evil, and that fear keeps the inner life in order <sup class="cite"><a href="#source-dialog" data-cite="2010-11-16-proverbs-14-16-harmony-of-the-soul" title="Source: Harmony Of The Soul">38</a></sup>. The aim is not the calm of the Greek philosophers, who wanted no feeling at all, but a settled trust.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>One flesh, one body</h2></div><div class="section-body"><p>Genesis 2:24 makes two people one flesh, and the verb for cleaving is davaq, a bond of loyalty rather than a rush of feeling <sup class="cite"><a href="#source-dialog" data-cite="2009-01-19-genesis-2-24-adhesive-qualities" title="Source: Adhesive Qualities">39</a></sup>. The verse begins with therefore, which ties the union to the creation that comes before it <sup class="cite"><a href="#source-dialog" data-cite="2008-08-17-genesis-2-24-the-choice" title="Source: The Choice">40</a></sup>. Sex is a deed with meaning, a public statement made with the body <sup class="cite"><a href="#source-dialog" data-cite="2010-03-06-genesis-2-24-sexual-signposts" title="Source: Sexual Billboards">41</a></sup>. When that bond breaks, the cry of Psalm 22:1 uses &#x27;azav, the verb for being left at the altar <sup class="cite"><a href="#source-dialog" data-cite="2007-07-28-psalm-22-1-divine-divorce" title="Source: Divine Divorce">42</a></sup>.</p><p>Death is described with the same physical language. Abraham breathed his last and was gathered to his people <sup class="cite"><a href="#source-dialog" data-cite="2011-08-24-genesis-25-8-our-father-abraham" title="Source: Our Father Abraham">43</a></sup>, and Matthew speaks of those who had fallen asleep <sup class="cite"><a href="#source-dialog" data-cite="2012-01-23-matthew-27-52-53-nyquil-sheol" title="Source: Nyquil Sheol">44</a></sup>. The blood of a murdered man keeps speaking, and the legacy of a life outlives the body <sup class="cite"><a href="#source-dialog" data-cite="2011-05-22-genesis-2-7-the-bloods-of-your-brother" title="Source: The Bloods of Your Brother">45</a></sup>.</p></div></section>
+<section class="section" id="s8"><div class="section-head"><span class="num">8</span><h2>Practice in a body</h2></div><div class="section-body"><p>Start with the body you have. Present it each morning as an offering, because the mind follows what the body does <sup class="cite"><a href="#source-dialog" data-cite="2004-03-15-romans-1-21-present" title="Source: Present">12</a></sup>. Learn to name the flesh when it speaks, since jealousy and strife reveal it faster than doctrine does <sup class="cite"><a href="#source-dialog" data-cite="2010-03-28-1-corinthians-3-3-diagnosis-confirmed" title="Source: Diagnosis Confirmed">22</a></sup>. Guard the soul by watching what enters it, because the eyes of the heart need light <sup class="cite"><a href="#source-dialog" data-cite="2017-06-20-ephesians-1-18-hide-and-go-hide-1" title="Source: Hide and Go Hide (1)">46</a></sup>. Keep the small commands, since the heart is circumcised before the flesh is <sup class="cite"><a href="#source-dialog" data-cite="2018-01-10-colossians-2-11-premonitions-of-paul" title="Source: Premonitions of Paul">47</a></sup>. Wash the body and the conscience, because pollution is real even when the rite is old <sup class="cite"><a href="#source-dialog" data-cite="2020-02-24-leviticus-22-6-polluted" title="Source: Polluted">48</a></sup>.</p><p>Then look past the surface. Paul says we no longer know anyone according to the flesh, which changes both the standard and the act of knowing <sup class="cite"><a href="#source-dialog" data-cite="2006-06-26-2-corinthians-5-16-now-i-know-the-difference" title="Source: Now I Know The Difference">49</a></sup>. God poured his Spirit on all flesh, so the body of a slave or a daughter can carry a prophet&#x27;s word <sup class="cite"><a href="#source-dialog" data-cite="2020-12-15-joel-2-28-29-peters-mistake-2" title="Source: Peter’s Mistake (2)">50</a></sup>. Love God with heart, soul and muchness, since the whole person is the unit he asks for <sup class="cite"><a href="#source-dialog" data-cite="2010-06-29-deuteronomy-6-5-the-shema-5" title="Source: The Shema (5)">51</a></sup>. Sarah laughed, and her laughter became a name and a witness <sup class="cite"><a href="#source-dialog" data-cite="2018-09-26-1-peter-3-6-recovering-sarah" title="Source: Recovering Sarah">52</a></sup>. The joining of word and flesh in Christ is the pattern for a life that is whole <sup class="cite"><a href="#source-dialog" data-cite="2010-05-03-john-1-1-people-places-things" title="Source: People, Places, Things">53</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

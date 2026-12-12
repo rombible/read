@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trees and Fruit</title>
+<meta name="description" content="Trees and fruit carry the Bible&#x27;s argument about a life. A tree in a garden, a root in dry ground, a branch on a vine and a fig tree by the road all say the same thing: what a person is will show in what a person produces. The first tree brought death and hiding. The branch of Jesse brought a differ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Trees and Fruit</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Trees and Fruit</h1>
+    <p class="lead">Trees and fruit carry the Bible&#x27;s argument about a life. A tree in a garden, a root in dry ground, a branch on a vine and a fig tree by the road all say the same thing: what a person is will show in what a person produces. The first tree brought death and hiding. The branch of Jesse brought a different harvest. Fruit takes time, needs pruning, and is meant to feed other people.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A garden built for delight</h2></div><div class="section-body"><p>The story starts in a garden that God planted. The verb is nata, to plant or to establish, so the garden is a settled place prepared before the man arrives <sup class="cite"><a href="#source-dialog" data-cite="2016-02-21-genesis-2-8-elephant-questions" title="Source: Elephant Questions">1</a></sup>. The trees are described as pleasant to the sight and good for food, and the Hebrew word for pleasant carries delight <sup class="cite"><a href="#source-dialog" data-cite="2009-11-15-genesis-2-9-desperado" title="Source: Desperado">2</a></sup>. Permission comes first: the man may eat freely from the trees <sup class="cite"><a href="#source-dialog" data-cite="2009-04-30-genesis-2-16-17-the-fountain-of-youth" title="Source: The Fountain of Youth">3</a></sup>. The garden is a table with one tree marked off <sup class="cite"><a href="#source-dialog" data-cite="2009-11-13-genesis-2-17-fruit-salad-1" title="Source: Fruit Salad (1)">4</a></sup>.</p><p>The warning on that tree is strong. Hebrew shows emphasis by the shape of the sentence, and the doubled form mot tamoot means dying you shall die <sup class="cite"><a href="#source-dialog" data-cite="2009-12-11-genesis-2-17-feast-or-famine" title="Source: Feast Or Famine">5</a></sup>. Eve repeats the warning in her own words and adds a fence: do not eat, and do not touch <sup class="cite"><a href="#source-dialog" data-cite="2013-09-21-genesis-3-3-fences" title="Source: Fences">6</a></sup>. She also says that she will die, which is the plain sense of the command <sup class="cite"><a href="#source-dialog" data-cite="2011-07-11-genesis-3-3-dying-to-know" title="Source: Dying to Know">7</a></sup>. A fence around a command can be wise. It can also become a rule God never gave.</p><p>The serpent sells a different reading. He promises that the eyes will open, and the Hebrew word yada means to know by experience, literally to make the door of experience <sup class="cite"><a href="#source-dialog" data-cite="2010-12-09-genesis-3-5-opening-the-door" title="Source: Opening The Door">8</a></sup>. The woman sees the tree as good for food, a delight to the eyes, and desirable, and she takes it <sup class="cite"><a href="#source-dialog" data-cite="2009-06-05-genesis-3-6-the-good-the-true-and-the-beautiful" title="Source: The Good, The True and the Beautiful">9</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2009-06-08-genesis-3-6-open-door-policy" title="Source: Open Door Policy">10</a></sup>. One act opens the door for many, as Paul argues in Romans <sup class="cite"><a href="#source-dialog" data-cite="2009-06-12-genesis-3-6-as-by-one-man" title="Source: As By One Man">11</a></sup>. The first result is not freedom but privacy: opened eyes, sewn leaves, and a pair who hide <sup class="cite"><a href="#source-dialog" data-cite="2009-10-02-genesis-3-7-privacy-issues" title="Source: Privacy Issues">12</a></sup>. Then comes the sending out, shalah, away from the garden and its tree <sup class="cite"><a href="#source-dialog" data-cite="2012-06-03-genesis-3-23-what-word-would-you-choose" title="Source: What Word Would You Choose?">13</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Two roots and two harvests</h2></div><div class="section-body"><p>Proverbs puts the choice between two root systems. The wicked desire what others own, but the root of the righteous yields fruit <sup class="cite"><a href="#source-dialog" data-cite="2005-09-06-proverbs-12-12-accumulation-obsession" title="Source: Accumulation Obsession">14</a></sup>. The law of accumulation works against the greedy: the more a person has, the more a person wants <sup class="cite"><a href="#source-dialog" data-cite="2005-09-06-proverbs-12-12-accumulation-obsession" title="Source: Accumulation Obsession">14</a></sup>. Jeremiah uses a harder image, split figs so rotten that nobody can eat them, and he applies it to a nation that had been called to be holy <sup class="cite"><a href="#source-dialog" data-cite="2005-10-04-jeremiah-29-17-once-is-enough-2" title="Source: Once Is Enough">15</a></sup>. Paul names the other harvest: passions at work in the body can bear fruit for death <sup class="cite"><a href="#source-dialog" data-cite="2004-01-30-romans-7-5-bear-fruit" title="Source: Bear fruit">16</a></sup>.</p><p>The good harvest is named as well. Paul lists the fruit of the Spirit, and the list is easy to say and hard to grow <sup class="cite"><a href="#source-dialog" data-cite="2009-03-13-galatians-5-22-phantom-grapes" title="Source: Phantom Grapes">17</a></sup>. Jesus gives the test: you know a tree by its fruit, because grapes do not come from thorn bushes <sup class="cite"><a href="#source-dialog" data-cite="2015-03-26-matthew-5-48-mixed-bag" title="Source: Mixed Bag">18</a></sup>. James calls it karpon agathon, good fruit, and ties it to hesed, the kindness that fills the needs of others <sup class="cite"><a href="#source-dialog" data-cite="2013-01-24-james-3-17-a-trip-to-the-market" title="Source: A Trip to the Market">19</a></sup>. Isaiah says that God repays the fruit of deeds, so the harvest is not a metaphor with no weight <sup class="cite"><a href="#source-dialog" data-cite="2014-07-07-isaiah-66-4-fruit-inspector" title="Source: Fruit Inspector">20</a></sup>. Habakkuk shows the other side: he rejoices when the fig tree gives no fruit at all <sup class="cite"><a href="#source-dialog" data-cite="2010-03-05-habakkuk-3-18-end-of-days" title="Source: End of Days">21</a></sup>. Faith can stand in a bare season, and that standing is itself a kind of fruit <sup class="cite"><a href="#source-dialog" data-cite="2009-08-20-isaiah-7-9-dictionary-definitions" title="Source: Dictionary Definitions">22</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The branch and the vine</h2></div><div class="section-body"><p>Jesus takes the image and makes it personal. He is the vine and his people are branches, and the branch that stays in him bears much fruit <sup class="cite"><a href="#source-dialog" data-cite="2004-04-09-john-15-5-much" title="Source: Much">23</a></sup>. A gardener prunes hard, and the pruned tree puts its strength into fruit instead of useless wood <sup class="cite"><a href="#source-dialog" data-cite="2004-04-09-john-15-5-much" title="Source: Much">23</a></sup>. He also takes away the branch that bears nothing, and prunes the one that does so that it bears more <sup class="cite"><a href="#source-dialog" data-cite="2008-09-09-john-15-2-the-cost-of-discipleship" title="Source: The Cost of Discipleship">24</a></sup>. The picture is not gentle, but it is not random either. The branch is in him before it is cut.</p><p>The prophets had already given the picture a name. Isaiah speaks of a shoot from the stem of Jesse and a branch from his roots that will bear fruit, a title for the Messiah <sup class="cite"><a href="#source-dialog" data-cite="2008-07-12-isaiah-11-1-deliberate-location" title="Source: Deliberate Location">25</a></sup>. The servant is a root out of parched ground, with no beauty to attract a crowd <sup class="cite"><a href="#source-dialog" data-cite="2006-08-27-isaiah-53-2-the-same-as-me" title="Source: The Same As Me">26</a></sup>. That is why fruit and root belong together. A root can be dry and still hold life. A branch can look healthy and have no root at all, and then affliction comes and it falls <sup class="cite"><a href="#source-dialog" data-cite="2007-10-28-mark-4-17-roots-and-riddles" title="Source: Roots and Riddles">27</a></sup>.</p><figure class="pullquote"><blockquote>Plants wither, pulled up by the roots, because there is no obedience.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2007-10-28-mark-4-17-roots-and-riddles">Roots and Riddles</a> <span class="refnum">[27]</span></figcaption></figure><p>Jesus adds one more line to the same picture: apart from him you can do nothing. The Greek word is oudeis, not one thing, and it rules out the small exception we like to keep for ourselves <sup class="cite"><a href="#source-dialog" data-cite="2012-07-20-john-15-5-active-paradox" title="Source: Active Paradox">28</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Fruit takes time</h2></div><div class="section-body"><p>A fig tree with no fruit gets one more year. The gardener asks for patience, and the phrase behind next year means into the future, at some later date <sup class="cite"><a href="#source-dialog" data-cite="2011-03-09-luke-13-9-the-patient-gardener" title="Source: The Patient Gardener">29</a></sup>. Jeremiah looks at a fig tree out of season and finds nothing to pick <sup class="cite"><a href="#source-dialog" data-cite="2010-05-28-jeremiah-8-13-hebrew-arrangements" title="Source: Hebrew Arrangements">30</a></sup>. The delay is not neglect. It is the space in which fruit can still come.</p><p>God also works before the fruit appears. He tells Abram that he is Abram&#x27;s shield and his very great reward, and the Hebrew pointing in that verse carries the promise <sup class="cite"><a href="#source-dialog" data-cite="2006-08-05-genesis-15-1-pointing-perspective" title="Source: Pointing Perspective">31</a></sup>. He commands ravens to feed a prophet, and the verb is a completed action before the prophet arrives <sup class="cite"><a href="#source-dialog" data-cite="2014-04-08-1-kings-17-4-gods-delivery-system-by-rodney-baker" title="Source: God’s Delivery System (by Rodney Baker)">32</a></sup>. Elisha throws a stick into the water and the iron floats, a small sign that the maker of trees is not limited by them <sup class="cite"><a href="#source-dialog" data-cite="2015-05-04-2-kings-6-6-trivial-pursuits" title="Source: Trivial Pursuits">33</a></sup>. The teacher in Ecclesiastes sets his mind to know wisdom and madness, and he keeps returning to the tree in the garden <sup class="cite"><a href="#source-dialog" data-cite="2011-11-17-ecclesiastes-1-16-heart-less" title="Source: Heart-Less">34</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Fruit that others eat</h2></div><div class="section-body"><p>Hosea shows how fruit can go wrong. Israel is a luxuriant vine that produces fruit for itself, and the more fruit it makes, the more altars it builds <sup class="cite"><a href="#source-dialog" data-cite="2011-04-10-hosea-10-1-a-church-on-every-corner" title="Source: A Church on Every Corner">35</a></sup>. Affluence produced religion, while affliction produced devotion <sup class="cite"><a href="#source-dialog" data-cite="2011-04-10-hosea-10-1-a-church-on-every-corner" title="Source: A Church on Every Corner">35</a></sup>. Paul sets the other direction: our citizenship is in heaven, and a member in good standing cares for the other members of the body <sup class="cite"><a href="#source-dialog" data-cite="2011-04-21-philippians-3-20-a-member-in-good-standing" title="Source: A Member in Good Standing">36</a></sup>. One community letter says the same thing in plain words, that many people no longer offer their fruit to the others at the table <sup class="cite"><a href="#source-dialog" data-cite="2016-02-29-leap-day-clean-up" title="Source: LEAP DAY Clean Up">37</a></sup>.</p><p>The heart decides what kind of fruit a life will carry. A haughty look and an arrogant heart are named among the things God will not endure <sup class="cite"><a href="#source-dialog" data-cite="2014-01-02-psalm-101-5-who-is-high-and-lifted-up" title="Source: Who Is High and Lifted Up?">38</a></sup>. The psalm that asks God to grant the heart&#x27;s desire assumes that the heart has been adjusted first <sup class="cite"><a href="#source-dialog" data-cite="2005-04-18-psalm-20-4-hearts-desire" title="Source: What’s Inside Is All That Matters">39</a></sup>. Sincerity is not enough on its own, because a person can be sincerely wrong; Paul joins sincerity to clear judgment <sup class="cite"><a href="#source-dialog" data-cite="2005-02-28-philippians-1-10-sincere" title="Source: Sincere">40</a></sup>. And the prayer of Psalm 79 asks for help for the sake of God&#x27;s name, which puts the harvest back where it belongs <sup class="cite"><a href="#source-dialog" data-cite="2009-01-22-psalm-79-9-the-nature-of-god" title="Source: The Nature of God">41</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to bear fruit</h2></div><div class="section-body"><p>Start with the root, not the fruit. Stay where the life is, and let the gardener do the cutting <sup class="cite"><a href="#source-dialog" data-cite="2004-04-09-john-15-5-much" title="Source: Much">23</a></sup>. Accept the bare season without pretending it is full, because rejoicing in a bare field is still possible <sup class="cite"><a href="#source-dialog" data-cite="2010-03-05-habakkuk-3-18-end-of-days" title="Source: End of Days">21</a></sup>. Read the delay as patience rather than refusal <sup class="cite"><a href="#source-dialog" data-cite="2011-03-09-luke-13-9-the-patient-gardener" title="Source: The Patient Gardener">29</a></sup>.</p><p>Then look at what your fruit is for. If it feeds only you, it is the vine of Hosea. If it fills a need, it is the good fruit James describes <sup class="cite"><a href="#source-dialog" data-cite="2013-01-24-james-3-17-a-trip-to-the-market" title="Source: A Trip to the Market">19</a></sup>. Let other people eat, and let the tree be judged by that <sup class="cite"><a href="#source-dialog" data-cite="2015-03-26-matthew-5-48-mixed-bag" title="Source: Mixed Bag">18</a></sup>. The first fruits of the resurrection are the reason death no longer has the last word on what a life produces <sup class="cite"><a href="#source-dialog" data-cite="2013-04-25-1-corinthians-15-26-voiding-the-death-certificate" title="Source: Voiding the Death Certificate">42</a></sup>.</p><figure class="pullquote"><blockquote>Without supporting all the useless attachments, the tree put all of its energy into what it was designed to do – make lots of grapefruits.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2004-04-09-john-15-5-much">Much</a> <span class="refnum">[23]</span></figcaption></figure></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

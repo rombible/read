@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lord&#x27;s Supper</title>
+<meta name="description" content="The Lord&#x27;s Supper is a meal with a date, a shape and a meaning. The bread at the table was leavened, so the supper came before Passover, not inside it. Its order matches the sacrifice of well-being, a greeting before the King in which God&#x27;s portion is given once. The name Eucharist means thanksgivin">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Lord&#x27;s Supper</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Lord&#x27;s Supper</h1>
+    <p class="lead">The Lord&#x27;s Supper is a meal with a date, a shape and a meaning. The bread at the table was leavened, so the supper came before Passover, not inside it. Its order matches the sacrifice of well-being, a greeting before the King in which God&#x27;s portion is given once. The name Eucharist means thanksgiving, and the first hearers of &#x27;eat my flesh&#x27; heard the language of a Greek god. The meal goes on until Christ returns.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A meal before the feast</h2></div><div class="section-body"><p>The supper has a date, and the date changes what happened at the table. John writes that the meal came before the festival of Passover, and that the accusers of Jesus would not enter the court of Pilate because they had to eat the Passover that evening <sup class="cite"><a href="#source-dialog" data-cite="2010-05-05-the-last-supper" title="Source: The Last Supper">1</a></sup>. The Greek word for the bread is artos, a loaf that has risen. The law of Passover uses azymos, bread with no leaven. A Jew who kept the Torah would not eat leavened bread once the feast began, so the meal came before it <sup class="cite"><a href="#source-dialog" data-cite="2010-05-05-the-last-supper" title="Source: The Last Supper">1</a></sup>.</p><figure class="pullquote"><blockquote>No Torah observant Jew would eat leavened bread once Passover began.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2010-05-05-the-last-supper">The Last Supper</a> <span class="refnum">[1]</span></figcaption></figure><p>That detail matters for practice. If the supper was not the Passover meal, then Jesus did not replace the feast with a new rite on the same night. He took a plain meal on the eve of the feast and gave it a new weight. Christian tradition later moved the meal to Thursday night. Jenkins asks the reader to test what is taught and to look at the text again <sup class="cite"><a href="#source-dialog" data-cite="2010-05-05-the-last-supper" title="Source: The Last Supper">1</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The greeting before the King</h2></div><div class="section-body"><p>Leviticus 7:11 names the zevah ha-shelamim, the sacrifice of well-being. English Bibles often say peace offering, a reading that follows the Greek eirenikos and the Latin pacificus. Nahum Sarna notes that this wording misses the ritual. The rite belonged to the ceremony of greeting a king, with set actions in a set order, as 1 Samuel 9:12-25 shows <sup class="cite"><a href="#source-dialog" data-cite="2011-04-08-understanding-sacrifice" title="Source: Understanding Sacrifice">2</a></sup>.</p><p>At that offering the animal was divided. One part burned on the altar for God. The other part was boiled and eaten by the people. Nobody ate until the portion of God was complete, and everyone present ate some of what remained. To break the order could cost a life, as the sons of Eli learned <sup class="cite"><a href="#source-dialog" data-cite="2011-04-08-understanding-sacrifice" title="Source: Understanding Sacrifice">2</a></sup>.</p><p>The last supper follows that pattern. Jesus sets apart a sacred portion, and the sacred portion is himself, given on the cross. The bread and the wine are the part handed to the guests. The offering happens once and is not repeated. The meal continues as a share in that single offering, not as a new sacrifice <sup class="cite"><a href="#source-dialog" data-cite="2011-04-08-understanding-sacrifice" title="Source: Understanding Sacrifice">2</a></sup>.</p><figure class="pullquote"><blockquote>The fact that we celebrate this single offering in communion only means that we continue to share in the same meal until He returns.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2011-04-08-understanding-sacrifice">Understanding Sacrifice</a> <span class="refnum">[2]</span></figcaption></figure></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Thanks at the table</h2></div><div class="section-body"><p>The word behind Eucharist is eucharisteo, the Greek verb for giving thanks. Paul opens his letter to Colossae with it, and he uses the same greeting in letters to churches that were in trouble. He could give thanks because he knew what redemption had done in them. A life of hatred and revenge had become a life of steady loyalty <sup class="cite"><a href="#source-dialog" data-cite="2012-03-27-colossians-1-3-do-this-in-remembrance" title="Source: Do This in Remembrance">3</a></sup>.</p><p>So the Supper is an act of gratitude before it is anything else. Thanksgiving grows after honest self-examination, the kind of moral inventory that shows a person what they were before God lifted them out. The article ends with a plain claim: you do not need bread and wine to give thanks, because a grateful heart is enough <sup class="cite"><a href="#source-dialog" data-cite="2012-03-27-colossians-1-3-do-this-in-remembrance" title="Source: Do This in Remembrance">3</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Flesh, blood and a Greek god</h2></div><div class="section-body"><p>John 6:66 says that many disciples walked away. They left after Jesus spoke of eating his flesh and drinking his blood. A listener with a Greek religious background heard the language of Dionysus. In that cult the central rite was theophagy, eating the god: worshippers in a trance tore an animal that stood for the god, ate its flesh and drank its blood to take in divine power <sup class="cite"><a href="#source-dialog" data-cite="2020-08-19-john-6-66-dionysus-and-communion" title="Source: Dionysus and Communion">4</a></sup>.</p><p>Wine served that state. Drunkenness was the road to ecstasy, the loss of self that let the god enter. Jews who knew this cult found the words of Jesus scandalous, because he sounded like a preacher of a mystery religion. He did not step back from the image. At the supper he spoke of his blood of the covenant poured out for many <sup class="cite"><a href="#source-dialog" data-cite="2020-08-19-john-6-66-dionysus-and-communion" title="Source: Dionysus and Communion">4</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>How to keep the meal</h2></div><div class="section-body"><p>Put the four articles together and the practice is clear. Come to the table as a guest before a king, with the order and the respect that such a greeting asks for <sup class="cite"><a href="#source-dialog" data-cite="2011-04-08-understanding-sacrifice" title="Source: Understanding Sacrifice">2</a></sup>. Come with thanks, because the one offering has already been made <sup class="cite"><a href="#source-dialog" data-cite="2012-03-27-colossians-1-3-do-this-in-remembrance" title="Source: Do This in Remembrance">3</a></sup>.</p><p>Then read the story again with a first-century ear. The claim that a man gives his flesh and blood was strange and offensive to the people who heard it first <sup class="cite"><a href="#source-dialog" data-cite="2020-08-19-john-6-66-dionysus-and-communion" title="Source: Dionysus and Communion">4</a></sup>. The meal is not over. It continues until the portion God kept returns to us <sup class="cite"><a href="#source-dialog" data-cite="2011-04-08-understanding-sacrifice" title="Source: Understanding Sacrifice">2</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

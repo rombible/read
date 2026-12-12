@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Law and Torah</title>
+<meta name="description" content="Torah means teaching before it means a code. Its commands come from a God who speaks first and gives his name, so keeping them is a matter of relationship. The law is holy because of the one who gave it, and it frees the person who takes its yoke. Jesus and Paul both lived inside that teaching, and ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Law and Torah</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Law and Torah</h1>
+    <p class="lead">Torah means teaching before it means a code. Its commands come from a God who speaks first and gives his name, so keeping them is a matter of relationship. The law is holy because of the one who gave it, and it frees the person who takes its yoke. Jesus and Paul both lived inside that teaching, and the disputes in the letters are about how to read it, not whether to drop it. The study ends with the small, daily practice that the articles keep naming.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Teaching before code</h2></div><div class="section-body"><p>Torah comes from yara, a verb for shooting an arrow. The hiphil form means to cause a shot to fly, and so to teach: the teacher sets a direction and controls the aim <sup class="cite"><a href="#source-dialog" data-cite="2009-10-17-psalm-27-11-archery" title="Source: Archery">1</a></sup>. Instruction comes before legislation. Psalm 19:8 calls the command bar, a rare word for pure, and pictures it as clear as the face of the moon <sup class="cite"><a href="#source-dialog" data-cite="2011-01-23-psalm-19-8-the-face-of-the-moon" title="Source: The Face of the Moon">2</a></sup>.</p><p>The Bible treats the commands as words to guard and to do. Joshua 1:8 joins shamar, to guard, with asah, to do, and puts meditation between them so that the mouth, the mind and the hand move together <sup class="cite"><a href="#source-dialog" data-cite="2021-04-08-joshua-1-8-how-to-read-the-bible-1" title="Source: How to Read the Bible (1)">3</a></sup>. At Sinai God speaks kol dabarim, all these words, and the phrase covers more than the ten items that follow <sup class="cite"><a href="#source-dialog" data-cite="2023-09-26-exodus-20-1-rules-of-engagement-1" title="Source: Rules of Engagement (1)">4</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Why the law is holy</h2></div><div class="section-body"><p>Paul calls the law holy, and he does not argue from its benefits. A Greek reader looked for a reason behind each rule; a Hebrew reader looked at the one who gave it <sup class="cite"><a href="#source-dialog" data-cite="2021-10-06-romans-7-12-law-vs-law" title="Source: Law vs. Law">5</a></sup>. The same letter speaks of another nomos, a rule in the body that fights the good one <sup class="cite"><a href="#source-dialog" data-cite="2009-05-16-romans-7-13-are-you-experienced" title="Source: Are You Experienced?">6</a></sup>. Where there is no law there is no violation, so grace, sin and Torah belong in one argument <sup class="cite"><a href="#source-dialog" data-cite="2023-03-05-romans-4-15-capital-crimes-2" title="Source: Capital Crimes">7</a></sup>. What the law requires is fulfilled in people who walk by the Spirit <sup class="cite"><a href="#source-dialog" data-cite="2020-04-17-romans-8-4-clear-and-not-so-clear" title="Source: Clear and Not So Clear">8</a></sup>.</p><p>Idolatry fits the same frame. A study of fesel, the Hebrew word for an idol, ties it to twisting God&#x27;s speech in order to gain control and support behaviour that brings chaos <sup class="cite"><a href="#source-dialog" data-cite="2014-10-10-the-paleo-hebrew-ten-commandments-correction" title="Source: The Paleo-Hebrew Ten Commandments: Correction">9</a></sup>. Nehemiah names the same act when he calls it blasphemy to cast the Torah behind the back <sup class="cite"><a href="#source-dialog" data-cite="2010-10-06-nehemiah-9-26-hands-and-feet-2" title="Source: Hands And Feet">10</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>A yoke that frees</h2></div><div class="section-body"><p>Sirach tells the student to put the neck under the yoke of wisdom. The rabbis read that yoke as freedom, not as servitude <sup class="cite"><a href="#source-dialog" data-cite="2010-12-25-jeremiah-6-6-a-burden-accepted" title="Source: A Burden Accepted">11</a></sup>. Jesus offers the same yoke and promises rest for the soul, and he takes the image from Jeremiah <sup class="cite"><a href="#source-dialog" data-cite="2011-04-18-jeremiah-6-16-reading-the-shema" title="Source: Reading the Shema">12</a></sup>.</p><figure class="pullquote"><blockquote>The rabbis taught that voluntarily accepting the yoke of Torah was an experience of freedom, not of slavery and servitude.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2010-12-25-jeremiah-6-6-a-burden-accepted">A Burden Accepted</a> <span class="refnum">[11]</span></figcaption></figure><p>The slogan in Corinth sounds like licence: all things are lawful. The word sunphero, to bring together, marks what is useful, and freedom in Paul&#x27;s mouth means room to do what Torah allows without hindrance <sup class="cite"><a href="#source-dialog" data-cite="2003-01-08-i-cor-10-23-expedient" title="Source: Expedient">13</a></sup> <sup class="cite"><a href="#source-dialog" data-cite="2012-01-28-1-corinthians-10-23-patently-absurd" title="Source: Patently Absurd">14</a></sup>. He calls himself a doulos, a slave, to win others, and sets that beside his role as apostle <sup class="cite"><a href="#source-dialog" data-cite="2013-03-16-1-corinthians-9-19-cultural-relevance" title="Source: Cultural Relevance">15</a></sup> <sup class="cite"><a href="#source-dialog" data-cite="2017-07-11-titus-1-1-business-card" title="Source: Business Card">16</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The weight of small commands</h2></div><div class="section-body"><p>Pirke Avot tells the reader to be as careful with a minor command as with a great one, because no one knows the reward <sup class="cite"><a href="#source-dialog" data-cite="2012-12-14-pirke-avot-2-1b-loose-change-torah" title="Source: Loose Change Torah">17</a></sup>. The mother bird law and the order to wear tzitzit, the blue and white threads on the corners of a garment, show the same care for small acts <sup class="cite"><a href="#source-dialog" data-cite="2016-09-12-deuteronomy-22-6-7-the-mother-bird-law" title="Source: The Mother Bird Law">18</a></sup> <sup class="cite"><a href="#source-dialog" data-cite="2014-01-29-numbers-15-38-dress-blues" title="Source: Dress Blues">19</a></sup>. The Sabbath command defines melakah, work, and teachers built fences of rulings around it <sup class="cite"><a href="#source-dialog" data-cite="2011-12-13-exodus-20-8-10-taking-care-of-business-4" title="Source: Taking Care of Business">20</a></sup>. One teacher answers a travel question with care rather than a new rule <sup class="cite"><a href="#source-dialog" data-cite="2009-12-26-loose-torah" title="Source: Loose Torah">21</a></sup>.</p><p>Micah puts love before code. Do justice, love kindness, walk humbly, and the ethics of relationship come before the list <sup class="cite"><a href="#source-dialog" data-cite="2015-07-19-micah-6-8-worldly-ethics" title="Source: Worldly Ethics">22</a></sup>. Israel starts with who, the particle asher, before it hears a single command <sup class="cite"><a href="#source-dialog" data-cite="2019-12-20-exodus-20-2-the-beginning-of-everything" title="Source: The Beginning of Everything">23</a></sup>. Holiness, qadash, is a direction of relationship and not jigsaw perfection <sup class="cite"><a href="#source-dialog" data-cite="2009-08-09-on-puzzles-and-perfection" title="Source: On Puzzles and Perfection">24</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Reading Paul in his setting</h2></div><div class="section-body"><p>Jesus walked in the manner the law teaches, and John tells his readers to walk the same way <sup class="cite"><a href="#source-dialog" data-cite="2008-04-20-john-2-6-the-world-according-to-jesus" title="Source: The World According to Jesus">25</a></sup>. Colossians 2:16 names food, festivals and Sabbaths, all parts of Torah practice, and Paul tells the church not to let anyone judge them <sup class="cite"><a href="#source-dialog" data-cite="2008-12-20-colossians-2-16-reading-backwards-2" title="Source: Reading Backwards">26</a></sup>. The traditions condemned in Colossians 2:8 are the traditions of men, not the commands of God <sup class="cite"><a href="#source-dialog" data-cite="2010-02-07-colossians-2-8-reading-backwards" title="Source: Reading Backwards">27</a></sup>.</p><p>The note in Mark 7:19 about all foods clean sits inside a debate about hand washing, as Boyarin shows <sup class="cite"><a href="#source-dialog" data-cite="2012-05-11-mark-7-19-who-says" title="Source: Who Says?">28</a></sup>. The council in Acts assumes that Moses is read in every city each Sabbath <sup class="cite"><a href="#source-dialog" data-cite="2008-07-11-acts-15-21-assumed-obedience" title="Source: Assumed Obedience">29</a></sup>, and its four rules are not a copy of the Noahide list <sup class="cite"><a href="#source-dialog" data-cite="2015-01-08-acts-15-20-noahs-rules" title="Source: Noah’s Rules">30</a></sup>. Israel was baptized into Moses, into his world <sup class="cite"><a href="#source-dialog" data-cite="2014-05-14-1-corinthians-10-1-2-avoid-israels-mistakes" title="Source: Avoid Israel’s Mistakes">31</a></sup>, and a verse that cites the law for silence has no such Scripture behind it <sup class="cite"><a href="#source-dialog" data-cite="2009-03-20-1-corinthians-14-34-schizophrenia" title="Source: Schizophrenia">32</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>The witness of a kept command</h2></div><div class="section-body"><p>Deuteronomy 6:4 ties keeping the commands to witness: when God&#x27;s children observe them, he makes them a witness to him <sup class="cite"><a href="#source-dialog" data-cite="2008-01-20-deuteronomy-6-4-inside-the-text" title="Source: Inside the Text">33</a></sup>. Zechariah pictures the nations grabbing the garment of a Jew and asking to go along <sup class="cite"><a href="#source-dialog" data-cite="2011-06-22-zechariah-8-23-on-the-flight-deck" title="Source: On the Flight Deck">34</a></sup>. The purpose of shamar is fellowship with God, not a score <sup class="cite"><a href="#source-dialog" data-cite="2007-07-17-joshua-22-5-joshuas-theology-3-occupational-therapy" title="Source: Joshua’s Theology (3): Occupational Therapy">35</a></sup>. The law also guards the marriage bed, where the Hebrew yada marks intimacy and the adultery laws use another verb <sup class="cite"><a href="#source-dialog" data-cite="2008-02-09-deuteronomy-22-22-dont-call-it-love" title="Source: Don’t Call It Love">36</a></sup>. Jesus handles divorce inside that legal world <sup class="cite"><a href="#source-dialog" data-cite="2010-05-04-matthew-session-19" title="Source: Matthew, Session 19">37</a></sup>. Ruth asks Boaz to spread his kanaph, his wing or the corner of his garment, and the blessing finds its answer <sup class="cite"><a href="#source-dialog" data-cite="2012-09-17-ruth-2-12-a-substitute-for-god" title="Source: A Substitute for God">38</a></sup>.</p><p>Justice is measured by the character of God, not by the outcome of a case <sup class="cite"><a href="#source-dialog" data-cite="2013-06-07-2-chronicles-19-6-biblical-ustice" title="Source: Biblical Justice">39</a></sup>. The debt that stood against us was a cheirographon, a written certificate, and God cancelled it at the cross <sup class="cite"><a href="#source-dialog" data-cite="2013-11-07-colossians-2-14-hitting-the-nail-on-the-head-2" title="Source: Hitting the Nail on the Head">40</a></sup>. The gospel Paul preaches is the good news of the enthronement of Yeshua <sup class="cite"><a href="#source-dialog" data-cite="2018-08-28-romans-1-1-what-is-the-gospel" title="Source: What Is the Gospel?">41</a></sup>. The crowd in Corinth called Paul a teacher of a way contrary to the law, which shows where the dispute really sat <sup class="cite"><a href="#source-dialog" data-cite="2022-11-23-acts-18-12b-13-all-together-now" title="Source: All Together Now">42</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>When the word is read aloud</h2></div><div class="section-body"><p>Nehemiah 8:9 records a whole people weeping as the law is read on their own soil again <sup class="cite"><a href="#source-dialog" data-cite="2004-11-19-nehemiah-8-9-weeping-2" title="Source: Weeping">43</a></sup>. To believe, in Deuteronomy 9:7, is to remember <sup class="cite"><a href="#source-dialog" data-cite="2019-07-01-deuteronomy-9-7-believing" title="Source: Believing">44</a></sup>. Abraham kept the charge and the commands long before Sinai <sup class="cite"><a href="#source-dialog" data-cite="2015-05-07-genesis-26-5-generational-blessings" title="Source: Generational Blessings">45</a></sup>. Heschel traced how desire grows and reason weakens, which is why a rule alone cannot hold a person <sup class="cite"><a href="#source-dialog" data-cite="2022-07-08-genesis-12-13-heschel-and-hari" title="Source: Heschel and Hari">46</a></sup>.</p><p>The practice is plain. Read the command as teaching, with the giver in view <sup class="cite"><a href="#source-dialog" data-cite="2021-10-06-romans-7-12-law-vs-law" title="Source: Law vs. Law">5</a></sup>. Guard the small ones <sup class="cite"><a href="#source-dialog" data-cite="2012-12-14-pirke-avot-2-1b-loose-change-torah" title="Source: Loose Change Torah">17</a></sup>. Let the Sabbath shape the week <sup class="cite"><a href="#source-dialog" data-cite="2011-12-13-exodus-20-8-10-taking-care-of-business-4" title="Source: Taking Care of Business">20</a></sup>. Keep the name with care <sup class="cite"><a href="#source-dialog" data-cite="2006-04-06-exodus-20-7-revering-the-name" title="Source: Revering the Name">47</a></sup>. Meet the neighbour with the gentleness that has power to do right when it hurts <sup class="cite"><a href="#source-dialog" data-cite="2006-12-17-2-corinthians-10-1-right-when-it-hurts" title="Source: Right When It Hurts">48</a></sup>. And when you teach, give healthy instruction <sup class="cite"><a href="#source-dialog" data-cite="2017-12-05-titus-2-1-getting-it-right-2" title="Source: Getting It Right">49</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

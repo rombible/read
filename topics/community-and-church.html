@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community and Church</title>
+<meta name="description" content="The church in the Bible is an assembly of people, not a building. The Greek word ekklesia means a called-out gathering, and the Hebrew words qahal and edah name the people themselves. A person finds identity inside that group, and the group lives as one body where the weak parts matter most. Leaders">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Community and Church</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Community and Church</h1>
+    <p class="lead">The church in the Bible is an assembly of people, not a building. The Greek word ekklesia means a called-out gathering, and the Hebrew words qahal and edah name the people themselves. A person finds identity inside that group, and the group lives as one body where the weak parts matter most. Leaders serve the table and the word, and the members carry each other&#x27;s loss. The study ends with the small habits that keep an assembly alive.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>An assembly, not a building</h2></div><div class="section-body"><p>The Greek word ekklesia does not mean church in the sense of a building or an institution. It means an assembly, a crowd called out for a purpose <sup class="cite"><a href="#source-dialog" data-cite="2020-02-03-galatians-1-2-ship-of-the-dead" title="Source: Ship of the Dead">1</a></sup>. Paul writes to the assemblies of Galatia, and the word names the gathered people in each place. Matthew 16:18 uses the same word for the group Jesus says he will build <sup class="cite"><a href="#source-dialog" data-cite="2017-05-01-matthew-16-18-required-ruether-not-religiously-correct" title="Source: Required Ruether (Not Religiously Correct)">2</a></sup>. A Spanish study says it plainly: a church is an event of congregation, called by God for his purposes <sup class="cite"><a href="#source-dialog" data-cite="2009-05-12-romanos-16-5-dia-28-el-evento-iglesia-2" title="Source: Día 28 – El Evento Iglesia (2)">3</a></sup>.</p><p>Hebrew has two words for the gathering, qahal and edah, and both name the people who come together. Paul writes to a qehillah when he writes to a congregation <sup class="cite"><a href="#source-dialog" data-cite="2008-06-09-thessalonians-4-1-no-rsvp" title="Source: No RSVP">4</a></sup>. The verse about meeting together in Hebrews 10:25 is often used to demand attendance at a service, but its point is the assembly of people who encourage one another <sup class="cite"><a href="#source-dialog" data-cite="2022-12-04-hebrews-10-25-the-empty-church" title="Source: The Empty Church">5</a></sup>. The Sunday meeting is one form of that assembly, and the English word worship covers far more than the meeting <sup class="cite"><a href="#source-dialog" data-cite="2008-02-13-worship" title="Source: WORSHIP?">6</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>One people, one name</h2></div><div class="section-body"><p>Psalm 130:8 says God will redeem Israel from all his iniquities, and the grammar joins a plural name to a singular pronoun. The article reads that as a picture of community: God looks at his children and calls them by one name <sup class="cite"><a href="#source-dialog" data-cite="2006-01-12-psalm-130-8-emotional-theology-unity-in-community-3" title="Source: Emotional Theology: Unity in Community">7</a></sup>. Without community, a person is never part of God&#x27;s tribe <sup class="cite"><a href="#source-dialog" data-cite="2006-01-12-psalm-130-8-emotional-theology-unity-in-community-3" title="Source: Emotional Theology: Unity in Community">7</a></sup>.</p><p>Identity itself is social in this world. Boaz asks whose young woman Ruth is, and the question assumes that a person is known through the house she belongs to <sup class="cite"><a href="#source-dialog" data-cite="2012-09-28-ruth-2-5-who-are-you-2" title="Source: Who Are You?">8</a></sup>. The same outlook keeps Israel in view when the prophets speak of the nations, so the ethnos of Matthew 21:43 is not a new people that replaces her <sup class="cite"><a href="#source-dialog" data-cite="2011-10-18-matthew-21-43-who-loses" title="Source: Who Loses?">9</a></sup>. A community that loses this view drifts toward private religion <sup class="cite"><a href="#source-dialog" data-cite="2006-11-01-john-17-21-homogenized" title="Source: Homogenized">10</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>One body, many parts</h2></div><div class="section-body"><p>Romans 12:4-5 compares the community to a body. Feet cannot do the work of hands, and each member must use the gift given so the whole body lines up with God&#x27;s purpose <sup class="cite"><a href="#source-dialog" data-cite="2008-08-27-romans-12-4-5-summing-up" title="Source: Summing Up">11</a></sup>. The weaker parts are not spare parts. Paul calls them indispensable, and the parts we think less honorable receive greater honor <sup class="cite"><a href="#source-dialog" data-cite="2015-01-05-1-corinthians-12-22-23-biblical-body-building" title="Source: Biblical Body Building">12</a></sup>. Healing follows the same logic: the leper asked to be made clean because his disease had removed him from the fellowship <sup class="cite"><a href="#source-dialog" data-cite="2005-05-20-luke-5-12-make-me-clean" title="Source: Purity Outside">13</a></sup>.</p><p>Suffering travels through the body. If one member suffers, all suffer, and to sit still while a brother suffers is sin by omission <sup class="cite"><a href="#source-dialog" data-cite="2008-11-04-corinthians-12-26-equal-consequences" title="Source: Equal Consequences">14</a></sup>. Leaders exist to equip the members for service, not to do all the serving while the rest consume <sup class="cite"><a href="#source-dialog" data-cite="2009-06-20-ephesians-4-11-12-who-lives-next-door-2" title="Source: Who Lives Next Door? (2)">15</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The table and the leaders</h2></div><div class="section-body"><p>The apostles gave themselves to prayer and to the ministry of the word, and they handed the tables to others <sup class="cite"><a href="#source-dialog" data-cite="2015-03-11-acts-6-4-why-3" title="Source: Why?">16</a></sup>. The story of the woman at the table turns on a place at the table or under it, and a community is judged by where it seats people <sup class="cite"><a href="#source-dialog" data-cite="2011-05-14-mark-7-28-the-air-conditioned-church" title="Source: The Air-Conditioned Church">17</a></sup>.</p><p>A leader&#x27;s sin is not private. Leviticus 4:3 says the anointed priest who sins brings guilt on the people <sup class="cite"><a href="#source-dialog" data-cite="2015-11-03-leviticus-4-3-did-you-notice" title="Source: Did You Notice?">18</a></sup>. Ezra took drastic action because the community stood at the edge of idolatry <sup class="cite"><a href="#source-dialog" data-cite="2015-05-06-ezra-10-10-the-holiness-code" title="Source: The Holiness Code">19</a></sup>. Paul faced a faction that demanded circumcision before full membership, and he named the damage done to whole families <sup class="cite"><a href="#source-dialog" data-cite="2017-08-04-titus-1-10-11-reading-according-to-culture" title="Source: Reading According to Culture">20</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>What holds it together</h2></div><div class="section-body"><p>Ephesians 4 asks for humility, meekness and makrothumia, the long patience that puts up with people <sup class="cite"><a href="#source-dialog" data-cite="2006-06-03-ephesians-4-1-3-the-charter-of-the-church-8" title="Source: The Charter of the Church (8)">21</a></sup>. Jesus prays that his followers may be one, and he means a unity of heart rather than a shared label <sup class="cite"><a href="#source-dialog" data-cite="2006-11-01-john-17-21-homogenized" title="Source: Homogenized">10</a></sup>.</p><figure class="pullquote"><blockquote>It is unity of heart that brings me into unity with other followers – and I don’t really care what religious label the world puts on any of us.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2006-11-01-john-17-21-homogenized">Homogenized</a> <span class="refnum">[10]</span></figcaption></figure><p>Paul calls Philemon a koinonos, a partner, and asks him to receive Onesimus as he would receive Paul <sup class="cite"><a href="#source-dialog" data-cite="2022-01-26-philemon-1-17-in-this-together-2" title="Source: In This Together">22</a></sup>. The law of the pledge protects the poor man&#x27;s dignity, because the lender waits outside while the borrower brings the pledge out <sup class="cite"><a href="#source-dialog" data-cite="2009-07-16-deuteronomy-24-10-11-avoiding-collateral-damage" title="Source: Avoiding Collateral Damage">23</a></sup>. A tax for the tent shows the same local care, since without a census the community meets its own needs <sup class="cite"><a href="#source-dialog" data-cite="2011-03-23-exodus-30-16-tax-burden" title="Source: Tax Burden">24</a></sup>. Shame in this world is public, so failure is felt before the neighbours <sup class="cite"><a href="#source-dialog" data-cite="2018-07-13-psalm-31-17-failure-rate" title="Source: Failure Rate">25</a></sup>. The question of Cain still stands, because shamar places a person inside the community and even inside creation <sup class="cite"><a href="#source-dialog" data-cite="2009-10-12-genesis-4-9-filial-responsibility" title="Source: Filial Responsibility">26</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>When the assembly fails</h2></div><div class="section-body"><p>The church in Europe is empty, and one article ties that to a loss of authority for living <sup class="cite"><a href="#source-dialog" data-cite="2013-09-01-luke-18-8-rumblings" title="Source: Rumblings">27</a></sup>. Another points at the wish for glory and success, which Jacques Ellul saw as the trap <sup class="cite"><a href="#source-dialog" data-cite="2018-11-20-proverbs-8-34-35-strait-jackets" title="Source: Strait-jackets">28</a></sup>. A third argues that when the church set aside the teaching of Moses it began a long pandemic of mental illness <sup class="cite"><a href="#source-dialog" data-cite="2020-12-24-titus-2-11-12-your-mental-health" title="Source: Your Mental Health">29</a></sup>. The Essenes wanted private revelation before Scripture, and that habit still shapes how groups treat a word from the Lord <sup class="cite"><a href="#source-dialog" data-cite="2011-12-18-joel-1-1-essene-epistemology" title="Source: Essene Epistemology">30</a></sup>.</p><p>Labels hide the problem. The name Christian now describes a system far from the first Jewish followers of Yeshua <sup class="cite"><a href="#source-dialog" data-cite="2014-04-17-acts-26-2-label-mill" title="Source: Label Mill">31</a></sup>. Paul still tells the assembly to judge behaviour inside the group, while God judges those outside <sup class="cite"><a href="#source-dialog" data-cite="2013-04-26-1-corinthians-5-12-13-cultural-no-nos" title="Source: Cultural No-No’s">32</a></sup>. A secret sin damages everyone, not only the one who hides it <sup class="cite"><a href="#source-dialog" data-cite="2007-05-18-deuteronomy-27-15-unholy-ignorance" title="Source: Unholy Ignorance">33</a></sup>. A study of Romans 8:1 asks whether freedom from condemnation is real inside the assembly or only a theory <sup class="cite"><a href="#source-dialog" data-cite="2016-06-05-romans-8-1-theoretical-community-1" title="Source: Theoretical Community (1)">34</a></sup>. And rules made for Israel do not transfer to the nations without strain <sup class="cite"><a href="#source-dialog" data-cite="2012-08-14-deuteronomy-10-12-selective-ethics" title="Source: Selective Ethics">35</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>Practice of the assembly</h2></div><div class="section-body"><p>Confession is more than speech. Homologeo means to say the same thing, and in the first century it carried public weight <sup class="cite"><a href="#source-dialog" data-cite="2004-01-07-romans-10-9-confess" title="Source: Confess">36</a></sup>. Prayer for the group is its own kind of speech, the palal of a leader who stands before the people <sup class="cite"><a href="#source-dialog" data-cite="2011-01-05-2-chronicles-6-19-a-larger-vocabulary" title="Source: A Larger Vocabulary">37</a></sup>. Joy belongs to the festival community, where the whole people celebrates together <sup class="cite"><a href="#source-dialog" data-cite="2019-06-02-james-1-2-joyful-joyful-we-adore-thee-2" title="Source: Joyful, Joyful, We Adore Thee">38</a></sup>. When the group reasons together, the whole people can see the point <sup class="cite"><a href="#source-dialog" data-cite="2008-12-31-isaiah-1-18-closing-statement" title="Source: Closing Statement">39</a></sup>.</p><p>Start where you are. Meet the people near you, as readers did in Dayton and Adelaide <sup class="cite"><a href="#source-dialog" data-cite="2011-06-25-dabar-in-dayton" title="Source: Dabar in Dayton">40</a></sup> <sup class="cite"><a href="#source-dialog" data-cite="2010-09-23-invitation-from-adelaide-australia" title="Source: Invitation from Adelaide, Australia">41</a></sup>. Give what you have, because money buys time for the work <sup class="cite"><a href="#source-dialog" data-cite="2013-01-02-a-community-thank-you" title="Source: A COMMUNITY “THANK YOU”">42</a></sup>. Handle the assets of the group with care, since a bankruptcy shames the name of God <sup class="cite"><a href="#source-dialog" data-cite="2013-06-11-matthew-24-46-an-extra-beatitude" title="Source: An Extra Beatitude">43</a></sup>. A fellowship under a registered banner is still a church, as the believers in China show <sup class="cite"><a href="#source-dialog" data-cite="2014-11-10-surprise-surprise-2" title="Source: Surprise, Surprise">44</a></sup>. And when a friend is cut off, treat it as the loss the psalm describes <sup class="cite"><a href="#source-dialog" data-cite="2021-10-03-isaiah-45-6-7-a-bridge-too-far" title="Source: A Bridge Too Far">45</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hebrew vs Greek</title>
+<meta name="description" content="Two ways of looking meet in the Bible, and the articles call one Hebrew and the other Greek. Hebrew thinking ties a person to the deed, treats instruction as something to do, and reads the world as a place where God speaks. Greek thinking looks for the perfect idea behind the copy and splits the sou">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Hebrew vs Greek</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Hebrew vs Greek</h1>
+    <p class="lead">Two ways of looking meet in the Bible, and the articles call one Hebrew and the other Greek. Hebrew thinking ties a person to the deed, treats instruction as something to do, and reads the world as a place where God speaks. Greek thinking looks for the perfect idea behind the copy and splits the soul from the body. The New Testament writers thought in the first and wrote in the second, so a reader who carries only the Greek frame can miss what the text asks.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Two worlds in one book</h2></div><div class="section-body"><p>The articles describe a clash of cultures, not only a clash of words. The West inherits a Greek view of the world, and the church has read Scripture through that view for centuries <sup class="cite"><a href="#source-dialog" data-cite="2018-03-21-acts-17-19-20-the-man-of-athens-the-man-of-jerusalem-3" title="Source: The Man of Athens – The Man of Jerusalem">1</a></sup>. The New Testament authors thought in Hebrew and wrote in Greek, so their arguments keep a Hebrew shape inside Greek sentences <sup class="cite"><a href="#source-dialog" data-cite="2007-10-31-galatians-6-2-cultural-clash" title="Source: Cultural Clash">2</a></sup>.</p><p>Paul is the clearest case. He was at home in the Greek-speaking world and wrote careful Greek, but his thought patterns were Hebrew, and when Greek lacked the word he needed he made one <sup class="cite"><a href="#source-dialog" data-cite="2008-03-05-1-corinthians-13-4-8-the-grammar-of-love" title="Source: The Grammar of Love">3</a></sup>. The link between Hebrew thought and the New Testament letters often cannot be seen in Greek or in English at all <sup class="cite"><a href="#source-dialog" data-cite="2008-04-01-galatians-5-13-the-hebrew-connection" title="Source: The Hebrew Connection">4</a></sup>.</p><figure class="pullquote"><blockquote>We are part of a heritage that reaches back to ancient Greece; hundreds of years before Yeshua walked the pathways of Israel.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2018-03-21-acts-17-19-20-the-man-of-athens-the-man-of-jerusalem-3">The Man of Athens – The Man of Jerusalem</a> <span class="refnum">[1]</span></figcaption></figure></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The deed is the thing</h2></div><div class="section-body"><p>Hebrew joins a person to what the person does. Psalm 41 is addressed to the natsah, the one who leads the music, and the word is a verb: his directing is his existence <sup class="cite"><a href="#source-dialog" data-cite="2010-06-03-psalm-41-1-the-art-of-hebrew-thinking" title="Source: The Art Of Hebrew Thinking">5</a></sup>. English turns him into a man who holds an office. Hebrew says that he is what he does.</p><figure class="pullquote"><blockquote>In Hebrew, there is no difference at all between the leading, directing and overseeing and the one who leads, directs and oversees.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2010-06-03-psalm-41-1-the-art-of-hebrew-thinking">The Art Of Hebrew Thinking</a> <span class="refnum">[5]</span></figcaption></figure><p>This is why torah is not a body of information. It is instruction that a person must do, and the doing is the point <sup class="cite"><a href="#source-dialog" data-cite="2004-02-15-joshua-1-8-law" title="Source: Law">6</a></sup>. The same shape appears in the command to go. The Greek word points to a road that leads to God, while the Hebrew word points to a road that God has already given <sup class="cite"><a href="#source-dialog" data-cite="2011-07-27-matthew-28-19-going-going-gone-2" title="Source: Going, Going, Gone">7</a></sup>.</p><p>Truth belongs to this frame too. The Hebrew &#x27;emet means reliability and faithfulness, not a correct statement, and the psalms tie it to hesed, loyal love <sup class="cite"><a href="#source-dialog" data-cite="2013-03-03-philippians-4-8-total-recall" title="Source: Total Recall">8</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2013-07-12-psalm-57-3-pilates-problem" title="Source: Pilate’s Problem">9</a></sup>. Wisdom is a moral word as well: sakal has to do with making a right decision, not with a high score <sup class="cite"><a href="#source-dialog" data-cite="2009-04-05-romans-12-16-decision-making" title="Source: Decision-Making">10</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The idea above the copy</h2></div><div class="section-body"><p>Greek philosophy starts with a problem. Nothing in this world is perfect, yet people can think about perfection. Plato answered that perfect things exist as forms, and this world holds only copies <sup class="cite"><a href="#source-dialog" data-cite="2009-10-26-a-comment-on-dualism-in-the-letter-to-the-hebrews" title="Source: A Comment on Dualism in the letter to the Hebrews">11</a></sup>. From that answer comes dualism, a split view in which the soul is one thing and the body is another, and the soul ranks higher <sup class="cite"><a href="#source-dialog" data-cite="2012-08-04-matthew-10-28-losing-your-way-4" title="Source: Losing Your Way (4)">12</a></sup>.</p><p>The early church fathers read Paul as a Christian Plato and recast all Scripture through him <sup class="cite"><a href="#source-dialog" data-cite="2020-04-29-romans-8-10-plato-and-paul" title="Source: Plato and Paul">13</a></sup>. The result shows in small words. Hope became a feeling that projects a wish into an uncertain future <sup class="cite"><a href="#source-dialog" data-cite="2012-03-21-romans-5-5-the-end-in-sight" title="Source: The End in Sight">14</a></sup>. Freedom became the right to rule yourself <sup class="cite"><a href="#source-dialog" data-cite="2009-07-04-galatians-5-1-the-delusion-of-freedom" title="Source: The Delusion of Freedom">15</a></sup>, while the Hebrew idea ties freedom to service <sup class="cite"><a href="#source-dialog" data-cite="2009-07-30-john-8-36-more-than-i-am-2" title="Source: More Than I Am">16</a></sup>.</p><p>The pattern is not only old. A 2025 study returns to Plato&#x27;s view of religion as a wish that things would go better <sup class="cite"><a href="#source-dialog" data-cite="2025-01-31-psalm-119-166-platonic-religion" title="Source: Platonic Religion">17</a></sup>. A study of Job sets the Western picture of eternal life against the older Hebrew claim that the spirit returns to God <sup class="cite"><a href="#source-dialog" data-cite="2023-01-27-job-10-12-gift-of-the-giver-1" title="Source: Gift of the Giver (1)">18</a></sup>. A study of Isaiah argues that a single Hebrew word, ʾim, must be read as &#x27;if&#x27; <sup class="cite"><a href="#source-dialog" data-cite="2023-07-19-isaiah-1-19-20-conditionals-2" title="Source: Conditionals (2)">19</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Same words, different worlds</h2></div><div class="section-body"><p>Shame is a clear case. A Greek reader hears an inner feeling, but the word behind it means disgrace brought by judgment, a public matter <sup class="cite"><a href="#source-dialog" data-cite="2012-03-22-romans-5-5-greek-psychology" title="Source: Greek Psychology">20</a></sup>. The Hebrew bosh is public humiliation and loss of standing <sup class="cite"><a href="#source-dialog" data-cite="2014-03-27-psalm-25-20-public-relations-management" title="Source: Public Relations Management">21</a></sup>, and Paul can say that Christ took the judgment that would have been ours <sup class="cite"><a href="#source-dialog" data-cite="2005-03-19-philippians-1-20-not-be-put-to-shame" title="Source: Why We Aren’t Ashamed">22</a></sup>.</p><p>The assembly is another case. Ekklesia is the Greek word for church, but it never carries the unity of the &#x27;edah, the gathered congregation <sup class="cite"><a href="#source-dialog" data-cite="2009-05-10-the-church" title="Source: The Church">23</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2014-10-01-exodus-35-1-a-personal-savior" title="Source: A Personal Savior?">24</a></sup>. The prophet is a third: prophetes named a man who spoke for a god long before it meant a man who predicts <sup class="cite"><a href="#source-dialog" data-cite="2008-01-05-the-prophet-proclaimer" title="Source: THE PROPHET: Proclaimer">25</a></sup>.</p><p>Even a noun can hide a verb. The radiance of Hebrews 1:3 rests on a Hebrew verb, kavah, to burn, and a Hebrew verb expresses motion <sup class="cite"><a href="#source-dialog" data-cite="2010-05-01-hebrews-1-3-are-you-sitting-down" title="Source: Are You Sitting Down?">26</a></sup>. Strip the motion out and the picture turns into a static quality.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>What the split did to doctrine</h2></div><div class="section-body"><p>The doctrine of a sinful nature is the largest result. Augustine and Luther built it without the rabbinic reading of Genesis, and the rabbis who worked the same text for centuries did not reach it <sup class="cite"><a href="#source-dialog" data-cite="2014-05-12-origins-of-the-idea-of-sinful-nature" title="Source: Origins of the Idea of Sinful Nature">27</a></sup>. The Hebrew reading of Exodus 20:5 adds a condition: the children suffer if they keep sinning like their fathers <sup class="cite"><a href="#source-dialog" data-cite="2011-10-05-exodus-20-5-sin-and-heredity" title="Source: Sin and Heredity">28</a></sup>.</p><p>A second result is a gospel that saves souls and leaves bodies alone. If the body is a prison and the soul is the real person, then the state of the body matters little <sup class="cite"><a href="#source-dialog" data-cite="2012-08-04-matthew-10-28-losing-your-way-4" title="Source: Losing Your Way (4)">12</a></sup>. The Hebrew frame keeps the person whole, and it expects heaven to come to earth rather than to take people away from it <sup class="cite"><a href="#source-dialog" data-cite="2014-08-07-john-3-13-change-of-venue-2" title="Source: Change of Venue">29</a></sup>.</p><p>A third result is the private believer. A personal Savior assumes a person who stands alone, but Hebrew identity sits inside a family and an assembly <sup class="cite"><a href="#source-dialog" data-cite="2012-09-28-ruth-2-5-who-are-you-2" title="Source: Who Are You?">30</a></sup>. Sin, in the Hebrew frame, carries its own consequence, so forgiveness does not cancel the damage <sup class="cite"><a href="#source-dialog" data-cite="2010-03-07-psalm-31-11-inevitability" title="Source: Inevitability">31</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2006-03-22-romans-6-23-earned-income" title="Source: Earned Income">32</a></sup>. Judgment aims to restore, and not only to declare guilt <sup class="cite"><a href="#source-dialog" data-cite="2009-07-12-genesis-16-5-hebrew-thinking" title="Source: Hebrew Thinking">33</a></sup>.</p><p>The difference reaches the definition of a person. Boyarin&#x27;s work, cited in a 2026 study, says that rabbinic Judaism defined a human being as a body animated by a soul, while Hellenistic Jews and Greek-speaking Christians made the essence a soul inside a body <sup class="cite"><a href="#source-dialog" data-cite="2026-10-13-1-corinthians-10-18-oh-the-footnote" title="Source: Oh the Footnote">34</a></sup>. A 2026 study of Ecclesiastes adds a warning: the idea that the soul rises upward at death is not Semitic in origin, but came from popular Hellenistic religion <sup class="cite"><a href="#source-dialog" data-cite="2026-07-17-ecclesiastes-3-21-a-hint-of-heaven" title="Source: A Hint of Heaven">35</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Where readers go wrong</h2></div><div class="section-body"><p>Greek habits can settle a translation before the reader sees the question. One rendering moves a phrase in Revelation 13:8 and changes what was written from the foundation of the world <sup class="cite"><a href="#source-dialog" data-cite="2012-08-25-1-peter-1-20-rewriting-history" title="Source: Rewriting History">36</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2013-01-07-revelation-13-8-naming-the-beast" title="Source: Naming the Beast">37</a></sup>. The same pressure turns &#x27;hard to explain&#x27; into a comment on spiritual dullness, when the word belongs to translation <sup class="cite"><a href="#source-dialog" data-cite="2011-03-22-hebrews-5-11-herman-who" title="Source: Herman Who?">38</a></sup>.</p><p>Hebrew also leaves out the verb to be where English supplies it. The psalm says ki-tov YHWH, that good is YHWH, with no link between the two <sup class="cite"><a href="#source-dialog" data-cite="2010-05-14-psalm-34-9-the-meaning-of-is" title="Source: The Meaning Of “Is”">39</a></sup>. Yet grammar alone does not prove a worldview. Barr attacked the claim that a language carries a culture, so every contrast here has to be shown from the text <sup class="cite"><a href="#source-dialog" data-cite="2010-11-27-james-barr-the-semantics-of-biblical-language" title="Source: James Barr: The Semantics of Biblical Language">40</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>How to test a Hebrew reading</h2></div><div class="section-body"><p>Read from inside the culture first. Take the verse as a participant in the Hebrew world before you take it as a Greek argument <sup class="cite"><a href="#source-dialog" data-cite="2010-09-24-exodus-3-2-primaries" title="Source: Primaries">41</a></sup>. Ask what the word does and what act it asks for, not only what it denotes <sup class="cite"><a href="#source-dialog" data-cite="2010-06-03-psalm-41-1-the-art-of-hebrew-thinking" title="Source: The Art Of Hebrew Thinking">5</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2004-02-15-joshua-1-8-law" title="Source: Law">6</a></sup>.</p><ul class="points"><li>Look for a command that produces the feeling, not a feeling that produces the command <sup class="cite"><a href="#source-dialog" data-cite="2015-04-08-deuteronomy-16-11-feeling-commandments" title="Source: Feeling Commandments">42</a></sup>.</li><li>Treat purity language as standing and blame, not as inner mood <sup class="cite"><a href="#source-dialog" data-cite="2018-02-25-matthew-5-8-character-1" title="Source: Character (1)">43</a></sup>.</li><li>Keep the covenant&#x27;s reach across time, including people not yet born <sup class="cite"><a href="#source-dialog" data-cite="2010-06-22-deuteronomy-29-15-promises-kept" title="Source: Promises Kept">44</a></sup>.</li><li>Take conversion as a turn of the whole life, an about-face <sup class="cite"><a href="#source-dialog" data-cite="2014-05-03-acts-3-19-hebrew-conversion" title="Source: Hebrew “Conversion”">45</a></sup>.</li><li>Check the heart as the centre that God judges, not the wording of a claim <sup class="cite"><a href="#source-dialog" data-cite="2008-07-17-acts-15-8-not-quite-right" title="Source: Not Quite Right">46</a></sup>.</li></ul><p>Then check your own frame. If a reading makes the body worthless, the soul the only real self, or the individual the only unit, ask where that came from <sup class="cite"><a href="#source-dialog" data-cite="2020-04-29-romans-8-10-plato-and-paul" title="Source: Plato and Paul">13</a></sup>. The Hebrew mind can hold wonder where another mind demands a closed system <sup class="cite"><a href="#source-dialog" data-cite="2009-08-08-acts-23-6-cluster-theology" title="Source: Cluster Theology">47</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

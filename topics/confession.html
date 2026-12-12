@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confession</title>
+<meta name="description" content="Confession means saying the same thing that God says, not making an apology. It is public speech that binds the speaker to the truth, and it brings hidden things into the light. The verse in 1 John 1:9 puts the promise behind a condition: if we confess, God forgives and cleanses. The mouth and the h">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Confession</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Confession</h1>
+    <p class="lead">Confession means saying the same thing that God says, not making an apology. It is public speech that binds the speaker to the truth, and it brings hidden things into the light. The verse in 1 John 1:9 puts the promise behind a condition: if we confess, God forgives and cleanses. The mouth and the heart belong together, and a confession that never reaches the feet is empty. Confession restores what sin took and gives the church a way to carry one another.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Speaking the same word</h2></div><div class="section-body"><p>Confession begins with agreement, not with an apology. The Greek word homologeo means to say the same thing, and the Bible uses it for speaking in step with someone else <sup class="cite"><a href="#source-dialog" data-cite="2004-01-07-romans-10-9-confess" title="Source: Confess">1</a></sup>. James uses exomologeo, to speak out the same word, and ties it to a promise rather than to regret <sup class="cite"><a href="#source-dialog" data-cite="2005-08-06-james-5-16-signing-the-treaty" title="Source: Signing the Treaty">2</a></sup>. Modern readers hear a talk; the first readers heard a contract <sup class="cite"><a href="#source-dialog" data-cite="2023-05-29-1-john-1-9-hitchhikers-guide-30" title="Source: Hitchhiker’s Guide (30)">3</a></sup>.</p><figure class="pullquote"><blockquote>Confession is not saying, “I’m sorry.” An apology carries no lasting commitment.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-08-06-james-5-16-signing-the-treaty">Signing the Treaty</a> <span class="refnum">[2]</span></figcaption></figure><p>So confession names three things at once: I admit the truth, I promise to honour it, and I accept the terms of a treaty of surrender <sup class="cite"><a href="#source-dialog" data-cite="2005-08-06-james-5-16-signing-the-treaty" title="Source: Signing the Treaty">2</a></sup>. An apology can end with a feeling, while this speech binds the speaker to the word he has just used <sup class="cite"><a href="#source-dialog" data-cite="2004-01-07-romans-10-9-confess" title="Source: Confess">1</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Confession is spoken in public</h2></div><div class="section-body"><p>James tells believers to confess their sins to one another, not only to God <sup class="cite"><a href="#source-dialog" data-cite="2005-08-06-james-5-16-signing-the-treaty" title="Source: Signing the Treaty">2</a></sup>. Joshua tells Achan to give glory to God and then to say what he did, and the article calls that public confession praise <sup class="cite"><a href="#source-dialog" data-cite="2005-08-07-joshua-7-19-glory-praise-and-confession" title="Source: Glory, Praise and Confession">4</a></sup>. It adds a hard warning: when a church stops practising confession, it soon stops practising much else <sup class="cite"><a href="#source-dialog" data-cite="2005-08-07-joshua-7-19-glory-praise-and-confession" title="Source: Glory, Praise and Confession">4</a></sup>.</p><p>The Hebrew of Joshua 7:19 uses na, a word that asks the sinner for permission to hear his confession <sup class="cite"><a href="#source-dialog" data-cite="2005-08-08-joshua-7-19-nasb-the-humble-request" title="Source: The Humble Request">5</a></sup>. The request is gentle and firm at the same time. Ruth shows the other side of public speech: she declares her commitment before a community, and that community looks for changed behaviour before it accepts the words <sup class="cite"><a href="#source-dialog" data-cite="2012-07-07-ruth-1-16-confession-of-faith" title="Source: Confession of Faith">6</a></sup>.</p><p>Public confession also carries risk. James 5:16 has been used as a tool of control, and one article traces how the confessional became a requirement imposed on people <sup class="cite"><a href="#source-dialog" data-cite="2021-03-31-james-5-16-a-history-of-spiritual-abuse" title="Source: A History of Spiritual Abuse">7</a></sup>. David can say that he sinned against God alone, yet the same psalm is sung by the whole congregation, so the private act still has a public face <sup class="cite"><a href="#source-dialog" data-cite="2015-09-18-leviticus-19-18-ignoring-leviticus-1918" title="Source: Ignoring Leviticus 19:18">8</a></sup>. The assembly is meant to be the place where mercy is found, not the place where it is demanded <sup class="cite"><a href="#source-dialog" data-cite="2008-03-18-psalm-6-3-active-compassion" title="Source: Active Compassion">9</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Bringing hidden things to light</h2></div><div class="section-body"><p>Paul says he renounced the hidden things of shame <sup class="cite"><a href="#source-dialog" data-cite="2005-07-21-2-corinthians-4-2-what-you-say-is-what-you-get" title="Source: What You Say Is What You Get">10</a></sup>. David goes further and asks God to search him and know his heart <sup class="cite"><a href="#source-dialog" data-cite="2007-10-06-psalm-139-23-elective-surgery-2" title="Source: Elective Surgery">11</a></sup>. Both prayers assume that a secret loses power when it is named. The cost is real: bringing a humiliating secret into the light takes a loss of image <sup class="cite"><a href="#source-dialog" data-cite="2007-10-06-psalm-139-23-elective-surgery-2" title="Source: Elective Surgery">11</a></sup>.</p><p>The Twelve Steps call this a fearless moral inventory, and one article insists that it is not a one-time event but daily work <sup class="cite"><a href="#source-dialog" data-cite="2008-03-14-the-fearless-moral-inventory" title="Source: The Fearless Moral Inventory">12</a></sup>. That work has a limit, though: the Step opening says I am powerless, while Paul’s word akrates means without self-control and assumes self-control is possible <sup class="cite"><a href="#source-dialog" data-cite="2014-11-09-2-timothy-3-3-the-foundation-of-twelve-step-theology" title="Source: The Foundation of Twelve Step Theology">13</a></sup>. Psalm 38 pictures a man who admits his guilt with his sorrow always in front of him <sup class="cite"><a href="#source-dialog" data-cite="2022-11-06-psalm-38-17-18-imperfect" title="Source: Imperfect">14</a></sup>. The verb nagad means to make known, so admission is an act of telling and not a mood <sup class="cite"><a href="#source-dialog" data-cite="2022-11-07-psalm-38-18-bent-out-of-shape" title="Source: Bent Out of Shape">15</a></sup>.</p><p>Proverbs 28:13 draws the line: the one who hides his wrong does not prosper, while the one who confesses and forsakes it finds mercy <sup class="cite"><a href="#source-dialog" data-cite="2012-07-27-proverbs-28-13-phonetic-confusion" title="Source: Phonetic Confusion">16</a></sup>. The psalmists use strong words for what they admit: crime, guilt and affliction <sup class="cite"><a href="#source-dialog" data-cite="2022-05-24-psalm-31-11-hebrew-true-confession-2" title="Source: True Confession">17</a></sup>, and a mistake that deserves a shiggaion, a wild song of error <sup class="cite"><a href="#source-dialog" data-cite="2023-08-09-psalm-7-1-hebrew-text-are-you-paying-attention-to-the-fine-print" title="Source: Are You Paying Attention to the Fine Print?">18</a></sup>. Psalm 142 speaks of a self we do not recognise, hidden under the lid <sup class="cite"><a href="#source-dialog" data-cite="2016-03-01-psalm-142-4-a-hebrew-conundrum" title="Source: A Hebrew Conundrum">19</a></sup>. The singer of Psalm 73 says his feet almost slipped, and the psalm is the confession of that near fall <sup class="cite"><a href="#source-dialog" data-cite="2017-08-23-psalm-73-2-evaporating" title="Source: Evaporating">20</a></sup>. Repentance and confession also belong together, because the Hebrew word yadah can carry both praise and the naming of guilt <sup class="cite"><a href="#source-dialog" data-cite="2026-01-11-psalm-51-2-repentance" title="Source: Repentance">21</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The if in the verse</h2></div><div class="section-body"><p>1 John 1:9 opens with a condition. John uses the same small word ean, if, through the whole paragraph, so the promise waits on a response <sup class="cite"><a href="#source-dialog" data-cite="2005-12-02-1-john-1-9-no-excuse-confession" title="Source: No Excuse Confession">22</a></sup>. The verse does not assume that some believers have no sin <sup class="cite"><a href="#source-dialog" data-cite="2005-12-02-1-john-1-9-no-excuse-confession" title="Source: No Excuse Confession">22</a></sup>. John writes sins in the plural, because confession deals with the whole list and not with one item <sup class="cite"><a href="#source-dialog" data-cite="2009-11-24-1-john-1-9-the-fine-print" title="Source: The Fine Print">23</a></sup>.</p><p>The promise has two parts: God is faithful and righteous to forgive, and he cleanses from all unrighteousness <sup class="cite"><a href="#source-dialog" data-cite="2009-11-23-1-john-1-9-half-way-there" title="Source: Half Way There">24</a></sup>. Confession is the emergency call, not the last resort of a hopeless person <sup class="cite"><a href="#source-dialog" data-cite="2011-04-07-1-john-1-9-dialing-911" title="Source: Dialing 911">25</a></sup>. The word homologeo appears here too, and it means to acknowledge openly <sup class="cite"><a href="#source-dialog" data-cite="2011-04-07-1-john-1-9-dialing-911" title="Source: Dialing 911">25</a></sup>.</p><p>True confession can still become a formula. One article describes a childhood of reciting the verse until the words became another sin on the pile <sup class="cite"><a href="#source-dialog" data-cite="2017-10-23-1-john-1-9-true-confession" title="Source: True Confession">26</a></sup>. Another asks whether confession needs specific acts spoken aloud, and answers that public confession belongs to the practice <sup class="cite"><a href="#source-dialog" data-cite="2017-05-15-1-john-1-9-the-big-if" title="Source: The Big “If”">27</a></sup>. What matters is agreeing with God’s assessment of the act <sup class="cite"><a href="#source-dialog" data-cite="2023-05-29-1-john-1-9-hitchhikers-guide-30" title="Source: Hitchhiker’s Guide (30)">3</a></sup>.</p><figure class="pullquote"><blockquote>Without confession there is no forgiveness and without forgiveness there is no transformation.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-07-21-2-corinthians-4-2-what-you-say-is-what-you-get">What You Say Is What You Get</a> <span class="refnum">[10]</span></figcaption></figure></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Mouth and heart together</h2></div><div class="section-body"><p>Paul joins the mouth to the heart: believe in the heart and confess with the mouth <sup class="cite"><a href="#source-dialog" data-cite="2013-03-13-romans-10-10-the-other-shoe-2" title="Source: The Other Shoe">28</a></sup>. The order matters, because the words come from a settled trust and not from a script <sup class="cite"><a href="#source-dialog" data-cite="2019-12-23-romans-10-10-the-other-shoe-3" title="Source: The Other Shoe">29</a></sup>. In the first century this confession could cost a life, so saying that Jesus is Lord was a public risk <sup class="cite"><a href="#source-dialog" data-cite="2013-03-12-romans-10-9-benefits-evangelism" title="Source: Benefits Evangelism">30</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2019-12-22-romans-10-9-benefits-evangelism-2" title="Source: Benefits Evangelism">31</a></sup>. The same study was issued again years later, which shows how often the theme returns <sup class="cite"><a href="#source-dialog" data-cite="2024-03-11-romans-10-10-the-other-shoe-rewind" title="Source: The Other Shoe (Rewind)">32</a></sup>.</p><p>Jesus made the good confession before Pilate, and Paul holds that scene in front of Timothy <sup class="cite"><a href="#source-dialog" data-cite="2013-11-03-1-timothy-6-13-pay-attention-2" title="Source: Pay Attention">33</a></sup>. The phrase kale homologian returns when Paul charges Timothy to hold the confession he made before many witnesses <sup class="cite"><a href="#source-dialog" data-cite="2015-11-20-1-timothy-6-12-my-95" title="Source: My 95">34</a></sup>. Luther’s stand follows the same pattern: a public word spoken at cost <sup class="cite"><a href="#source-dialog" data-cite="2015-11-20-1-timothy-6-12-my-95" title="Source: My 95">34</a></sup>.</p><p>A confession that never reaches the feet is empty. Titus says that people profess to know God and deny him by their deeds <sup class="cite"><a href="#source-dialog" data-cite="2008-07-05-titus-1-16-worthless-words" title="Source: Worthless Words">35</a></sup>. Proverbs 3:5-6 uses yada, to know, for the same idea: to acknowledge God in all your ways is to trust him with your plans <sup class="cite"><a href="#source-dialog" data-cite="2019-04-03-proverbs-3-5-6-its-what-you-know-that-counts" title="Source: It’s What You Know That Counts">36</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2015-06-22-proverbs-3-5-6-a-reflection-by-rodney-baker" title="Source: A Reflection by Rodney Baker">37</a></sup>. Thanksgiving and confession also share the verb yadah, which appears in the public prayers of the congregation <sup class="cite"><a href="#source-dialog" data-cite="2007-01-14-chronicles-16-34-what-we-know" title="Source: What We Know">38</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>What confession changes</h2></div><div class="section-body"><p>Confession leads to forgiveness, and forgiveness leads to change <sup class="cite"><a href="#source-dialog" data-cite="2005-07-21-2-corinthians-4-2-what-you-say-is-what-you-get" title="Source: What You Say Is What You Get">10</a></sup>. The past then loses its grip, because Paul forgets what lies behind and reaches forward <sup class="cite"><a href="#source-dialog" data-cite="2006-09-22-philippians-3-13-six-feet-under" title="Source: Six Feet Under">39</a></sup>. God’s memory works the other way: he remembers his covenant when his people acknowledge their guilt <sup class="cite"><a href="#source-dialog" data-cite="2005-04-16-leviticus-26-42-remember" title="Source: When God Remembers">40</a></sup>.</p><p>The alternative is grim. Ezekiel speaks of being cut off from the people, and the article names the Hebrew phrase for acknowledging sin as the first step of repentance <sup class="cite"><a href="#source-dialog" data-cite="2009-08-02-ezekiel-14-8-living-hell" title="Source: Living Hell">41</a></sup>. Hosea shows God asking what he can do with a people whose goodness fades like morning mist <sup class="cite"><a href="#source-dialog" data-cite="2010-03-03-hosea-6-4-the-anguish-of-god" title="Source: The Anguish of God">42</a></sup>. Micah chooses to bear the anger of God until God pleads his case <sup class="cite"><a href="#source-dialog" data-cite="2008-04-08-micah-7-9-the-god-of-justice-3" title="Source: The God of Justice (3)">43</a></sup>.</p><p>Confession also restores what sin took. Numbers 5:7 joins confession to full restitution for the wrong <sup class="cite"><a href="#source-dialog" data-cite="2021-04-16-numbers-5-7-with-footnotes" title="Source: With Footnotes">44</a></sup>. Job is called complete and not sinless, so honesty about failure belongs to integrity <sup class="cite"><a href="#source-dialog" data-cite="2025-03-28-job-2-9-presently-perfect" title="Source: Presently Perfect">45</a></sup>. David asks God to search him, and grace meets him in the asking <sup class="cite"><a href="#source-dialog" data-cite="2013-08-03-psalm-61-1-missing-the-introduction-2" title="Source: Missing the Introduction">46</a></sup>. The blessed man is the one whose sin is covered <sup class="cite"><a href="#source-dialog" data-cite="2010-01-15-psalm-32-1-not-quite" title="Source: Not Quite">47</a></sup>.</p><p>Start with one hidden thing today. Name it to God in plain words, then name it to one trusted person <sup class="cite"><a href="#source-dialog" data-cite="2005-08-06-james-5-16-signing-the-treaty" title="Source: Signing the Treaty">2</a></sup>. Do not wait to become a better version of yourself, because the verse begins with if you confess <sup class="cite"><a href="#source-dialog" data-cite="2005-12-02-1-john-1-9-no-excuse-confession" title="Source: No Excuse Confession">22</a></sup>. Confession is not the price of grace; it is the place where grace is seen again <sup class="cite"><a href="#source-dialog" data-cite="2013-08-03-psalm-61-1-missing-the-introduction-2" title="Source: Missing the Introduction">46</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

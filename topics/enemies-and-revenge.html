@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enemies and Revenge</title>
+<meta name="description" content="The Bible takes enemies seriously and takes revenge away from the injured person. Jesus tells his hearers to love enemies, bless them and pray for them, and he grounds that command in the character of the Father. Vengeance belongs to God and comes in his time, never on the schedule of the one who wa">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Enemies and Revenge</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Enemies and Revenge</h1>
+    <p class="lead">The Bible takes enemies seriously and takes revenge away from the injured person. Jesus tells his hearers to love enemies, bless them and pray for them, and he grounds that command in the character of the Father. Vengeance belongs to God and comes in his time, never on the schedule of the one who was hurt. The hardest enemy is often inside, in the desires that war against the soul. The practice is a table set in front of enemies, food given to a hungry foe, and a heart that leaves judgment with God.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Love the enemy</h2></div><div class="section-body"><p>Jesus begins with a condition: I say to you who hear. The words are easy to repeat and hard to take in <sup class="cite"><a href="#source-dialog" data-cite="2004-10-08-luke-6-27-who-hear" title="Source: Who hear">1</a></sup>. To love an enemy is to decide that the powers of this world will not set the terms of your life <sup class="cite"><a href="#source-dialog" data-cite="2004-10-08-luke-6-27-who-hear" title="Source: Who hear">1</a></sup>. That decision is the door into the command.</p><p>Matthew adds the reason: so that you may be sons of your Father in heaven <sup class="cite"><a href="#source-dialog" data-cite="2010-01-31-sons" title="Source: Sons">2</a></sup>. The article presses the logic of a sovereign God. If God rules, then he also chooses the enemies you meet, and he picks them according to what you need <sup class="cite"><a href="#source-dialog" data-cite="2007-04-10-matthew-5-43-44-necessary-conflict" title="Source: Necessary Conflict">3</a></sup>.</p><figure class="pullquote"><blockquote>God picks your enemies according to your needs.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2007-04-10-matthew-5-43-44-necessary-conflict">Necessary Conflict</a> <span class="refnum">[3]</span></figcaption></figure><p>Compassion can reach past the border. Jeremiah 12:15 is the one place in the Old Testament where God&#x27;s compassion is promised to Israel&#x27;s neighbors and, more surprisingly, to Israel&#x27;s enemies <sup class="cite"><a href="#source-dialog" data-cite="2006-07-23-jeremiah-12-15-love-your-enemies" title="Source: Love Your Enemies">4</a></sup>. The Hebrew picture of compassion is the unborn child in the womb, a closeness that cannot be argued away <sup class="cite"><a href="#source-dialog" data-cite="2006-07-23-jeremiah-12-15-love-your-enemies" title="Source: Love Your Enemies">4</a></sup>. Jesus makes the same move when he commands his followers to love one another as he loved them <sup class="cite"><a href="#source-dialog" data-cite="2008-07-21-john-13-34-love-your-enemy" title="Source: Love Your Enemy">5</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Vengeance belongs to God</h2></div><div class="section-body"><p>Hebrews 10:30 quotes the line that vengeance belongs to God and he will repay. The article notes that this theme has dropped out of much preaching, though it once filled sermons <sup class="cite"><a href="#source-dialog" data-cite="2007-01-29-hebrews-10-30-return-to-sender" title="Source: Return to Sender">6</a></sup>. Deuteronomy adds the timing: in due time their foot will slip <sup class="cite"><a href="#source-dialog" data-cite="2008-04-12-deuteronomy-32-35-et-too" title="Source: Et too">7</a></sup>. The injured person is not given a date.</p><figure class="pullquote"><blockquote>If I allow God the right to be God, then I am assured that the evil will be punished, but I am not given any right to expect it now.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2008-04-12-deuteronomy-32-35-et-too">Et too</a> <span class="refnum">[7]</span></figcaption></figure><p>Nahum calls God jealous and avenging, and the article refuses to hide the line. It also refuses to divide it from mercy: vengeance must never be read apart from God&#x27;s purpose to show mercy <sup class="cite"><a href="#source-dialog" data-cite="2018-05-10-nahum-1-2-dont-mess-with-me" title="Source: Don’t Mess With Me">8</a></sup>. Psalm 94 uses the rare name el naqamot, God of vengeance, which modern translations soften <sup class="cite"><a href="#source-dialog" data-cite="2023-09-05-psalm-94-1-divinity-tamed" title="Source: Divinity Tamed">9</a></sup>.</p><p>Psalm 112:8 says the upright person looks at his adversaries, and the Hebrew says no more than that. The question the article asks is what kind of look it is: triumph, or grief over their sin <sup class="cite"><a href="#source-dialog" data-cite="2017-10-01-psalm-112-8-really-2" title="Source: Really?">10</a></sup>. The hard text of 1 Samuel 15, where Amalek is put under haram, utterly destroyed, rests on an ancient conviction that whatever God does is good <sup class="cite"><a href="#source-dialog" data-cite="2012-06-07-1-samuel-15-2-3-god-of-vengeance" title="Source: God of Vengeance">11</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>A table in front of enemies</h2></div><div class="section-body"><p>Psalm 23:5 sets a table in the presence of enemies. The article notes that the host does the cooking, and the best of the meal is in the preparation, not only in the eating <sup class="cite"><a href="#source-dialog" data-cite="2006-10-22-psalm-23-5-face-time-2" title="Source: Face Time">12</a></sup>. God feeds his guest while the enemy watches <sup class="cite"><a href="#source-dialog" data-cite="2006-10-22-psalm-23-5-face-time-2" title="Source: Face Time">12</a></sup>.</p><p>Proverbs 25:21 goes further: feed the hungry enemy and give water to the thirsty one, and the coals you heap on his head are the coals of a blessing <sup class="cite"><a href="#source-dialog" data-cite="2011-07-15-proverbs-25-21-22-red-hot-blessing" title="Source: Red Hot Blessing">13</a></sup>. Proverbs 16:7 promises that a man whose ways please the Lord can have peace even with enemies <sup class="cite"><a href="#source-dialog" data-cite="2006-04-26-proverbs-16-7-negotiating-with-terrorists" title="Source: Negotiating with Terrorists">14</a></sup>. The psalmist adds that God has not handed him over to the enemy but set his feet in a wide place <sup class="cite"><a href="#source-dialog" data-cite="2018-07-02-psalm-31-8-shut-up" title="Source: Shut Up">15</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The enemy inside</h2></div><div class="section-body"><p>Peter calls the desires of the flesh an army at war with the soul, and the Greek verb strateuomai gives us the language of strategy <sup class="cite"><a href="#source-dialog" data-cite="2006-02-24-1-peter-2-11-the-enemy-generals" title="Source: The Enemy Generals">16</a></sup>. The same tactics will not work here: victory is the moment-by-moment surrender of the fight <sup class="cite"><a href="#source-dialog" data-cite="2006-02-24-1-peter-2-11-the-enemy-generals" title="Source: The Enemy Generals">16</a></sup>. Paul says the mind set on the flesh is hostile to God and cannot submit to his law <sup class="cite"><a href="#source-dialog" data-cite="2015-05-19-romans-8-6-8-inner-rebellion" title="Source: Inner Rebellion">17</a></sup>.</p><p>The works of the flesh include more than the obvious sins. Adultery, for Paul, is a wish to tell God how we will use our own bodies <sup class="cite"><a href="#source-dialog" data-cite="2009-01-23-galatians-5-19-21-erga-tes-sarkos-works-of-the-flesh" title="Source: Erga tes Sarkos: Works of the Flesh">18</a></sup>. James is blunt: friendship with the world makes a person an enemy of God <sup class="cite"><a href="#source-dialog" data-cite="2013-02-19-james-4-4-clothes-make-the-man-3" title="Source: Clothes Make the Man">19</a></sup>. Romans 7 describes a person who does the very thing he hates, and the article asks whether sin forces him or whether he simply discovers what he wanted <sup class="cite"><a href="#source-dialog" data-cite="2020-08-12-romans-7-14-15-not-possible" title="Source: Not Possible">20</a></sup>. Titus 3 lists the same condition before grace: hateful and hating one another <sup class="cite"><a href="#source-dialog" data-cite="2022-03-04-titus-3-3-its-been-a-long-time-coming" title="Source: It’s Been A Long Time Coming">21</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>When enemies surround</h2></div><div class="section-body"><p>The psalms do not pretend the danger is small. Cords of Sheol tie a person to the presence of death <sup class="cite"><a href="#source-dialog" data-cite="2015-12-20-psalm-18-5-knotted" title="Source: Knotted">22</a></sup>. To be overwhelmed is to feel that God is absent and the person is alone <sup class="cite"><a href="#source-dialog" data-cite="2016-02-29-psalm-142-3-heart-attack" title="Source: Heart Attack">23</a></sup>. The watchers of Psalm 71 are not guarding the psalmist; they plot against his life <sup class="cite"><a href="#source-dialog" data-cite="2022-08-10-psalm-71-10-the-watchers" title="Source: The Watchers">24</a></sup>.</p><p>The response in these songs is speech, not revenge. The psalmist calls on God every day with the same little verb, qara <sup class="cite"><a href="#source-dialog" data-cite="2021-09-22-psalm-88-9-for-and-against" title="Source: For and Against">25</a></sup>. He asks God not to be far off and calls him my salvation, a word that in Hebrew carries rescue more than doctrine <sup class="cite"><a href="#source-dialog" data-cite="2022-11-14-psalm-38-21-22-salvation-synonyms" title="Source: Salvation Synonyms">26</a></sup>. The deep that threatens to swallow him is the chaos of Genesis 1:2 <sup class="cite"><a href="#source-dialog" data-cite="2023-11-28-psalm-69-15-16-let-me-reiterate" title="Source: Let Me Reiterate">27</a></sup>.</p><p>David does something about God rather than something about the enemy: he wakes the harp and sings <sup class="cite"><a href="#source-dialog" data-cite="2013-07-18-psalm-57-8-the-sleeper" title="Source: The Sleeper">28</a></sup>. He also names the pain of indifference, which hurts more than hatred <sup class="cite"><a href="#source-dialog" data-cite="2021-01-24-psalm-102-2-fault-lines" title="Source: Fault Lines">29</a></sup>. Isaiah says God helps, and because of that help his servant is not ashamed <sup class="cite"><a href="#source-dialog" data-cite="2003-02-22-isaiah-50-7-help-3" title="Source: Help">30</a></sup>. John shows Jesus stepping out to meet the crowd with the words I am he, present tense and unafraid <sup class="cite"><a href="#source-dialog" data-cite="2007-10-11-john-18-4-5-in-the-presence-of-my-enemies" title="Source: In The Presence Of My Enemies">31</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to live among enemies</h2></div><div class="section-body"><p>Instruction draws a line, and the line is Torah. Those who keep instruction strive against the wicked, while those who abandon it praise them <sup class="cite"><a href="#source-dialog" data-cite="2007-08-22-proverbs-28-4-the-dividing-line" title="Source: The Dividing Line">32</a></sup>. A disciple of the kingdom brings out old and new treasure, which means Torah interpretation sits at the heart of following Jesus <sup class="cite"><a href="#source-dialog" data-cite="2011-03-29-matthew-13-52-keep-your-enemies-closer" title="Source: Keep Your Enemies Closer">33</a></sup>. The word hate in Luke 14:26 is miseo, and the article will not soften it into love less <sup class="cite"><a href="#source-dialog" data-cite="2011-10-07-luke-14-26-explaining-it-away" title="Source: Explaining It Away">34</a></sup>.</p><p>Love of God and love of the world cannot both win; the person who keeps his life loses it <sup class="cite"><a href="#source-dialog" data-cite="2005-07-17-john-12-25-the-great-paradox-2" title="Source: The Great Paradox">35</a></sup>. Love of neighbor is active: aresko in Romans 15:2 means to please another for his good, not to please yourself <sup class="cite"><a href="#source-dialog" data-cite="2010-05-13-romans-15-2-passive-to-active" title="Source: Passive To Active">36</a></sup>. The outsider is included: the Gentiles also received the word, and the little word also carries the surprise <sup class="cite"><a href="#source-dialog" data-cite="2019-03-15-acts-11-1-one-of-the-also" title="Source: One of the “Also”">37</a></sup>.</p><p>Not every enemy is sincere. Psalm 66 says the enemies of God give feigned obedience, the homage of people who have no choice <sup class="cite"><a href="#source-dialog" data-cite="2020-01-06-psalm-66-3-your-lying-eyes" title="Source: Your Lying Eyes">38</a></sup>. Jonah runs from his task, and the verb barah is almost always used of fleeing an enemy <sup class="cite"><a href="#source-dialog" data-cite="2020-03-30-jonah-1-3a-the-samson-connection" title="Source: The Samson Connection">39</a></sup>. Truth is not a slogan here: emunah means faithfulness, which is not the same as the Greek idea of truth <sup class="cite"><a href="#source-dialog" data-cite="2016-07-19-john-14-6-says-who" title="Source: Says Who?">40</a></sup>.</p><p>Love does not mean letting everything pass. The proverb says the parent who withholds the rod hates the child, and discipline is the loving act <sup class="cite"><a href="#source-dialog" data-cite="2014-07-04-proverbs-13-24-let-the-courts-decide" title="Source: Let the Courts Decide">41</a></sup>. Wisdom puts it in one line: the fear of the Lord is hating evil <sup class="cite"><a href="#source-dialog" data-cite="2023-05-17-hitchhikers-guide-25" title="Source: Hitchhiker’s Guide (25)">42</a></sup>. David&#x27;s enemies looked for help and found none, and the article links them to Cain, who found no favor <sup class="cite"><a href="#source-dialog" data-cite="2008-11-13-samuel-22-42-cloud-cover" title="Source: Cloud Cover">43</a></sup>. One notice announces a book called The Perfect Enemy, about the role of the ezer <sup class="cite"><a href="#source-dialog" data-cite="2009-04-19-the-perfect-enemy-contributions" title="Source: The Perfect Enemy: A call for contributions">44</a></sup>. The last word is practical: pray for the one who harms you, feed him if he is hungry, and leave the repayment with God.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

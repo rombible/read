@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joy</title>
+<meta name="description" content="Joy in Scripture is not a mood that comes and goes. It grows from the presence of God, from his gifts and from the company of his people. The study looks at the Hebrew words for delight, at joy that survives loss, and at the ordinary places where joy is found: a meal, a name, a child, a home. It end">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Joy</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Joy</h1>
+    <p class="lead">Joy in Scripture is not a mood that comes and goes. It grows from the presence of God, from his gifts and from the company of his people. The study looks at the Hebrew words for delight, at joy that survives loss, and at the ordinary places where joy is found: a meal, a name, a child, a home. It ends with the practice of gratitude and shared gladness.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Delight is the door</h2></div><div class="section-body"><p>The psalm that links delight to desire uses a rare Hebrew verb, &#x27;anag, which describes a garment that is soft and costly <sup class="cite"><a href="#source-dialog" data-cite="2003-01-05-psalm-37-4-delight" title="Source: Delight">1</a></sup>. Delight in God is not a duty added to life; Jesus calls it the discovery of a treasure hidden in a field <sup class="cite"><a href="#source-dialog" data-cite="2003-01-05-psalm-37-4-delight" title="Source: Delight">1</a></sup>. The promise that follows is not a blank cheque. The wish God grants is not one of the options already on our list <sup class="cite"><a href="#source-dialog" data-cite="2010-07-29-psalm-37-4-the-wish-list" title="Source: The Wish List?">2</a></sup>.</p><p>The same word picture returns in another psalm study, where the costly cloth shows that delight is a settled favour toward its object <sup class="cite"><a href="#source-dialog" data-cite="2012-01-21-psalm-37-4-fine-silk" title="Source: Fine Silk">3</a></sup>. The law itself can be that object. The psalmist uses haphets for the pleasure he takes in God&#x27;s instruction <sup class="cite"><a href="#source-dialog" data-cite="2006-11-18-psalm-1-2-the-antidote-to-godlessness" title="Source: The Antidote to Godlessness">4</a></sup>. David calls the rules his sha&#x27;ashuim, his delights, from a verb that means to take joy in something <sup class="cite"><a href="#source-dialog" data-cite="2014-01-19-psalm-119-92-desiring-god-2" title="Source: Desiring God">5</a></sup>. Luzzatto makes the same case: the commandments are the road to the joy we actually want <sup class="cite"><a href="#source-dialog" data-cite="2015-05-31-psalm-119-16-mesillat-yesharim" title="Source: Mesillat Yesharim">6</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Joy is not the same as happiness</h2></div><div class="section-body"><p>Joy in these articles is a product of presence, not of circumstances. Psalm 16 ties fullness of joy to the face of God, and the Hebrew phrase means an abundance of joys <sup class="cite"><a href="#source-dialog" data-cite="2009-05-09-psalm-16-11-re-creation" title="Source: Re-birth Day">7</a></sup>. Another study of the same verse says joy comes from involvement with the Lord and with community, and it cannot be manufactured <sup class="cite"><a href="#source-dialog" data-cite="2015-06-15-psalm-16-11-three-dog-night" title="Source: Three Dog Night">8</a></sup>.</p><figure class="pullquote"><blockquote>You will make known to me the path of life; in Your presence is fullness of joy; in Your right hand there are pleasures forever.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2015-06-15-psalm-16-11-three-dog-night">Three Dog Night</a> <span class="refnum">[8]</span></figcaption></figure><p>Discipline looks sorrowful while it lasts, and later it yields peaceful fruit; happiness arrives when a person stops chasing it directly <sup class="cite"><a href="#source-dialog" data-cite="2007-09-19-hebrews-12-11-disciplined-rewarded" title="Source: Disciplined Rewarded">9</a></sup>. Habakkuk sings after the fig tree fails and the fields give nothing <sup class="cite"><a href="#source-dialog" data-cite="2010-03-05-habakkuk-3-18-end-of-days" title="Source: End of Days">10</a></sup>. Paul describes himself as sorrowful and yet always rejoicing, and the two Greek words, lupe and hedone, sit side by side <sup class="cite"><a href="#source-dialog" data-cite="2017-09-21-1-corinthians-6-10-committed-contradictions-part-1" title="Source: Committed Contradictions: Part 1">11</a></sup>. The apostles leave a beating while rejoicing that they were counted worthy of shame <sup class="cite"><a href="#source-dialog" data-cite="2019-06-14-acts-5-41-not-going-there" title="Source: Not Going There">12</a></sup>. Paul even boasts of weakness with pleasure, because power rests there <sup class="cite"><a href="#source-dialog" data-cite="2005-01-07-2-cor-12-9-most-gladly" title="Source: Most Gladly">13</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The joy of the Lord is strength</h2></div><div class="section-body"><p>Nehemiah tells a grieving people that the joy of the Lord is their strength, and the noun hedvah joins gladness to strength in the same way elsewhere <sup class="cite"><a href="#source-dialog" data-cite="2010-06-12-1-chronicles-16-27-open-the-gate" title="Source: Open The Gate">14</a></sup>. A king can rejoice in God&#x27;s strength rather than his own, which is the one boast a ruler could make <sup class="cite"><a href="#source-dialog" data-cite="2011-01-26-psalm-21-1-ruling-power" title="Source: Ruling Power">15</a></sup>. The singer of Psalm 21 claps and dances because what is inside him will not stay quiet <sup class="cite"><a href="#source-dialog" data-cite="2009-03-24-psalm-21-1-two-for-the-money" title="Source: Two For The Money">16</a></sup>.</p><p>Joy is also a shared thing. When one member of the body is honoured, the rest rejoice with him <sup class="cite"><a href="#source-dialog" data-cite="2004-07-16-1-corinthians-12-26-rejoice" title="Source: Rejoice">17</a></sup>. John ends his letter with grace, and he ties charis to joy and favour toward others <sup class="cite"><a href="#source-dialog" data-cite="2005-12-31-revelation-22-21-literal-translation-the-god-of-community" title="Source: The God of Community">18</a></sup>. Paul adds affection and compassion, splanchnon, to the life of a congregation <sup class="cite"><a href="#source-dialog" data-cite="2015-03-17-philippians-2-1-stand-by-me-4" title="Source: Stand By Me (4)">19</a></sup>. Gifts fit here too: charismata give a joyful experience of usefulness, and the Greek links joy, chairo, with pleasure, edone <sup class="cite"><a href="#source-dialog" data-cite="2019-06-05-romans-12-6a-party-time-2" title="Source: Party Time">20</a></sup> <sup class="cite"><a href="#source-dialog" data-cite="2016-04-28-romans-12-6-pleasing-pursuits" title="Source: Pleasing Pursuits">21</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The God who sings over you</h2></div><div class="section-body"><p>Zephaniah gives the boldest picture in the sample: God is in the midst of his people, and he exults over them with joy <sup class="cite"><a href="#source-dialog" data-cite="2004-02-03-zephaniah-3-17-in-your-midst" title="Source: In your midst">22</a></sup>. The prophet Isaiah says that God longs, chakah, to be gracious, as if he were waiting for the chance <sup class="cite"><a href="#source-dialog" data-cite="2006-04-27-isaiah-30-18-delighting-god" title="Source: Delighting God">23</a></sup>. That is not the mood of a distant judge.</p><figure class="pullquote"><blockquote>He has granted you another day so that you can know His presence in your midst.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2004-02-03-zephaniah-3-17-in-your-midst">In your midst</a> <span class="refnum">[22]</span></figcaption></figure><p>The word often translated blessed means happy in ordinary speech, and the old rendering has hidden that <sup class="cite"><a href="#source-dialog" data-cite="2005-03-27-1-timothy-1-11-ncv-blessed" title="Source: Be Happy God’s Way">24</a></sup>. Jesus calls the merciful happy because they are merciful, not because a reward is waiting <sup class="cite"><a href="#source-dialog" data-cite="2008-11-08-matthew-5-7-upside-down-justice-3" title="Source: Upside Down Justice (3)">25</a></sup>. He also warns that a person can stumble over him, and the Greek word pictures the trigger of a trap <sup class="cite"><a href="#source-dialog" data-cite="2005-09-05-matthew-11-6-jesus-the-offender" title="Source: Jesus the Offender">26</a></sup>. The way out is to stop earning and stop demanding that others earn <sup class="cite"><a href="#source-dialog" data-cite="2005-09-05-matthew-11-6-jesus-the-offender" title="Source: Jesus the Offender">26</a></sup>. Doing the will of the Father is not a wish; thelema names a settled purpose <sup class="cite"><a href="#source-dialog" data-cite="2007-02-23-matthew-7-21-volunteer-joy" title="Source: Volunteer Joy">27</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Joy in ordinary gifts</h2></div><div class="section-body"><p>Eden is a place made for delight. God puts the earth creature among trees that are good for food and pleasant to see, so the garden is a doorway to life <sup class="cite"><a href="#source-dialog" data-cite="2009-11-13-genesis-2-17-fruit-salad-1" title="Source: Fruit Salad (1)">28</a></sup>. Work belongs there as well; the verb avad describes service that brings a person back to the tent of the Father <sup class="cite"><a href="#source-dialog" data-cite="2009-12-09-genesis-2-15-passionate-productivity" title="Source: Passionate Productivity">29</a></sup>. The psalmist pictures a feast in God&#x27;s house and a river of delight, because Hebrew poetry rhymes ideas rather than sounds <sup class="cite"><a href="#source-dialog" data-cite="2007-12-14-psalm-36-8-life-by-the-drop" title="Source: Life By The Drop">30</a></sup>. Jesus prays that his joy may be fulfilled in his followers, which rules out a cheerless plan for them <sup class="cite"><a href="#source-dialog" data-cite="2008-06-27-john-17-13-the-good-life" title="Source: The Good Life">31</a></sup>.</p><p>The resurrection greeting is chairete, a word of joy rather than a polite hello <sup class="cite"><a href="#source-dialog" data-cite="2004-04-13-matthew-28-9-greetings-2" title="Source: Greetings">32</a></sup>. A name can carry joy too: Jacob renames the son of his sorrow as Benjamin, son of my right hand <sup class="cite"><a href="#source-dialog" data-cite="2017-03-23-genesis-35-18-a-fathers-delight" title="Source: A Father’s Delight">33</a></sup>. The woman made as &#x27;ezer kenegdo finds her happiness in the presence of the Father <sup class="cite"><a href="#source-dialog" data-cite="2015-09-13-genesis-2-18-keneged-and-kenegdo" title="Source: Keneged and Kenegdo">34</a></sup>. Love for God is commanded, and the command assumes pleasure, since desire for pleasure is what moves people <sup class="cite"><a href="#source-dialog" data-cite="2019-03-18-deuteronomy-6-5-jouissance" title="Source: Jouissance">35</a></sup>. A weekend of hospitality shows the same thing in small: a house full of guests and shared meals <sup class="cite"><a href="#source-dialog" data-cite="2015-11-09-fresno-fabulous" title="Source: Fresno Fabulous">36</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>When joy is hard to find</h2></div><div class="section-body"><p>Paul lists ingratitude among the marks of a bad age, and the Greek word a-charistos means a person who does not rejoice or give freely <sup class="cite"><a href="#source-dialog" data-cite="2014-11-03-2-timothy-3-2-life-without-joy" title="Source: Life Without Joy">37</a></sup>. A wise saying calls the one who fears always blessed, which sounds strange until fear is understood as watchful reverence <sup class="cite"><a href="#source-dialog" data-cite="2011-09-26-proverbs-28-14-the-joy-of-being-afraid" title="Source: The Joy of Being Afraid">38</a></sup>.</p><p>The shout of praise has a rough history. The verb behind shout joyfully usually describes a battle cry or a warning <sup class="cite"><a href="#source-dialog" data-cite="2018-02-01-psalm-66-1-an-apple-a-day" title="Source: An Apple a Day">39</a></sup>. The related noun can mean play, and the psalms use it for loud, unguarded celebration <sup class="cite"><a href="#source-dialog" data-cite="2018-09-10-psalm-95-1-playing-with-the-text" title="Source: Playing with the Text">40</a></sup>. David sets his rejoicing in a context of fear and war, with God at his right hand <sup class="cite"><a href="#source-dialog" data-cite="2007-01-25-psalm-16-8-9-prayer-in-context" title="Source: Prayer in Context">41</a></sup>. A proverb even speaks of rejoicing when the wicked perish, and the Mishnah treats testimony in such a case as a duty <sup class="cite"><a href="#source-dialog" data-cite="2016-10-09-proverbs-11-10-capital-crimes" title="Source: Capital Crimes">42</a></sup>. Good fruit fills the needs of others and delights God at the same time <sup class="cite"><a href="#source-dialog" data-cite="2013-01-24-james-3-17-a-trip-to-the-market" title="Source: A Trip to the Market">43</a></sup>. Worship without delight is form without function <sup class="cite"><a href="#source-dialog" data-cite="2012-09-11-jeremiah-9-24-true-religion" title="Source: True Religion">44</a></sup>. Micah asks for kindness loved with the intensity a person gives to a beloved face <sup class="cite"><a href="#source-dialog" data-cite="2007-05-15-micah-6-8-intimate-delight" title="Source: Intimate Delight">45</a></sup>. The next step is plain: name one gift today, thank God for it, and share the gladness with someone who needs it.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

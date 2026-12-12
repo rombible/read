@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purity and Cleanliness</title>
+<meta name="description" content="Scripture speaks of clean in two ways: ritual purity, which covers what a person touches and eats, and moral purity, which covers the heart. Uncleanness is tied to death, and holiness to life. The leper asked to be made clean, and Jesus touched him, so cleansing meant a return to the community. God ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Purity and Cleanliness</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Purity and Cleanliness</h1>
+    <p class="lead">Scripture speaks of clean in two ways: ritual purity, which covers what a person touches and eats, and moral purity, which covers the heart. Uncleanness is tied to death, and holiness to life. The leper asked to be made clean, and Jesus touched him, so cleansing meant a return to the community. God is the one who cleanses, and confession is the human side of that exchange. The aim is a clean heart and a life that stays clean.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Two kinds of clean</h2></div><div class="section-body"><p>Scripture speaks of clean in two ways. Ritual purity covers what a person touches, eats and handles; moral purity covers the heart <sup class="cite"><a href="#source-dialog" data-cite="2012-04-23-psalm-73-13-14-contagious" title="Source: Contagious">1</a></sup>. The Hebrew word `tahor` belongs to the ritual side, and it stands behind the food laws <sup class="cite"><a href="#source-dialog" data-cite="2004-10-30-proverbs-22-11-purity-of-heart" title="Source: Purity of heart">2</a></sup>. A corpse is the strongest source of uncleanness, so the Torah ties uncleanness to death and holiness to life <sup class="cite"><a href="#source-dialog" data-cite="2012-01-20-deuteronomy-30-19-holy-perfection-2" title="Source: Holy Perfection (2)">3</a></sup>. The Psalms use `bar`, a rare poetic word, for a commandment that is pure <sup class="cite"><a href="#source-dialog" data-cite="2011-01-23-psalm-19-8-the-face-of-the-moon" title="Source: The Face of the Moon">4</a></sup> and for a heart that is clean <sup class="cite"><a href="#source-dialog" data-cite="2012-03-29-psalm-73-1-who-are-we" title="Source: Who Are We?">5</a></sup>.</p><figure class="pullquote"><blockquote>My heart will never be worshipfully pure unless God does the cleaning.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2004-10-30-proverbs-22-11-purity-of-heart">Purity of heart</a> <span class="refnum">[2]</span></figcaption></figure></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The man who asked to be clean</h2></div><div class="section-body"><p>The leper asked the right question. He did not ask to be healed but to be cleansed, using `katharisai` <sup class="cite"><a href="#source-dialog" data-cite="2005-05-20-luke-5-12-make-me-clean" title="Source: Purity Outside">6</a></sup>. Leprosy removed a person from the community, so cleansing meant coming home <sup class="cite"><a href="#source-dialog" data-cite="2005-05-20-luke-5-12-make-me-clean" title="Source: Purity Outside">6</a></sup>. Jesus reached out and touched him, and the story paints a meeting of the unclean and the holy <sup class="cite"><a href="#source-dialog" data-cite="2006-02-07-luke-5-13-hidden-hebrew" title="Source: Hidden Hebrew">7</a></sup>. The touch was not light; the verb describes a grip that takes hold of sin <sup class="cite"><a href="#source-dialog" data-cite="2006-02-08-luke-5-13-the-grip-of-sin" title="Source: The Grip Of Sin">8</a></sup>.</p><p>James takes the same two steps: cleanse the hands, then purify the heart, and he aims the second command at the double-minded <sup class="cite"><a href="#source-dialog" data-cite="2005-05-22-james-4-8-cleanse" title="Source: Three Steps – Number Two">9</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2005-05-23-james-4-8-purify" title="Source: Three Steps – Number Three">10</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>What God cleanses</h2></div><div class="section-body"><p>Peter learns that no person should call common what God has cleansed <sup class="cite"><a href="#source-dialog" data-cite="2006-03-29-acts-10-15-99-and-44100ths-percent-pure" title="Source: 99 and 44/100ths Percent Pure">11</a></sup>. The verb also carries the opposite danger: a person can make something unclean again by an act of will <sup class="cite"><a href="#source-dialog" data-cite="2006-03-30-acts-10-15-what-you-must-do" title="Source: What You Must Do">12</a></sup>. Confession is the human side of the exchange. John says that God is faithful and just to forgive and to cleanse <sup class="cite"><a href="#source-dialog" data-cite="2007-03-16-john-1-9-part-three" title="Source: Part Three">13</a></sup>, and the article on confession says the word means to acknowledge openly <sup class="cite"><a href="#source-dialog" data-cite="2011-04-07-1-john-1-9-dialing-911" title="Source: Dialing 911">14</a></sup>. Paul explains the transfer: the sacrifice is made sin so that the sinner can become the righteousness of God <sup class="cite"><a href="#source-dialog" data-cite="2011-04-06-2-corinthians-5-21-mr-clean" title="Source: Mr. Clean">15</a></sup>.</p><figure class="pullquote"><blockquote>But when it comes to sin, 99 and 44/100ths percent pure is as good as nothing.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2006-03-29-acts-10-15-99-and-44100ths-percent-pure">99 and 44/100ths Percent Pure</a> <span class="refnum">[11]</span></figcaption></figure></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Food, Torah and hard arguments</h2></div><div class="section-body"><p>Food laws sit at the centre of the debate. Daniel refused to defile himself at the king&#x27;s table <sup class="cite"><a href="#source-dialog" data-cite="2005-10-03-daniel-1-8-bloodstains" title="Source: Bloodstains">16</a></sup>. Mark adds that Jesus declared all foods clean, and Boyarin reads the argument as a dispute about added rules, not about kosher eating itself <sup class="cite"><a href="#source-dialog" data-cite="2012-05-11-mark-7-19-who-says" title="Source: Who Says?">17</a></sup>. Paul says nothing is unclean in itself, a line often used to set the food laws aside <sup class="cite"><a href="#source-dialog" data-cite="2009-06-30-romans-14-14-put-to-use" title="Source: Put To Use">18</a></sup>. A reader sent a humorous piece on the same question, and it ends with the command to be holy <sup class="cite"><a href="#source-dialog" data-cite="2012-07-04-some-humor-after-the-4th-of-july" title="Source: Some Humor After the 4th of July">19</a></sup>. Isaiah widens the scope: the land itself is polluted by the people who live on it <sup class="cite"><a href="#source-dialog" data-cite="2010-11-07-isaiah-24-5-economic-advice" title="Source: Economic Advice">20</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Clean heart, pure motives</h2></div><div class="section-body"><p>Purity reaches the reason for an act. Paul names preachers who speak from selfish ambition rather than pure motives <sup class="cite"><a href="#source-dialog" data-cite="2005-03-14-philippians-1-16-pure-motives" title="Source: The Deepest Reasons">21</a></sup>, and he tells the church to dwell on what is pure <sup class="cite"><a href="#source-dialog" data-cite="2006-07-06-philippians-4-8-practicing-hesed-4-virgin" title="Source: Practicing Hesed (4): Virgin">22</a></sup>. The psalm says God shows himself clean to the clean, because a person&#x27;s own state colours what he sees <sup class="cite"><a href="#source-dialog" data-cite="2010-12-17-psalm-18-25-26-how-to-see-god" title="Source: How To See God">23</a></sup>. Solomon ties purity of heart to gracious speech and the friendship of a king <sup class="cite"><a href="#source-dialog" data-cite="2004-10-30-proverbs-22-11-purity-of-heart" title="Source: Purity of heart">2</a></sup>. The goal of teaching, Paul says, is love from a cleansed heart, which the article reads as ritual purity put to use in kindness <sup class="cite"><a href="#source-dialog" data-cite="2012-03-08-1-timothy-1-5-the-temple-at-home" title="Source: The Temple at Home">24</a></sup>.</p><p>Impurity is also a community problem. A root of bitterness defiles many, and the article calls it cancer in the body <sup class="cite"><a href="#source-dialog" data-cite="2011-01-21-hebrew-12-15-cancer-in-the-body" title="Source: Cancer in the Body">25</a></sup>. Revelation praises the few in Sardis who kept their garments clean <sup class="cite"><a href="#source-dialog" data-cite="2011-12-15-revelation-3-4-mud-wrestling" title="Source: Mud Wrestling">26</a></sup>, and it roots the authority of Christ in priestly purity <sup class="cite"><a href="#source-dialog" data-cite="2011-06-25-revelation-1-1-event-horizon-3" title="Source: Event Horizon">27</a></sup>. Paul tells Timothy to keep himself pure in a culture that chases power, money and sex <sup class="cite"><a href="#source-dialog" data-cite="2007-03-17-1-timothy-5-22-the-cost-of-obedience" title="Source: The Cost of Obedience">28</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Standing clean</h2></div><div class="section-body"><p>Purity is finally a gift. God chose his people to be holy and without blemish before the world began, using `momos`, the word for a defect that disqualifies an offering <sup class="cite"><a href="#source-dialog" data-cite="2003-02-20-ephesians-1-4-without-blemish" title="Source: Without blemish">29</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2012-02-09-ephesians-1-4-same-worddifferent-word" title="Source: Same Word/Different Word">30</a></sup>. Jude says God can make a person stand blameless in his glory, and that word also comes from sacrifice <sup class="cite"><a href="#source-dialog" data-cite="2012-10-25-no-fault-guarantee" title="Source: No Fault Guarantee">31</a></sup>. The Spirit who raised Jesus lives in the believer and takes over the house <sup class="cite"><a href="#source-dialog" data-cite="2004-04-08-romans-8-11-indwells" title="Source: Indwells">32</a></sup>. The offerings of Leviticus kept the meeting place clean <sup class="cite"><a href="#source-dialog" data-cite="2010-04-13-leviticus-4-20-cleaning-up-the-confusion" title="Source: Clearing Up The Confusion">33</a></sup>, and the law assumed that a person could be unclean without knowing it <sup class="cite"><a href="#source-dialog" data-cite="2010-06-07-leviticus-5-3-how-we-know" title="Source: How We Know">34</a></sup>.</p><p>The archive adds a few more pieces. Rahab was received for her deeds, not for her past <sup class="cite"><a href="#source-dialog" data-cite="2011-05-24-joshua-2-1-the-clean-version" title="Source: The Clean Version">35</a></sup>. Rachel&#x27;s beauty points to an inner beauty that lasts <sup class="cite"><a href="#source-dialog" data-cite="2011-06-11-genesis-29-17-the-second-marriage" title="Source: The Second Marriage">36</a></sup>. The psalm calls the fear of the Lord clean, a strange use of the word that the article defends <sup class="cite"><a href="#source-dialog" data-cite="2011-01-24-psalm-19-9-mrs-malaprop" title="Source: Mrs. Malaprop">37</a></sup>. Jesus chose a road his critics would not take, which let him reach a woman at a well <sup class="cite"><a href="#source-dialog" data-cite="2009-02-03-john-4-3-left-unsaid" title="Source: LEFT UNSAID">38</a></sup>. Purity is offered to people who feel left out <sup class="cite"><a href="#source-dialog" data-cite="2009-06-10-1-thessalonians-4-7-9-left-out" title="Source: Left Out">39</a></sup>. Impurity heads the list of the flesh, and the word means not cleansed <sup class="cite"><a href="#source-dialog" data-cite="2004-01-31-galatians-5-19-impurity" title="Source: Impurity">40</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2009-09-02-galatians-5-19-body-of-lies" title="Source: Body of Lies">41</a></sup>. The wisdom from above is first pure, and James uses `hagnos` for moral purity <sup class="cite"><a href="#source-dialog" data-cite="2006-11-20-james-3-17-perfect-peace" title="Source: Perfect Peace">42</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2013-01-18-james-3-17-triple-play" title="Source: Triple Play">43</a></sup>. Two posts on drawing near close the set, one on the coming of God and one on his cleansing <sup class="cite"><a href="#source-dialog" data-cite="2007-03-05-james-4-8-hes-coming" title="Source: He’s Coming">44</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2010-12-30-james-3-17-what-happened-2" title="Source: What Happened?">45</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

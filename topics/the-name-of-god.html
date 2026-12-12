@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Name of God</title>
+<meta name="description" content="In the Hebrew Bible a name carries character, not just a label. God&#x27;s own name is tied to the verb to be, and he names himself by what he is to his people. The third commandment guards the name against empty and deceitful use. Names such as Immanuel and Jeshua carry promises that come true in Jesus.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">The Name of God</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>The Name of God</h1>
+    <p class="lead">In the Hebrew Bible a name carries character, not just a label. God&#x27;s own name is tied to the verb to be, and he names himself by what he is to his people. The third commandment guards the name against empty and deceitful use. Names such as Immanuel and Jeshua carry promises that come true in Jesus. The name asks for fear, love, service and a life that honors it.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A name carries a character</h2></div><div class="section-body"><p>In Hebrew thought a name is not a label. It carries the character of the one who bears it. Melchizedek joins malki, my king, and tsedeq, righteous, so the name itself says that the God he serves is just <sup class="cite"><a href="#source-dialog" data-cite="2004-11-22-hebrews-7-17-melchizedek" title="Source: Melchizedek">1</a></sup>. The name yisra&#x27;el comes from sara, to contend, so Israel is the one who struggles with God and will not let go <sup class="cite"><a href="#source-dialog" data-cite="2014-03-29-psalm-25-22-title-bout" title="Source: Title Bout">2</a></sup>.</p><p>The same rule shapes ordinary names. The man names his wife Eve, mother of all living, and the word play still shows in the text <sup class="cite"><a href="#source-dialog" data-cite="2009-07-17-genesis-3-20-one-leads-to-another" title="Source: One Leads To Another">3</a></sup>. The name of God himself is tied to the verb to be, so his name says that he is <sup class="cite"><a href="#source-dialog" data-cite="2007-11-09-micah-1-1-inspiration" title="Source: Inspiration">4</a></sup>. A name in the Hebrew Bible can hold existence, character and reputation at once <sup class="cite"><a href="#source-dialog" data-cite="2019-01-13-psalm-139-8-where-god-isnt" title="Source: Where God Isn’t">5</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The name God speaks</h2></div><div class="section-body"><p>The Psalms often address God by his personal name, not by the title Lord. David cries to Yahweh, and the cry assumes a relationship that a title cannot carry <sup class="cite"><a href="#source-dialog" data-cite="2005-10-08-psalm-38-1-my-personal-god" title="Source: My Personal God">6</a></sup>. The Psalms call on that name in every key, from the weeping of shawa to plain praise <sup class="cite"><a href="#source-dialog" data-cite="2007-01-09-psalm-31-22-a-weeping-word" title="Source: A Weeping Word">7</a></sup>. When the psalmist says the name remains to all generations, he ties God&#x27;s remembrance to the people who tell it <sup class="cite"><a href="#source-dialog" data-cite="2021-02-09-psalm-102-12-remains-of-the-day" title="Source: Remains of the Day">8</a></sup>.</p><p>God also names himself by what he is to his people. He calls himself Jealous, qanna, with the jealousy of a husband for his wife <sup class="cite"><a href="#source-dialog" data-cite="2012-10-12-exodus-34-14-till-death-do-us-part" title="Source: “Till Death Do Us Part”">9</a></sup>. Moses names an altar YHWH nissi, the Lord is my banner, and ties the pole of Numbers 21 to the name of the king <sup class="cite"><a href="#source-dialog" data-cite="2013-02-28-exodus-17-15-flagpole" title="Source: Flagpole">10</a></sup>. Jesus sends his disciples to baptize into the name of the Father, the Son and the Spirit, one name in three <sup class="cite"><a href="#source-dialog" data-cite="2017-09-14-matthew-28-19-just-asking-2" title="Source: Just Asking">11</a></sup>.</p><p>Jacob learned the same lesson at Bethel. He woke from sleep and said that Yahweh was in the place where he least expected to find him <sup class="cite"><a href="#source-dialog" data-cite="2008-09-26-genesis-28-16-hide-and-seek" title="Source: Hide and Seek">12</a></sup>. The name is not held in one holy place. It meets the sleeper on the road.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Hallowed, not empty</h2></div><div class="section-body"><p>The third commandment forbids empty use of the name. The Hebrew sense is wider than cursing. It covers deceit, lies and words with no purpose <sup class="cite"><a href="#source-dialog" data-cite="2006-04-05-exodus-20-7-name-keeping" title="Source: Name Keeping">13</a></sup>. To speak in God&#x27;s name was to call him as witness and to ask him to approve the deed <sup class="cite"><a href="#source-dialog" data-cite="2010-01-27-acts-4-12-name" title="Source: Name">14</a></sup>. Peter&#x27;s claim that salvation rests in one name shocked his hearers because a name used that way claims the authority of God <sup class="cite"><a href="#source-dialog" data-cite="2022-01-05-acts-4-10-the-biblical-footnote" title="Source: The Biblical Footnote">15</a></sup>.</p><p>Jesus teaches the disciples to hallow the name, hagiastheto, to let it be seen as holy <sup class="cite"><a href="#source-dialog" data-cite="2009-02-23-matthew-6-9-to-god-be-the-glory" title="Source: To God Be The Glory">16</a></sup>. Micah adds that sound wisdom is to fear the name, and the Hebrew ear sees the name and hears the rod where English only fears and heeds <sup class="cite"><a href="#source-dialog" data-cite="2015-04-01-micah-6-9-whos-the-audience" title="Source: Who’s the Audience?">17</a></sup>. Job blesses the name after he has lost everything, which shows that the name stands when the gifts are gone <sup class="cite"><a href="#source-dialog" data-cite="2011-03-16-job-1-21-the-righteous-man" title="Source: The Righteous Man">18</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Names that carry a promise</h2></div><div class="section-body"><p>Some names are promises in advance. Isaiah says a young woman will call her son Immanuel, God with us, and Matthew quotes the line <sup class="cite"><a href="#source-dialog" data-cite="2016-12-25-isaiah-7-14-a-little-less-history" title="Source: A Little Less History">19</a></sup>. The child of Isaiah 9 gets a chain of names: Wonderful Counselor, Mighty God, Eternal Father, Prince of Peace <sup class="cite"><a href="#source-dialog" data-cite="2011-08-31-isaiah-9-6-the-messiah-and-more" title="Source: The Messiah and More">20</a></sup>.</p><p>The name Jeshua comes from yasha, to save, and its Greek form is the name we say as Jesus <sup class="cite"><a href="#source-dialog" data-cite="2019-12-18-nehemiah-12-26-the-invention-of-jesus" title="Source: The Invention of Jesus">21</a></sup>. Matthew opens his book with a record, sefer, that ties the Messiah to David and Abraham <sup class="cite"><a href="#source-dialog" data-cite="2014-06-23-matthew-1-1-trans-slay-tions" title="Source: Trans-slay-tions">22</a></sup>. Revelation reaches further back: the names of the saved were written in the book of the Lamb before the world was made <sup class="cite"><a href="#source-dialog" data-cite="2008-06-06-revelation-13-8-fundamental-shift" title="Source: Fundamental Shift">23</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>When we name ourselves</h2></div><div class="section-body"><p>People in these articles rename themselves at the point of pain. Naomi asks to be called Mara, bitter, because she wants the past erased <sup class="cite"><a href="#source-dialog" data-cite="2006-05-13-ruth-1-20-naming-myself" title="Source: Naming Myself">24</a></sup>. Sarah laughs at the promise, and the name of her son will carry that laugh as a memorial <sup class="cite"><a href="#source-dialog" data-cite="2005-04-12-genesis-18-12-laugh" title="Source: God’s Reminders">25</a></sup>. Jacob receives a new name that records his meeting with the Holy One <sup class="cite"><a href="#source-dialog" data-cite="2005-04-12-genesis-18-12-laugh" title="Source: God’s Reminders">25</a></sup>.</p><p>God answers with a different kind of naming. He calls his people by name, one by one, and that call is specific <sup class="cite"><a href="#source-dialog" data-cite="2003-01-15-isaiah-43-1-called-3" title="Source: Called">26</a></sup>. The midwives who feared God are never named, yet God builds households for them <sup class="cite"><a href="#source-dialog" data-cite="2018-03-08-exodus-1-21-anonymous-2" title="Source: Anonymous">27</a></sup>. The psalmist dreads being forgotten more than death, because a lost name is a lost place among the living <sup class="cite"><a href="#source-dialog" data-cite="2018-07-08-psalm-31-12-gathered-to-his-kin" title="Source: Gathered to His Kin">28</a></sup>.</p><figure class="pullquote"><blockquote>This promise of God’s sovereignty over us is not generalized, but quite specific; so specific that He names each one of us individually.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2003-01-15-isaiah-43-1-called-3">Called</a> <span class="refnum">[26]</span></figcaption></figure></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>The name in worship and work</h2></div><div class="section-body"><p>The name shapes worship. God freed Israel from Egypt so that the people could serve him, and the Hebrew verb avad covers worship, work and service <sup class="cite"><a href="#source-dialog" data-cite="2009-11-11-exodo-7-16-proposito-redentor" title="Source: Propósito Redentor">29</a></sup>. Foreigners who love the name and keep the sabbath are welcomed into that service <sup class="cite"><a href="#source-dialog" data-cite="2011-06-21-isaiah-56-6-sabbath-shibboleth" title="Source: Sabbath Shibboleth">30</a></sup>. Joy and strength belong to his presence <sup class="cite"><a href="#source-dialog" data-cite="2010-06-12-1-chronicles-16-27-open-the-gate" title="Source: Open The Gate">31</a></sup>.</p><p>The name also shapes conduct. Moses says God asks for fear, walk, love and service, and those requests end paralysis <sup class="cite"><a href="#source-dialog" data-cite="2011-01-08-deuteronomy-10-12-13-left-in-the-dark" title="Source: Left in the Dark">32</a></sup>. Samuel tells Saul that obedience beats sacrifice, because ritual cannot replace a listening heart <sup class="cite"><a href="#source-dialog" data-cite="2010-11-19-1-samuel-15-22-the-man-who-would-be-king" title="Source: The Man Who Would Be King">33</a></sup>. Hosea says help is in God alone when the nation is destroyed <sup class="cite"><a href="#source-dialog" data-cite="2010-09-03-hosea-13-9-the-man-with-the-gun" title="Source: The Man With The Gun">34</a></sup>.</p><p>Even grammar serves the name. The psalmist speaks to Yahweh with amar, a plain verb for saying, and the plain word carries a vow <sup class="cite"><a href="#source-dialog" data-cite="2009-04-19-psalm-16-2-james-in-the-psalms" title="Source: James in the Psalms">35</a></sup>. A rabbinic rule links equal words across passages, and the writer of Hebrews uses it when God swears by himself, having no one greater <sup class="cite"><a href="#source-dialog" data-cite="2009-09-10-hebreos-6-13-principio-2" title="Source: Principio #2">36</a></sup>. A definite article before a town name repays the reader who stops to ask why <sup class="cite"><a href="#source-dialog" data-cite="2023-10-08-joshua-7-2a-the-details-2" title="Source: The Details">37</a></sup>.</p><p>History belongs here too. Exodus begins with the names of the sons who came into Egypt, because the Bible is a record of what happened, not a set of moral sayings <sup class="cite"><a href="#source-dialog" data-cite="2016-01-22-exodus-1-1-it-happened-to-me" title="Source: It Happened to Me">38</a></sup>. Laban speaks of elohim as any power he fears, and his words show how easily the name of God shrinks to a force in a rival&#x27;s mouth <sup class="cite"><a href="#source-dialog" data-cite="2016-07-13-genesis-31-29-the-second-commandment-according-to-laban" title="Source: The Second Commandment According to Laban">39</a></sup>.</p><figure class="pullquote"><blockquote>It is a recollection of what happened, not a collection of moral aphorisms.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2016-01-22-exodus-1-1-it-happened-to-me">It Happened to Me</a> <span class="refnum">[38]</span></figcaption></figure></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>What the name asks of you</h2></div><div class="section-body"><p>The counsel of Yahweh stands, &#x27;amad, the verb of a thing that takes its place and stays <sup class="cite"><a href="#source-dialog" data-cite="2010-05-02-psalm-33-11-sit-walk-stand" title="Source: Sit, Walk, Stand">40</a></sup>. David calls God his rock, tsur, the hard place that does not move <sup class="cite"><a href="#source-dialog" data-cite="2013-08-09-psalm-62-2-the-hardness-of-god" title="Source: The Hardness of God">41</a></sup>. With him there is forgiveness, and the four Hebrew words of Psalm 130:4 tie pardon to his character <sup class="cite"><a href="#source-dialog" data-cite="2013-04-21-luke-5-20-the-four-words-1" title="Source: The Four Words (1)">42</a></sup>. The wicked may draw near, qarab, but God is near on his own terms <sup class="cite"><a href="#source-dialog" data-cite="2025-01-15-psalm-119-151-too-close-for-comfort-2" title="Source: Too Close for Comfort">43</a></sup>.</p><p>So the name is not a charm. Paul tells Timothy to flee the race for image and to pursue godliness <sup class="cite"><a href="#source-dialog" data-cite="2005-12-05-1-timothy-6-11-which-direction-to-run" title="Source: Which Direction To Run?">44</a></sup>. A long argument about authority in a household shows how quickly a claim about God&#x27;s order becomes a claim about power <sup class="cite"><a href="#source-dialog" data-cite="2014-11-21-a-reply-to-andrew-mccoll" title="Source: A Reply to Andrew McColl">45</a></sup>. A writer compares himself to a stretched rubber band and asks whether he can still change <sup class="cite"><a href="#source-dialog" data-cite="2019-08-30-philippians-4-13-rubber-band-man" title="Source: Rubber Band Man">46</a></sup>.</p><p>Start where Israel started. Learn the name, walk in its ways, love the one who bears it and serve him with your whole heart. Then let your speech carry the name only where it is true. The name you honor in public is the name you will trust in trouble.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

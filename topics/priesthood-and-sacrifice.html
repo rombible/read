@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Priesthood and Sacrifice</title>
+<meta name="description" content="A priest is a servant who brings people near to God, and a sacrifice is a gift that costs the giver something. The law of Israel gave both a shape: an altar, a clean animal, a priest, and a person who came willingly. The prophets then say that the ritual means nothing without justice and a broken he">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Priesthood and Sacrifice</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Priesthood and Sacrifice</h1>
+    <p class="lead">A priest is a servant who brings people near to God, and a sacrifice is a gift that costs the giver something. The law of Israel gave both a shape: an altar, a clean animal, a priest, and a person who came willingly. The prophets then say that the ritual means nothing without justice and a broken heart. The New Testament reads the death of Jesus as the one offering that ends the line of animals and opens the way for a living sacrifice.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A priest is a servant</h2></div><div class="section-body"><p>God names Israel a kingdom of priests before he gives them a single command, so the calling comes first and the rules follow <sup class="cite"><a href="#source-dialog" data-cite="2010-01-19-exodus-19-6-tactics-not-strategy" title="Source: Tactics, Not Strategy">1</a></sup>. The book of Leviticus was the schoolbook of that calling, the text children used to learn to read <sup class="cite"><a href="#source-dialog" data-cite="2008-05-24-leviticus-1-1-kindergarten" title="Source: Kindergarten">2</a></sup>. Priests were not only figures at an altar. They carried the ark to the river and stood with their feet on dry ground <sup class="cite"><a href="#source-dialog" data-cite="2022-06-12-joshua-4-18-not-quite-finished" title="Source: Not Quite Finished">3</a></sup>, and seven of them blew trumpets outside Jericho <sup class="cite"><a href="#source-dialog" data-cite="2023-01-02-joshua-6-4-lucky-7" title="Source: Lucky 7">4</a></sup>.</p><p>The office can be lost. Hosea says the people perish for lack of knowledge, and the leaders who reject instruction are rejected from priestly service <sup class="cite"><a href="#source-dialog" data-cite="2011-02-24-hosea-4-6-for-whom-the-bell-tolls-1" title="Source: For Whom the Bell Tolls (1)">5</a></sup>. That warning is not about a lack of information. It is about a refusal to hear the one who speaks.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The offering was never the point</h2></div><div class="section-body"><p>Leviticus opens with a word that softens the whole system: the Hebrew ki, when, carries no obligation. God never commanded sacrifices <sup class="cite"><a href="#source-dialog" data-cite="2011-07-04-leviticus-2-1-if-and-only-if" title="Source: If and Only If">6</a></sup>.</p><figure class="pullquote"><blockquote>God never commanded sacrifices.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2011-07-04-leviticus-2-1-if-and-only-if">If and Only If</a> <span class="refnum">[6]</span></figcaption></figure><p>The law also set a limit. Baruch Levine notes that the Torah did not let a person clear a deliberate sin with an animal; the system dealt with unwitting faults <sup class="cite"><a href="#source-dialog" data-cite="2009-11-28-law-and-grace-part-3" title="Source: Law and Grace: Part 3">7</a></sup>. Isaiah draws the conclusion: wash yourselves, remove the evil of your deeds, defend the orphan and plead for the widow <sup class="cite"><a href="#source-dialog" data-cite="2010-04-03-isaiah-1-16-17-sacrifices-dont-work" title="Source: Sacrifices Don’t Work">8</a></sup>. Proverbs puts it in one line, that justice pleases God more than sacrifice <sup class="cite"><a href="#source-dialog" data-cite="2020-07-14-proverbs-21-3-sacrifice-3" title="Source: Sacrifice">9</a></sup>. Hosea adds that God delights in mercy and not in the ritual itself <sup class="cite"><a href="#source-dialog" data-cite="2026-02-18-hosea-6-6-which-is-it-2" title="Source: Which Is It">10</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The order of the altar</h2></div><div class="section-body"><p>The altar had a protocol. Jesus tells the worshipper to leave the gift and be reconciled with the brother first, because morality comes before religion <sup class="cite"><a href="#source-dialog" data-cite="2006-09-27-matthew-5-24-secret-agent-1" title="Source: Secret Agent (1)">11</a></sup>. David calls the tithe an obligation and the lifting of the soul a voluntary offering, so duty and gift stand side by side <sup class="cite"><a href="#source-dialog" data-cite="2007-11-17-psalm-25-1-tithes-and-offerings-2" title="Source: Tithes and Offerings">12</a></sup>. A trespass against holy things still required a ram and a penalty <sup class="cite"><a href="#source-dialog" data-cite="2010-05-04-leviticus-5-15-diet-dress-and-holidays" title="Source: Diet, Dress and Holidays">13</a></sup>.</p><p>Ignorance did not cancel the debt. Leviticus 4 covers the person who sins without knowing, and atonement comes only with restitution and a penalty <sup class="cite"><a href="#source-dialog" data-cite="2023-08-24-leviticus-4-1-2-ignorance-is-no-excuse" title="Source: Ignorance Is No Excuse">14</a></sup>. The same chapter of Kings remembers parents who burned their children to Molech, a reminder that sacrifice can be twisted into murder <sup class="cite"><a href="#source-dialog" data-cite="2006-01-26-2-kings-23-10-life-priorities" title="Source: Life Priorities">15</a></sup>. Job offered animals for each of his sons in case they had cursed God in secret, and the article calls that religious cover for sins no one could see <sup class="cite"><a href="#source-dialog" data-cite="2019-10-29-exodus-34-6-covet-protection" title="Source: Covet Protection">16</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Blood, body and the once-for-all</h2></div><div class="section-body"><p>Hebrews says that Christ appeared once for all at the end of the ages to put away sin by the sacrifice of himself <sup class="cite"><a href="#source-dialog" data-cite="2013-11-30-hebrews-9-26-the-end-of-the-end" title="Source: The End of the End">17</a></sup>. The same letter pictures a body prepared for him, so the offering is a life and not a ritual <sup class="cite"><a href="#source-dialog" data-cite="2013-05-29-hebrews-10-5-truly-complicated" title="Source: Truly Complicated">18</a></sup>. At the last meal he consecrates himself, and the word fits both the making of a priest and the making of a sacrifice <sup class="cite"><a href="#source-dialog" data-cite="2013-02-01-john-17-19-preparations" title="Source: Preparations">19</a></sup>.</p><p>The older system put the sin offering outside the camp, where the flesh and refuse were burned <sup class="cite"><a href="#source-dialog" data-cite="2008-11-26-exodus-29-14-inside-out" title="Source: Inside-Out">20</a></sup>. One article shows that the English name sin offering came through Roman ideas about sacrifice, not straight from the Hebrew <sup class="cite"><a href="#source-dialog" data-cite="2008-12-08-exodus-30-10-backwards-redemption" title="Source: Backwards Redemption">21</a></sup>. Psalm 51 asks for a broken heart, and Hebrews speaks of blood. The two are not rivals: David does not replace the altar with a feeling <sup class="cite"><a href="#source-dialog" data-cite="2015-10-01-psalm-51-17-but-what-about-the-cross" title="Source: But What about the Cross?">22</a></sup>, and the blood of the covenant still stands <sup class="cite"><a href="#source-dialog" data-cite="2017-05-11-hebrews-9-22-but-what-about-the-blood" title="Source: But What About the Blood?">23</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>A living sacrifice</h2></div><div class="section-body"><p>Paul asks believers to present their bodies as a living sacrifice, and the phrase is strange, because a sacrifice is normally dead. The article reads it through the rule for a blemished animal that was dedicated and still alive <sup class="cite"><a href="#source-dialog" data-cite="2008-08-20-romans-1-21-the-wrong-stuff" title="Source: The Wrong Stuff">24</a></sup>. Paul calls such people amomos, blameless, in a crooked generation <sup class="cite"><a href="#source-dialog" data-cite="2015-03-13-philippians-2-15-lambs-to-the-slaughter" title="Source: Lambs to the Slaughter">25</a></sup>. The Hebrew verb for bringing an offering, makriv, shares a root with korban, the gift itself, so drawing near and giving are one act <sup class="cite"><a href="#source-dialog" data-cite="2015-11-14-leviticus-1-9-self-sacrifice-a-note-by-roi-ziv" title="Source: Self-Sacrifice: A Note by Roi Ziv">26</a></sup>.</p><p>That is why the psalms use the language of the altar for prayer. David lifts up his soul, and the verb nasa can mean to carry guilt away <sup class="cite"><a href="#source-dialog" data-cite="2005-07-03-psalm-25-1-lift-up" title="Source: The Context of Prayer">27</a></sup>. He presents himself as though he were laying a gift on the stone <sup class="cite"><a href="#source-dialog" data-cite="2007-11-17-psalm-25-1-tithes-and-offerings-2" title="Source: Tithes and Offerings">12</a></sup>. Ananias brought money to the apostles and kept part of the price, and the article calls that a sacrifice from a heart that was not whole <sup class="cite"><a href="#source-dialog" data-cite="2012-10-18-acts-5-4-what-is-enough" title="Source: What Is Enough?">28</a></sup>. Jesus faced the cup and did not fear those who kill the body <sup class="cite"><a href="#source-dialog" data-cite="2004-04-28-matthew-26-39-cup" title="Source: Cup">29</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Mercy behind the mechanism</h2></div><div class="section-body"><p>The system rests on the character of God, not on the quality of the animal. Psalm 78 says that God, being compassionate, made atonement for his people <sup class="cite"><a href="#source-dialog" data-cite="2021-06-21-psalm-78-38-god-vs-the-people" title="Source: God vs. the People">30</a></sup>. Abraham names the place where a ram appears in the thicket, The Lord Will Provide <sup class="cite"><a href="#source-dialog" data-cite="2009-08-09-exodus-3-2-linguistically-challenged" title="Source: Linguistically Challenged">31</a></sup>. Sin waits at the door like a crouching animal, and God tells Cain that he can still rule over it <sup class="cite"><a href="#source-dialog" data-cite="2009-06-17-genesis-4-7-giving-up-and-giving-in" title="Source: Giving Up and Giving In">32</a></sup>.</p><p>Mercy does not make the command small. Ezekiel says a righteous man who turns to evil will not be remembered for his former good <sup class="cite"><a href="#source-dialog" data-cite="2018-04-15-ezekiel-18-24-hopeless-struggle" title="Source: Hopeless Struggle?">33</a></sup>. The hand that holds a falling person is the same hand that set the standard <sup class="cite"><a href="#source-dialog" data-cite="2003-01-10-psalm-37-23-24-holds" title="Source: Holds">34</a></sup>. The psalm is not sentimental: God holds the hand, and the man still has to walk.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>How to come near</h2></div><div class="section-body"><p>Prayer is priestly work. Epaphras labors in his prayers for a whole church, and the article calls prayer the engine behind what God does <sup class="cite"><a href="#source-dialog" data-cite="2008-06-07-colossians-4-12-prayer-addict-1" title="Source: Prayer Addict (1)">35</a></sup>. Hannah prays in her heart until Eli thinks she is drunk, and the article asks whether we are brave enough to want God that much <sup class="cite"><a href="#source-dialog" data-cite="2016-03-21-1-samuel-1-12-13-the-rest-of-the-story" title="Source: The Rest of the Story">36</a></sup>. A small community in Florida names its meeting place The Altar, and the writer sees that as the shape of the kingdom <sup class="cite"><a href="#source-dialog" data-cite="2014-04-22-the-altar-in-port-st-joe-florida" title="Source: The Altar in Port St. Joe, Florida">37</a></sup>.</p><p>Sacrifice also looks like ordinary service. Paul speaks of a personal cost for the sake of a friendship <sup class="cite"><a href="#source-dialog" data-cite="2022-01-21-philemon-1-13-absentee-authority" title="Source: Absentee Authority">38</a></sup>. Jesus washes feet, and the article calls that the real test of the gospel <sup class="cite"><a href="#source-dialog" data-cite="2025-03-05-john-13-5-gospel-hero" title="Source: Gospel Hero">39</a></sup>. The knife Abraham carried is the same word Paul uses for the sword of the Spirit <sup class="cite"><a href="#source-dialog" data-cite="2020-12-04-ephesians-6-17-any-blade-wont-do" title="Source: Any Blade Won’t Do">40</a></sup>. Set the Lord before you always, as the word tamiyd says <sup class="cite"><a href="#source-dialog" data-cite="2009-05-04-psalm-16-8-m-for-d" title="Source: M for D">41</a></sup>, take strength from God rather than from fear <sup class="cite"><a href="#source-dialog" data-cite="2010-09-06-2-timothy-1-7-reassessment" title="Source: Reassessment">42</a></sup>, and remember that access to the Father is a gift, not a rank <sup class="cite"><a href="#source-dialog" data-cite="2012-08-24-1-peter-1-18-20-exceptions-to-the-rule" title="Source: Exceptions to the Rule?">43</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

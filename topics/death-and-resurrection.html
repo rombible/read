@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Death and Resurrection</title>
+<meta name="description" content="Death enters the story through one man, and it spreads to all people like a sickness. The psalms still place God in Sheol, so the grave is not outside his reach. Jesus walked toward his death on purpose, and the cross is read as the defeat of death as much as the forgiveness of sin. The first believ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Death and Resurrection</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Death and Resurrection</h1>
+    <p class="lead">Death enters the story through one man, and it spreads to all people like a sickness. The psalms still place God in Sheol, so the grave is not outside his reach. Jesus walked toward his death on purpose, and the cross is read as the defeat of death as much as the forgiveness of sin. The first believers argued about resurrection, and the New Testament ties the believer&#x27;s new life to being buried with Christ. Hope in these articles always arrives after a loss.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Death came through one man</h2></div><div class="section-body"><p>Paul traces death to a single source. Through one man sin entered the world, death came with it, and the condition spread to all people <sup class="cite"><a href="#source-dialog" data-cite="2015-03-25-romans-5-12-living-on-the-edge-2" title="Source: Living on the Edge">1</a></sup>. One study reads that line as the first pandemic: a state that passes from person to person and cannot be stopped by care alone <sup class="cite"><a href="#source-dialog" data-cite="2023-03-08-romans-5-12-the-first-pandemic" title="Source: The First Pandemic">2</a></sup>.</p><p>The common claim that God made death as a punishment for sin needs a second look. Genesis 2:17 can be read as a boundary that leaves room for a life after death, not only as a sentence <sup class="cite"><a href="#source-dialog" data-cite="2019-09-24-galatians-2-16-dwight-pryor-on-sinful-nature-2" title="Source: Dwight Pryor on Sinful Nature">3</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2020-02-07-genesis-2-17-birth-after-death" title="Source: Birth After Death">4</a></sup>. In that same story sin waits at the door as a desire, and the person is told to master it <sup class="cite"><a href="#source-dialog" data-cite="2005-03-11-genesis-4-7-desire" title="Source: Desire">5</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The grave is not empty of God</h2></div><div class="section-body"><p>Psalm 139 puts God in Sheol. If the psalmist makes his bed in the grave, God is there, and the poem names no place where his presence stops <sup class="cite"><a href="#source-dialog" data-cite="2005-10-13-psalm-139-8-the-god-of-heaven-and-hell" title="Source: The God of Heaven and Hell">6</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2015-10-19-psalm-139-8-nightmares" title="Source: Nightmares">7</a></sup>. The name of God in that verse carries existence and reputation, so the claim is about who God is and not only where he stands <sup class="cite"><a href="#source-dialog" data-cite="2019-01-13-psalm-139-8-where-god-isnt" title="Source: Where God Isn’t">8</a></sup>.</p><p>Other psalms speak from the far side of that comfort. Psalm 88 describes the dead as cut off from the hand of God and no longer remembered <sup class="cite"><a href="#source-dialog" data-cite="2021-09-17-psalm-88-5-does-god-forget" title="Source: Does God Forget?">9</a></sup>. Psalm 49 warns that attention to biology alone, without the bond to God, is disastrous <sup class="cite"><a href="#source-dialog" data-cite="2021-04-30-psalm-49-12-biology-101" title="Source: Biology 101">10</a></sup>. Job looks into the grave and wishes for extinction, a sleep that does not end <sup class="cite"><a href="#source-dialog" data-cite="2025-04-21-job-31-1-job-unsatisfied" title="Source: Job Unsatisfied">11</a></sup>. One lament assumes that justice must happen in this life, because its writer knows no judgment after death <sup class="cite"><a href="#source-dialog" data-cite="2021-02-03-psalm-102-9-the-blame-game" title="Source: The Blame Game">12</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>He chose to die</h2></div><div class="section-body"><p>The gospels show a man in charge of his own end. Jesus set his face toward Jerusalem and walked ahead of a frightened group <sup class="cite"><a href="#source-dialog" data-cite="2007-09-29-mark-10-32-the-road-ahead" title="Source: The Road Ahead">13</a></sup>. He said that his soul was deeply grieved, to the point of death, so the cost was real and not a show <sup class="cite"><a href="#source-dialog" data-cite="2004-04-17-matthew-26-38-deeply-grieved" title="Source: Deeply grieved">14</a></sup>.</p><p>John presents a life given on purpose. The believer is asked to die and be buried with Christ in order to be born to another purpose <sup class="cite"><a href="#source-dialog" data-cite="2012-12-24-john-18-37-the-purpose-of-suicide" title="Source: The Purpose of Suicide">15</a></sup>. Paul names the goal as being conformed to the death of Jesus, a phrase that needs unpacking before it can be lived <sup class="cite"><a href="#source-dialog" data-cite="2017-11-30-philippians-3-10-11-pauls-apologetics-4" title="Source: Paul’s Apologetics (4)">16</a></sup>.</p><p>Grief at a grave is allowed. John 11:35 uses one Greek verb for weeping, and Luke uses another when Jesus tells a widow not to lament <sup class="cite"><a href="#source-dialog" data-cite="2023-10-15-john-11-35-whats-wrong" title="Source: What’s Wrong?">17</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2016-04-14-luke-7-13-the-feeling-man" title="Source: The “Feeling” Man">18</a></sup>. The two words separate loud mourning from a command to stop it.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The cross defeats death</h2></div><div class="section-body"><p>One writer states his view without hedging: the cross is about defeating death, not only about forgiving sins <sup class="cite"><a href="#source-dialog" data-cite="2014-03-21-2-peter-1-3-4-inheriting-the-whirlwind" title="Source: Inheriting the Whirlwind">19</a></sup>. That does not take the wrath of God out of the story, because wrath describes his personal reaction and gives weight to the death of Jesus <sup class="cite"><a href="#source-dialog" data-cite="2004-07-08-1-thessalonians-1-10-wrath" title="Source: Wrath">20</a></sup>.</p><p>Hebrews calls the covenant a testament, the last declaration of a person about property at death, and that legal frame explains why a death was needed <sup class="cite"><a href="#source-dialog" data-cite="2014-06-27-hebrews-9-15-old-vs-new" title="Source: Old vs. New">21</a></sup>. John points to the lamb who takes away the sin of the world <sup class="cite"><a href="#source-dialog" data-cite="2019-05-02-john-1-29-garbage-removal-2" title="Source: Garbage Removal (2)">22</a></sup>. Paul answers the grave with a taunt, because the victory belongs to the resurrection <sup class="cite"><a href="#source-dialog" data-cite="2014-12-20-i-corinthians-15-55-baptized" title="Source: Baptized">23</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Resurrection and its witnesses</h2></div><div class="section-body"><p>Not everyone in Israel expected a resurrection. The Sadducees rejected the idea because the Torah of Moses did not contain it <sup class="cite"><a href="#source-dialog" data-cite="2017-03-02-acts-23-6-religious-politics" title="Source: Religious Politics">24</a></sup>. Paul used that disagreement in his own defence, and the hope of the church rests on a tomb that was found open.</p><p>The rapture texts raise questions of their own. Paul speaks of believers caught up, and the article asks where he found the image <sup class="cite"><a href="#source-dialog" data-cite="2017-08-21-1-thessalonians-4-17-the-rapture-monkey-wrench" title="Source: The “Rapture” Monkey Wrench">25</a></sup>. Every generation since Paul has read its own time as the last one <sup class="cite"><a href="#source-dialog" data-cite="2022-06-05-1-thessalonians-4-17-the-long-haul-2" title="Source: The Long Haul">26</a></sup>.</p><p>Revelation promises a share in the first resurrection and a reign with Christ <sup class="cite"><a href="#source-dialog" data-cite="2013-08-01-revelation-20-6-left-ahead" title="Source: Left Ahead">27</a></sup>. One study asks whether salvation is a present possession or a condition still to be realized <sup class="cite"><a href="#source-dialog" data-cite="2013-05-18-matthew-1-21-future-salvation" title="Source: Future Salvation">28</a></sup>. A reader&#x27;s summary ties peace to the life, death and life beyond death of Jesus, a feat no one else has done <sup class="cite"><a href="#source-dialog" data-cite="2013-02-05-a-readers-summation" title="Source: A Reader’s Summation">29</a></sup>. The Beatitudes announce that death itself is about to be overturned <sup class="cite"><a href="#source-dialog" data-cite="2009-11-29-jeremiah-31-13-abels-funeral" title="Source: Abel’s Funeral">30</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Living with death in view</h2></div><div class="section-body"><p>Hope in these articles always arrives after a loss. Resurrection and restoration are words that come only after destruction and collapse <sup class="cite"><a href="#source-dialog" data-cite="2022-02-10-psalm-146-5-essential-loss" title="Source: Essential Loss">31</a></sup>. The Hebrew word for waiting expects God to act, so patience is not the same as resignation <sup class="cite"><a href="#source-dialog" data-cite="2003-01-02-isaiah-40-31-wait-2" title="Source: Wait">32</a></sup>.</p><figure class="pullquote"><blockquote>Few understand that agape love is intimately connected to death.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2006-03-27-mark-10-21-what-love-is-this">What Love Is This?</a> <span class="refnum">[33]</span></figcaption></figure><p>Love that gives itself away is the love the Bible calls agape <sup class="cite"><a href="#source-dialog" data-cite="2006-03-27-mark-10-21-what-love-is-this" title="Source: What Love Is This?">33</a></sup>. Abraham was asked to give up the gift he had waited for all his life, and the test was whether he trusted the giver <sup class="cite"><a href="#source-dialog" data-cite="2009-04-02-but-do-i-really-trust-you" title="Source: But Do I Really Trust You?">34</a></sup>. The Song says that love is as strong as death and its flame is the flame of the Lord <sup class="cite"><a href="#source-dialog" data-cite="2006-08-18-song-of-solomon-8-6-divine-exclusivity" title="Source: Divine Exclusivity">35</a></sup>. Grace remains a gift rather than a wage, which is why the grave cannot be used as a threat against the believer <sup class="cite"><a href="#source-dialog" data-cite="2004-02-22-ephesians-2-8-gift" title="Source: Gift">36</a></sup>.</p><p>Baptism pictures the same move. The believer is buried with Christ in order to walk in new life <sup class="cite"><a href="#source-dialog" data-cite="2009-07-14-romans-6-3-the-dead-pool-2" title="Source: The Dead Pool">37</a></sup>. Until that life is complete, the world still sees the old corpse rather than the reborn person <sup class="cite"><a href="#source-dialog" data-cite="2007-03-18-mark-6-3-who-am-i" title="Source: Who Am I?">38</a></sup>. Plague and quarantine make the limit of the body plain, and they also teach a person to number the days <sup class="cite"><a href="#source-dialog" data-cite="2022-10-26-psalm-38-11-quarantine" title="Source: Quarantine">39</a></sup>.</p><p>Daniel pleads with God to relent from judgment on the nation <sup class="cite"><a href="#source-dialog" data-cite="2007-05-27-daniel-9-13-relent-o-lord" title="Source: Relent, O Lord">40</a></sup>, and Ecclesiastes warns that every deed comes into judgment <sup class="cite"><a href="#source-dialog" data-cite="2011-09-25-ecclesiastes-12-14-scared-to-death-2" title="Source: Scared to Death (2)">41</a></sup>. The land is a place to sojourn, not a possession to keep forever <sup class="cite"><a href="#source-dialog" data-cite="2012-06-11-ruth-1-1-return-home" title="Source: Return Home">42</a></sup>. A person can live with death in view and still work, love and wait, because the grave does not end the story <sup class="cite"><a href="#source-dialog" data-cite="2022-02-10-psalm-146-5-essential-loss" title="Source: Essential Loss">31</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

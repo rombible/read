@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angels and Demons</title>
+<meta name="description" content="Angels serve God as guards, messengers and worshippers, and the Bible keeps them in that role. The articles show them keeping a path, praising, refusing worship and standing under God&#x27;s command. Evil has a name and a method, but it works as an accuser with limited authority. Demons know who Jesus is">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Angels and Demons</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Angels and Demons</h1>
+    <p class="lead">Angels serve God as guards, messengers and worshippers, and the Bible keeps them in that role. The articles show them keeping a path, praising, refusing worship and standing under God&#x27;s command. Evil has a name and a method, but it works as an accuser with limited authority. Demons know who Jesus is and lose to him, and the defense of the believer is the whole armor of God. The last word belongs to God, not to the accuser.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Servants with a job</h2></div><div class="section-body"><p>Psalm 91 says that God gives his angels charge over a person to guard the way <sup class="cite"><a href="#source-dialog" data-cite="2003-02-23-psalm-91-11-guard" title="Source: Guard">1</a></sup>. The verb behind guard is shamar, the same word used for keeping a command or a garden, so the picture is watchful care and not a charm <sup class="cite"><a href="#source-dialog" data-cite="2012-02-24-psalm-91-11-not-alone" title="Source: Not Alone">2</a></sup>. Psalm 103 calls the angels mighty ones who obey the voice of God&#x27;s word <sup class="cite"><a href="#source-dialog" data-cite="2015-08-16-psalm-103-20-mighty-ones" title="Source: Mighty Ones">3</a></sup>.</p><p>They also refuse worship. When John fell at the feet of an angel, the angel told him to stop, because he is a fellow servant <sup class="cite"><a href="#source-dialog" data-cite="2014-07-13-revelation-22-9-who-is-he" title="Source: Who is He?">4</a></sup>. Psalm 82 speaks of sons of the Most High who still die like men, a warning that the heavenly court is not divine <sup class="cite"><a href="#source-dialog" data-cite="2016-06-14-psalm-82-6-another-realm" title="Source: Another Realm">5</a></sup>. The Enoch tradition names Michael, Raphael, Gabriel and Phanuel, and it shows how later writers pictured that court <sup class="cite"><a href="#source-dialog" data-cite="2014-09-17-1-enoch-71-9-14-who-is-the-son-of-man" title="Source: Who Is the Son of Man?">6</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The accuser and his limits</h2></div><div class="section-body"><p>The Hebrew word satan means accuser or adversary, and that is the plain sense in most of the older texts <sup class="cite"><a href="#source-dialog" data-cite="2007-12-29-1-chronicles-21-1-the-prosecution" title="Source: The Prosecution">7</a></sup>. In 1 Kings the Lord raises up an adversary to Solomon, and the word is satan again <sup class="cite"><a href="#source-dialog" data-cite="2012-07-19-1-kings-11-14-lucifer-by-any-other-name" title="Source: Lucifer by Any Other Name">8</a></sup>. Solomon&#x27;s rest is described by the absence of an adversary, which shows how ordinary the word can be <sup class="cite"><a href="#source-dialog" data-cite="2017-02-24-1-kings-5-4-rebuking-the-devil" title="Source: Rebuking the Devil">9</a></sup>.</p><p>The popular picture of a fallen angel owes more to art than to the text. Isaiah 14 addresses the king of Babylon, and the morning star of that poem later grew into the devil of Christian painting <sup class="cite"><a href="#source-dialog" data-cite="2018-01-26-isaiah-14-12-the-lucifer-myth" title="Source: The Lucifer Myth">10</a></sup>. A sober reading gives the enemy far less credit than he usually gets <sup class="cite"><a href="#source-dialog" data-cite="2006-07-30-isaiah-44-24-the-good-the-bad-and-the-ugly" title="Source: The Good, the Bad and the Ugly">11</a></sup>.</p><figure class="pullquote"><blockquote>Our pathetic theology gives the devil and his dark angels far more credit and power than they are due.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2006-07-30-isaiah-44-24-the-good-the-bad-and-the-ugly">The Good, the Bad and the Ugly</a> <span class="refnum">[11]</span></figcaption></figure></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>How far the enemy may go</h2></div><div class="section-body"><p>Jesus told Peter that Satan had asked permission to sift him like wheat, so the enemy acts by leave and not by right <sup class="cite"><a href="#source-dialog" data-cite="2016-07-20-luke-22-31-on-whose-authority" title="Source: On Whose Authority?">12</a></sup>. Paul says that Satan blocked his travel plans <sup class="cite"><a href="#source-dialog" data-cite="2014-06-17-1-thessalonians-2-18-flank-attack-2" title="Source: Flank Attack">13</a></sup>. He also says that the church is not ignorant of the schemes, because an advantage can be taken through a wrong that is left open <sup class="cite"><a href="#source-dialog" data-cite="2005-01-17-2-corinthians-2-11-no-advantage-be-taken" title="Source: No advantage be taken">14</a></sup>. A grudge gives the devil his opening <sup class="cite"><a href="#source-dialog" data-cite="2010-02-15-ephesians-4-27-the-location-of-hell" title="Source: The Location of Hell">15</a></sup>.</p><p>The answer is not courage but armor. Paul tells the church to put on the whole armor so that it can stand against the schemes <sup class="cite"><a href="#source-dialog" data-cite="2013-02-21-ephesians-6-11-the-fighting-fool" title="Source: The Fighting Fool">16</a></sup>. False teachers wear the same kind of dress, and their end is judged by their deeds <sup class="cite"><a href="#source-dialog" data-cite="2014-11-28-2-corinthians-11-15-not-applicable" title="Source: Not Applicable">17</a></sup>. Paul even calls slanderers diaboloi, because they do the work of the accuser with their tongues <sup class="cite"><a href="#source-dialog" data-cite="2014-11-08-2-timothy-3-3-satanic-utterances" title="Source: Satanic Utterances">18</a></sup>. A greeting can also make a person a partner in evil deeds <sup class="cite"><a href="#source-dialog" data-cite="2013-05-11-koinos-with-the-devil" title="Source: Koinos with the Devil">19</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Demons meet Jesus</h2></div><div class="section-body"><p>The Gospels show demons as real and as beaten. Jesus binds the strong man before he plunders the house <sup class="cite"><a href="#source-dialog" data-cite="2004-08-17-mark-3-27-plunder" title="Source: Plunder">20</a></sup>. His accusers said that he cast out demons by Beelzebul, and he answered by pointing to a kingdom divided against itself <sup class="cite"><a href="#source-dialog" data-cite="2004-10-09-matthew-12-24-only" title="Source: Only">21</a></sup>. In Gerasa a herd of demons begs and a whole town begs Jesus to leave <sup class="cite"><a href="#source-dialog" data-cite="2009-04-06-lord-of-the-demons" title="Source: Lord of the Demons">22</a></sup>, and the people of Gadara ask him to go as well <sup class="cite"><a href="#source-dialog" data-cite="2010-08-30-matthew-8-34-whos-who" title="Source: Who’s Who">23</a></sup>.</p><p>A slave girl in Philippi followed Paul and shouted the truth for days, and the spirit left because the message did not need that witness <sup class="cite"><a href="#source-dialog" data-cite="2004-12-28-acts-16-17-crying-out" title="Source: Crying out">24</a></sup>. John tried to stop a stranger who cast out demons in the name of Jesus, and Jesus told him not to <sup class="cite"><a href="#source-dialog" data-cite="2011-03-11-luke-9-49-defining-the-edges" title="Source: Defining the Edges">25</a></sup>. The one sin without forgiveness is the settled refusal to credit the Spirit of God with the work of God <sup class="cite"><a href="#source-dialog" data-cite="2008-06-23-mark-3-29-out-of-time" title="Source: Out of Time">26</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Watchfulness in daily life</h2></div><div class="section-body"><p>Three notices about the book Guardian Angel carried the unseen world into ordinary homes <sup class="cite"><a href="#source-dialog" data-cite="2010-12-02-guardian-angel-reviews" title="Source: Guardian Angel reviews">27</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2011-01-28-guardian-angel-seminar-event" title="Source: Guardian Angel Seminar Event">28</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2014-02-20-a-companion-guide-to-guardian-angel" title="Source: A Companion Guide to Guardian Angel">29</a></sup>. The same care shows in smaller texts. Moses wanted the statutes performed and not admired, and the verb &#x27;asot means to do them <sup class="cite"><a href="#source-dialog" data-cite="2013-07-25-deuteronomy-4-1-instructions-for-angels" title="Source: Instructions for Angels">30</a></sup>.</p><p>The heart is the field where the battle is decided. Israel is told to love God with both inclinations of the heart <sup class="cite"><a href="#source-dialog" data-cite="2016-11-30-deuteronomy-6-5-untranslatable-3" title="Source: Untranslatable">31</a></sup>. A man leaves father and mother and holds to his wife, and that loyalty pictures a covenant kept <sup class="cite"><a href="#source-dialog" data-cite="2007-11-06-genesis-2-24-theoretical-marriage" title="Source: Theoretical Marriage">32</a></sup>. Faith believes that God exists and that he rewards those who seek him <sup class="cite"><a href="#source-dialog" data-cite="2007-04-23-hebrews-11-6-new-testament-rewards" title="Source: New Testament Rewards">33</a></sup>. Angels are named in the charge that Paul faced in court, but the quarrel was about hope and not about magic <sup class="cite"><a href="#source-dialog" data-cite="2017-04-18-acts-25-18-19-angels-and-demons" title="Source: Angels and Demons">34</a></sup>.</p><p>Idols and armies cannot save, as Psalm 33 says of a king and his troops <sup class="cite"><a href="#source-dialog" data-cite="2005-05-18-psalm-33-16-saved" title="Source: The Numbers Game">35</a></sup>, and Athens was very religious without knowing the God it honored <sup class="cite"><a href="#source-dialog" data-cite="2006-03-10-acts-17-22-worshipping-the-world" title="Source: Worshipping the World">36</a></sup>. Hagar heard an angel ask where she came from and where she was going <sup class="cite"><a href="#source-dialog" data-cite="2009-06-04-genesis-16-8-whats-happening-here" title="Source: What’s Happening Here?">37</a></sup>. Adam blamed the woman and the woman blamed the serpent <sup class="cite"><a href="#source-dialog" data-cite="2016-07-28-genesis-22-2-the-excuse" title="Source: The Excuse">38</a></sup>. The whole earth is called to shout to God, since praise is the right answer to fear <sup class="cite"><a href="#source-dialog" data-cite="2018-02-01-psalm-66-1-an-apple-a-day" title="Source: An Apple a Day">39</a></sup>. Luzzatto describes the pull of the yetzer ha&#x27;ra and the duty each person owes to others <sup class="cite"><a href="#source-dialog" data-cite="2015-10-19-the-way-of-god" title="Source: The Way of God">40</a></sup>. The narrow gate admits no one who ignores the angel of the Lord <sup class="cite"><a href="#source-dialog" data-cite="2007-11-23-matthew-7-13-unscathed-salvation" title="Source: Unscathed Salvation">41</a></sup>. Preaching the word is the herald&#x27;s work that the angels sang about <sup class="cite"><a href="#source-dialog" data-cite="2011-10-15-2-timothy-4-1-2-headline-news-2" title="Source: Headline News">42</a></sup>. The word sown in a hearer can be stolen at once by the evil one <sup class="cite"><a href="#source-dialog" data-cite="2007-10-27-mark-4-15-spiritual-theft" title="Source: Spiritual Theft">43</a></sup>. None of that list, not death nor angels nor powers, can separate the believer from the love of God <sup class="cite"><a href="#source-dialog" data-cite="2008-12-23-romans-8-38-once-for-all" title="Source: Once For All">44</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

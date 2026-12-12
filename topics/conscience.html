@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conscience</title>
+<meta name="description" content="Conscience is the inner witness that tells a person where the line is, and guilt is what it reports when the line is crossed. Shame goes deeper, because it attacks the person rather than the act. The study looks at the words for sin and shame, at remorse that is not repentance, and at a conscience t">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Conscience</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Conscience</h1>
+    <p class="lead">Conscience is the inner witness that tells a person where the line is, and guilt is what it reports when the line is crossed. Shame goes deeper, because it attacks the person rather than the act. The study looks at the words for sin and shame, at remorse that is not repentance, and at a conscience that can be dulled. It ends with the verdict of no condemnation and the practice of confession.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Guilt and shame are not the same</h2></div><div class="section-body"><p>Guilt is about an act; shame is about the person. When God asks the man in the garden who told him he was naked, the text records a question about identity rather than a charge <sup class="cite"><a href="#source-dialog" data-cite="2011-06-10-genesis-3-11-identity-theft-3" title="Source: Identity Theft (3)">1</a></sup>. The article argues that shame, not guilt, is the deeper problem, because guilt can be answered by atonement <sup class="cite"><a href="#source-dialog" data-cite="2011-06-10-genesis-3-11-identity-theft-3" title="Source: Identity Theft (3)">1</a></sup>.</p><figure class="pullquote"><blockquote>Naked – Perhaps the real issue in life is not guilt but shame.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2011-06-10-genesis-3-11-identity-theft-3">Identity Theft (3)</a> <span class="refnum">[1]</span></figcaption></figure><p>The vocabulary keeps the two close. The Hebrew word for sin, hatta&#x27;t, pictures an arrow that misses the mark <sup class="cite"><a href="#source-dialog" data-cite="2014-03-25-psalm-25-18-bulls-eye" title="Source: Bull’s Eye">2</a></sup>. A person can miss the mark and still come into God&#x27;s presence, as David does <sup class="cite"><a href="#source-dialog" data-cite="2014-03-25-psalm-25-18-bulls-eye" title="Source: Bull’s Eye">2</a></sup>. Another psalm ties the anxiety to the yetzer, the impulse that pulls a person toward evil <sup class="cite"><a href="#source-dialog" data-cite="2022-11-08-psalm-38-17-18-the-bigger-picture" title="Source: The Bigger Picture">3</a></sup>. Confession names the folly and the guilt instead of hiding them <sup class="cite"><a href="#source-dialog" data-cite="2023-11-21-psalm-69-6-the-true-judge" title="Source: The True Judge">4</a></sup>. A chronicler calls a person wicked when his own way comes back on his head <sup class="cite"><a href="#source-dialog" data-cite="2004-08-01-2-chronicles-6-23-wicked-2" title="Source: Wicked">5</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The verdict is no condemnation</h2></div><div class="section-body"><p>Paul answers shame with a verdict. He declares that no condemnation remains for those who belong to Christ <sup class="cite"><a href="#source-dialog" data-cite="2007-10-23-romans-8-1-the-antidote" title="Source: The Antidote">6</a></sup>. The Greek phrase is strong, and the no is unconditional <sup class="cite"><a href="#source-dialog" data-cite="2020-04-12-romans-8-1-conditions" title="Source: Conditions">7</a></sup>. The opening word therefore gathers the whole argument of the first seven chapters and ends in a not guilty <sup class="cite"><a href="#source-dialog" data-cite="2009-07-11-romans-8-1-conclusions" title="Source: Conclusions">8</a></sup>.</p><figure class="pullquote"><blockquote>There is therefore now no condemnation for those who are in Christ Jesus.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2009-07-11-romans-8-1-conclusions">Conclusions</a> <span class="refnum">[8]</span></figcaption></figure><p>Shame was the sign of judgment, and Jesus took it. Paul says that Christ accepted the shame that belonged to him, so shame became the road to forgiveness <sup class="cite"><a href="#source-dialog" data-cite="2005-03-19-philippians-1-20-not-be-put-to-shame" title="Source: Why We Aren’t Ashamed">9</a></sup>. Sin is a broken relationship rather than a birth defect, so the cure is restored fellowship <sup class="cite"><a href="#source-dialog" data-cite="2020-07-30-romans-3-23-adverb-or-noun" title="Source: Adverb or Noun">10</a></sup>. Peter reads Isaiah&#x27;s griefs as sins, and the article notes that the Hebrew word is not about the guilt of disobedience <sup class="cite"><a href="#source-dialog" data-cite="2013-03-19-1-peter-2-24-guilt-or-consequences" title="Source: Guilt or Consequences">11</a></sup>. Paul then says he is not ashamed of the gospel, since any shame there would be his own making <sup class="cite"><a href="#source-dialog" data-cite="2012-02-14-romans-1-16-biblical-self-esteem" title="Source: Biblical Self-Esteem">12</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Remorse is not repentance</h2></div><div class="section-body"><p>Judas felt remorse and returned the silver, and the Greek word is not the word for repentance <sup class="cite"><a href="#source-dialog" data-cite="2008-06-22-matthew-27-3-not-enough" title="Source: Not Enough">13</a></sup>. Remorse ends in despair, while metanoeo ends in a changed mind <sup class="cite"><a href="#source-dialog" data-cite="2008-06-22-matthew-27-3-not-enough" title="Source: Not Enough">13</a></sup>. David asks God not to enter into judgment, because no living person would stand <sup class="cite"><a href="#source-dialog" data-cite="2006-07-12-psalm-143-2-asking-for-no" title="Source: Asking For “No”">14</a></sup>. Isaiah invites the guilty to reason together, and the Hebrew yakah means to convict and settle a case rather than to argue <sup class="cite"><a href="#source-dialog" data-cite="2011-09-28-isaiah-1-18-paradigm-perplexities-1" title="Source: Paradigm Perplexities (1)">15</a></sup>. Micah looks past his own discomfort to the anger of God, because justice is the larger question <sup class="cite"><a href="#source-dialog" data-cite="2008-04-07-micah-7-9-the-god-of-justice-2" title="Source: The God of Justice (2)">16</a></sup>. Guilt teaches the mouth to twist its words, so speech becomes an excuse <sup class="cite"><a href="#source-dialog" data-cite="2019-05-23-job-15-5-gardening-rewind" title="Source: Gardening (Rewind)">17</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>A conscience that can be dulled</h2></div><div class="section-body"><p>Leviticus treats guilt as a physical pang. The text says that a person sins and becomes guilty, and the article reads that as the moment the conscience strikes <sup class="cite"><a href="#source-dialog" data-cite="2022-10-30-leviticus-6-4-a-matter-of-conscience" title="Source: A Matter of Conscience">18</a></sup>. The same law separates the act of sin from its consequence, which is guilt <sup class="cite"><a href="#source-dialog" data-cite="2010-04-07-leviticus-4-3-sin-and-consequence" title="Source: Sin And Consequence">19</a></sup>. A conscience can also be trained to feel nothing, and the article warns that constant refusal deadens it <sup class="cite"><a href="#source-dialog" data-cite="2022-10-30-leviticus-6-4-a-matter-of-conscience" title="Source: A Matter of Conscience">18</a></sup>.</p><p>The priests of Hosea feed on the sin of the people, which means that a whole system can profit from guilt <sup class="cite"><a href="#source-dialog" data-cite="2011-02-26-hosea-4-8-meal-after-the-service" title="Source: Meal After the Service">20</a></sup>. Jeremiah ties guilt to shed blood, and innocent blood pollutes the land <sup class="cite"><a href="#source-dialog" data-cite="2021-09-03-jeremiah-7-5-7-sacrificial-lambs" title="Source: Sacrificial Lambs">21</a></sup>. The word &#x27;awon covers sin, guilt and fate, and it can belong to a whole city <sup class="cite"><a href="#source-dialog" data-cite="2015-03-08-genesis-19-15-the-problem-3" title="Source: The Problem (3)">22</a></sup>. Joshua lies on his face for the sin of one man, because blame is shared in a community <sup class="cite"><a href="#source-dialog" data-cite="2023-12-29-joshua-7-6-blame-distributed" title="Source: Blame Distributed">23</a></sup>. Jeremiah tells the king to stop the flow of innocent blood, since children carry a shame that makes them feel unlovable <sup class="cite"><a href="#source-dialog" data-cite="2017-08-17-jeremiah-22-3-one-day-at-the-spa" title="Source: One Day at the Spa">24</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Shame in public, and its cure</h2></div><div class="section-body"><p>Shame is a public wound. God promises that his people will not be put to shame or disgraced, and he says they will forget the shame of their youth <sup class="cite"><a href="#source-dialog" data-cite="2003-02-04-isaiah-54-4-put-to-shame" title="Source: Put to shame">25</a></sup>. David asks God not to let him be ashamed, and the Hebrew bosh carries the idea of being disappointed and exposed <sup class="cite"><a href="#source-dialog" data-cite="2017-11-20-psalm-25-2-gods-disgrace" title="Source: God’s Disgrace">26</a></sup>. The same psalm asks that enemies be covered with disgrace instead <sup class="cite"><a href="#source-dialog" data-cite="2022-08-14-psalm-71-13-public-enemy-number-1" title="Source: Public Enemy Number 1">27</a></sup>. Silence belongs to the picture, because the shamed are silent in Sheol, where speech ends <sup class="cite"><a href="#source-dialog" data-cite="2018-07-15-psalm-31-17-silent-night-2" title="Source: Silent Night">28</a></sup>. Mockers say aha, aha, and the psalm asks God to turn them back <sup class="cite"><a href="#source-dialog" data-cite="2014-10-26-psalm-70-3-speaking-nonsense" title="Source: Speaking Nonsense">29</a></sup>.</p><p>Some acts carry their own disgrace. The proverb says that adultery destroys the one who does it <sup class="cite"><a href="#source-dialog" data-cite="2010-09-12-proverbs-6-32-arum-arom" title="Source: ‘Arum/ ‘Arom">30</a></sup>. The law calls a forbidden union a disgrace, and the word behind disgrace shares a root with hesed, faithful loyalty <sup class="cite"><a href="#source-dialog" data-cite="2012-05-16-leviticus-20-17-bending-the-word" title="Source: Bending the Word">31</a></sup> <sup class="cite"><a href="#source-dialog" data-cite="2016-05-24-leviticus-20-17-bending-the-word-rewind" title="Source: Bending the Word – Rewind">32</a></sup>. The link matters: shame is what happens when loyalty is broken <sup class="cite"><a href="#source-dialog" data-cite="2012-05-16-leviticus-20-17-bending-the-word" title="Source: Bending the Word">31</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Shame drives a person inward</h2></div><div class="section-body"><p>Paul says that he writes to warn, not to shame, because shame drives a person inward and starts a lie about how God sees him <sup class="cite"><a href="#source-dialog" data-cite="2005-07-19-1-corinthians-4-14-keep-it-in-mind" title="Source: Keep It In Mind">33</a></sup>. Anger works the same way. A long account of Annas shows a man certain of his self-control while rage builds under the surface <sup class="cite"><a href="#source-dialog" data-cite="2009-02-01-anger-a-chapter-from-mind-fields" title="Source: Anger – a chapter from “Mind Fields”">34</a></sup>. Jesus makes anger a matter for the court, which puts the angry person beside the murderer <sup class="cite"><a href="#source-dialog" data-cite="2006-03-08-matthew-5-22-the-cult-of-self-esteem" title="Source: The Cult of Self-Esteem">35</a></sup>.</p><p>The cure is a corrected view of the past. A rower faces backward and steers by markers left behind, and the article calls conscience the inner witness that corrects the view <sup class="cite"><a href="#source-dialog" data-cite="2009-03-04-row-row-row-your-boat" title="Source: Row, Row, Row Your Boat">36</a></sup>. Paul tells Timothy to present himself to God as one approved, a worker with no need to be ashamed <sup class="cite"><a href="#source-dialog" data-cite="2013-08-19-2-timothy-2-15-an-audience-of-one-2" title="Source: An Audience of One">37</a></sup>. The gospel is not a source of shame, and Paul is careful to say so <sup class="cite"><a href="#source-dialog" data-cite="2012-02-14-romans-1-16-biblical-self-esteem" title="Source: Biblical Self-Esteem">12</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>Live free and accountable</h2></div><div class="section-body"><p>Freedom is the gift of the Son, and it is real freedom rather than a slogan <sup class="cite"><a href="#source-dialog" data-cite="2021-05-20-john-8-36-freeing-yourself-1" title="Source: Freeing Yourself (1)">38</a></sup>. Forgiving another person releases the guilt that would otherwise be replayed in search of self-forgiveness <sup class="cite"><a href="#source-dialog" data-cite="2021-05-20-john-8-36-freeing-yourself-1" title="Source: Freeing Yourself (1)">38</a></sup>. The law acted as a tutor, and an addiction can keep a person at the tutor&#x27;s feet instead of at the feet of Christ <sup class="cite"><a href="#source-dialog" data-cite="2015-05-13-galatians-3-24-living-the-dream" title="Source: Living the Dream">39</a></sup>. David guards his own iniquity, the beast he knows by name <sup class="cite"><a href="#source-dialog" data-cite="2015-12-25-psalm-18-23-the-beast-within" title="Source: The Beast Within">40</a></sup>.</p><p>The record of debt was nailed to the cross, and the rulers who thought they had settled the case were disarmed <sup class="cite"><a href="#source-dialog" data-cite="2023-03-06-colossians-2-14-15-the-devil-made-me-do-it-2" title="Source: The Devil Made Me Do It">41</a></sup>. Pride builds its own city and calls it glory, as Babylon did <sup class="cite"><a href="#source-dialog" data-cite="2017-01-10-daniel-4-30-babylon-revisited-2" title="Source: Babylon Revisited">42</a></sup>. Idols made from God&#x27;s gifts turn a person&#x27;s shame into worship of himself <sup class="cite"><a href="#source-dialog" data-cite="2014-08-23-ezekiel-16-17-too-explicit-for-translation" title="Source: Too Explicit for Translation">43</a></sup>. The first believers needed corporate forgiveness, because the whole community was tied to the death of the Messiah <sup class="cite"><a href="#source-dialog" data-cite="2013-09-29-acts-2-24-what-must-be-done" title="Source: What Must Be Done">44</a></sup>. John says that the commandments are not burdensome, so obedience is not a weight added to guilt <sup class="cite"><a href="#source-dialog" data-cite="2006-11-08-1-john-5-3-the-grief-i-do-not-bear" title="Source: The Grief I Do Not Bear">45</a></sup>. Name one thing you still hide, speak it to God, and accept the verdict he has already given.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

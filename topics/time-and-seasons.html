@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time and Seasons</title>
+<meta name="description" content="The Bible marks time in two ways. Clock time can be counted, but the moment of opportunity must be taken while it is open. The Hebrew day starts at evening, and the first holy thing in Scripture is a day, not a place. The word olam stretches far past a human life and measures God&#x27;s love by God&#x27;s own">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Time and Seasons</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Time and Seasons</h1>
+    <p class="lead">The Bible marks time in two ways. Clock time can be counted, but the moment of opportunity must be taken while it is open. The Hebrew day starts at evening, and the first holy thing in Scripture is a day, not a place. The word olam stretches far past a human life and measures God&#x27;s love by God&#x27;s own duration. Calendars and seasons belong to God, and the wise reader lives inside the time he is given.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Two kinds of time</h2></div><div class="section-body"><p>Scripture uses two words for time, and the difference matters. `chronos` is clock time: minutes that can be counted, divided and managed. `kairos` is the moment that carries an opening <sup class="cite"><a href="#source-dialog" data-cite="2006-12-02-ephesians-5-16-asset-management" title="Source: Asset Management">1</a></sup>. Paul tells the Ephesians to redeem the time, and he chooses `kairos` for the word. The days are evil, so the believer buys back the chances inside them <sup class="cite"><a href="#source-dialog" data-cite="2006-12-02-ephesians-5-16-asset-management" title="Source: Asset Management">1</a></sup>.</p><p>Mark 1:15 speaks in the same way when Jesus says the time is fulfilled and the kingdom draws near <sup class="cite"><a href="#source-dialog" data-cite="2006-12-29-mark-1-15-time-travel" title="Source: Time Travel">2</a></sup>. Jesus also says his own time has not yet come, while the time of his brothers is always ready <sup class="cite"><a href="#source-dialog" data-cite="2015-02-10-john-7-6-what-time-is-it-5" title="Source: What Time Is It?">3</a></sup>. The Greek word for ready there is `hetoimos`, and its Hebrew equal is `kun` <sup class="cite"><a href="#source-dialog" data-cite="2015-02-10-john-7-6-what-time-is-it-5" title="Source: What Time Is It?">3</a></sup>. One kind of time can be measured. The other must be received.</p><figure class="pullquote"><blockquote>Kairos time is infinitely available in every chronos moment.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2006-12-29-mark-1-15-time-travel">Time Travel</a> <span class="refnum">[2]</span></figcaption></figure></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>A day that begins at evening</h2></div><div class="section-body"><p>Genesis 1:5 sets the order: evening, then morning, then day one <sup class="cite"><a href="#source-dialog" data-cite="2011-04-02-genesis-1-5-what-time-is-it-4" title="Source: What Time Is It?">4</a></sup>. The Hebrew day starts in the dark and moves toward the light. Our own scheme of time is newer than we think. The article dates our clock to the British Rail System in 1847, when trains needed one shared hour <sup class="cite"><a href="#source-dialog" data-cite="2011-04-02-genesis-1-5-what-time-is-it-4" title="Source: What Time Is It?">4</a></sup>.</p><p>The first use of `qadash`, the Hebrew word for holy, is about a day, not a place <sup class="cite"><a href="#source-dialog" data-cite="2009-01-06-genesis-2-3-time-out" title="Source: Time Out">5</a></sup>. God blesses the seventh day and sets it apart. Pagan religion had holy hills and grottos; Israel had holy time <sup class="cite"><a href="#source-dialog" data-cite="2009-01-06-genesis-2-3-time-out" title="Source: Time Out">5</a></sup>. The Sabbath then interrupts the wish to work, shop, travel and be entertained <sup class="cite"><a href="#source-dialog" data-cite="2010-01-09-exodus-20-8-how-to-forget" title="Source: How to Forget">6</a></sup>. The lights in the sky serve the calendar of signs, seasons, days and years, given so that people can live <sup class="cite"><a href="#source-dialog" data-cite="2010-09-09-genesis-1-14-15-hebrew-time" title="Source: Hebrew Time">7</a></sup>.</p><figure class="pullquote"><blockquote>God declares holy a separated time, not a special place.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2009-01-06-genesis-2-3-time-out">Time Out</a> <span class="refnum">[5]</span></figcaption></figure></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The long word olam</h2></div><div class="section-body"><p>`Olam` is the Hebrew word behind forever, and it does not mean a flat endless line. It can name a long time past, as with the elders of Israel, or a long time ahead, as with the vision of Daniel <sup class="cite"><a href="#source-dialog" data-cite="2005-05-09-psalm-119-89-forever" title="Source: The Context of Time">8</a></sup>. When the word describes God, the length is measured by how long God lasts <sup class="cite"><a href="#source-dialog" data-cite="2005-05-09-psalm-119-89-forever" title="Source: The Context of Time">8</a></sup>. The psalmist says God&#x27;s `hesed` lasts `le-olam`, for the very long time <sup class="cite"><a href="#source-dialog" data-cite="2010-05-21-psalm-107-1-what-time-is-it" title="Source: What Time Is It?">9</a></sup>.</p><p>That is comfort, not a puzzle. The love of God runs longer than any human span, and the promise does not expire with the person who holds it. The same long horizon holds the promise that God will finish what he starts, and the day of Christ Jesus is the end point <sup class="cite"><a href="#source-dialog" data-cite="2011-09-21-philippians-1-6-anticipation" title="Source: Anticipation">10</a></sup>. Nothing in that span depends on the strength of the one who waits.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Appointed times and calendars</h2></div><div class="section-body"><p>Ecclesiastes 3:1 says there is an appointed time for every event, and the verse is not a table of dates <sup class="cite"><a href="#source-dialog" data-cite="2015-07-15-ecclesiastes-3-1-8-now-or-never" title="Source: Now or Never">11</a></sup>. The article warns against reading the poem as fate, where choice only fills a divine calendar <sup class="cite"><a href="#source-dialog" data-cite="2015-07-15-ecclesiastes-3-1-8-now-or-never" title="Source: Now or Never">11</a></sup>. Yet history has hinges. Genesis 8:4 dates the resting of the ark, and old calendar work puts it on the same day as the resurrection <sup class="cite"><a href="#source-dialog" data-cite="2008-07-26-genesis-8-4-engineered-history" title="Source: Engineered History">12</a></sup>. God shaped the story to point at its high point <sup class="cite"><a href="#source-dialog" data-cite="2008-07-26-genesis-8-4-engineered-history" title="Source: Engineered History">12</a></sup>.</p><p>Human calendars carry their own history. Easter came into the church from a pagan festival around the fourth century <sup class="cite"><a href="#source-dialog" data-cite="2009-04-12-matthew-26-17-easter-exposed" title="Source: Easter Exposed">13</a></sup>, and the count of the Hebrew months sometimes rests on a framework imposed on the sky <sup class="cite"><a href="#source-dialog" data-cite="2016-04-01-esther-3-7-double-double-toil-and-trouble-2" title="Source: Double, Double, Toil and Trouble">14</a></sup>. Before clocks, church bells told the hours, and the bells spoke of authority <sup class="cite"><a href="#source-dialog" data-cite="2020-10-21-ecclesiastes-3-1-timekeeper" title="Source: Timekeeper">15</a></sup>. A change of calendar can even change a claim about the cross <sup class="cite"><a href="#source-dialog" data-cite="2013-05-27-ezekiel-16-62-63-calendar-questions" title="Source: Calendar Questions">16</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Living in the time you have</h2></div><div class="section-body"><p>The psalms put the matter in one line: my times are in your hand <sup class="cite"><a href="#source-dialog" data-cite="2018-07-11-psalm-31-15-communication" title="Source: Communication">17</a></sup>. The Hebrew word there, `ʿēt`, comes from a root that speaks of conversation, so time is something shared with God <sup class="cite"><a href="#source-dialog" data-cite="2018-07-11-psalm-31-15-communication" title="Source: Communication">17</a></sup>. David prays evening, morning and noon, and the article notes that life brings enough trouble to need help every six hours <sup class="cite"><a href="#source-dialog" data-cite="2007-02-05-psalm-55-17-three-a-day" title="Source: Three-A-Day">18</a></sup>. Prayer is not a quiet pause; Luke 22:44 shows Jesus in agony, praying more intensely <sup class="cite"><a href="#source-dialog" data-cite="2009-09-04-luke-22-44-quiet-time" title="Source: Quiet Time">19</a></sup>.</p><p>The psalm of the exile asks how long four times, and the article says feelings, not logic, often rule us <sup class="cite"><a href="#source-dialog" data-cite="2021-10-28-psalm-13-2-3-hebrew-bible-time-will-tell-2" title="Source: Time Will Tell">20</a></sup>. Waiting belongs to the calendar. Titus says God showed his word at the proper time <sup class="cite"><a href="#source-dialog" data-cite="2017-07-13-titus-1-3-one-of-three-2" title="Source: One of Three">21</a></sup>, and no one knows the day or the hour of the end <sup class="cite"><a href="#source-dialog" data-cite="2011-11-27-matthew-24-36-the-nature-of-knowing" title="Source: The Nature of Knowing">22</a></sup>. Trouble has its own season, and the psalmist names God as strength inside it <sup class="cite"><a href="#source-dialog" data-cite="2010-12-13-psalm-37-39-what-time-is-it-3" title="Source: What Time Is It?">23</a></sup>. Some days are for food and joy shared with the poor <sup class="cite"><a href="#source-dialog" data-cite="2019-06-20-1-chronicles-16-27-two-times-only" title="Source: Two Times Only">24</a></sup>. Some lessons take a whole lifetime, and God keeps working until the work is done <sup class="cite"><a href="#source-dialog" data-cite="2021-05-24-james-1-4-good-enough-most-of-the-time" title="Source: Good Enough Most of the Time">25</a></sup>.</p><p>One next step is enough. Give God the first hour of the day, before the clock takes it. The old world tried to make the year repeat itself, a cycle the article calls the myth of eternal return <sup class="cite"><a href="#source-dialog" data-cite="2021-12-31-eternal-return" title="Source: Eternal Return">26</a></sup>. The new creation breaks that cycle, and the earth&#x27;s works will dissolve on a day that comes like a thief <sup class="cite"><a href="#source-dialog" data-cite="2018-04-13-2-peter-3-10-not-on-the-calendar" title="Source: Not on the Calendar">27</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>More in the archive</h2></div><div class="section-body"><p>The archive holds more on this theme. The scapegoat rite has its own hour in the day of atonement <sup class="cite"><a href="#source-dialog" data-cite="2006-07-01-leviticus-16-21-what-time-is-it-2" title="Source: What Time Is It?">28</a></sup>. God can refuse comfort for a time and then send it <sup class="cite"><a href="#source-dialog" data-cite="2007-07-26-isaiah-54-11-bad-news" title="Source: Bad News">29</a></sup>, and a hard heart can miss the season of fear <sup class="cite"><a href="#source-dialog" data-cite="2007-12-20-exodus-9-30-troubled-times" title="Source: Troubled Times">30</a></sup>. Peter writes to people scattered far from home <sup class="cite"><a href="#source-dialog" data-cite="2009-02-16-1-peter-1-1-time-to-leave" title="Source: Time To Leave">31</a></sup>. The psalmist names a time to act for God <sup class="cite"><a href="#source-dialog" data-cite="2011-06-13-psalm-119-126-reading-again" title="Source: Reading Again">32</a></sup>, and Leviticus gives a do-over for the unintentional sin <sup class="cite"><a href="#source-dialog" data-cite="2012-05-26-leviticus-4-1-2-the-do-over" title="Source: The “Do-over”">33</a></sup>.</p><p>Ancestors in the faith set a pattern of prayer <sup class="cite"><a href="#source-dialog" data-cite="2012-12-07-2-timothy-1-3-old-time-religion" title="Source: Old Time Religion">34</a></sup>. A story from South Africa shows how quickly a chance to help can close <sup class="cite"><a href="#source-dialog" data-cite="2013-09-02-the-last-time-i-saw-irene" title="Source: The Last Time I Saw Irene">35</a></sup>. Happiness is tied to doing justice at all times <sup class="cite"><a href="#source-dialog" data-cite="2014-02-06-psalm-106-3-happy-today" title="Source: Happy Today">36</a></sup>, and foreknowledge does not remove the call to live well now <sup class="cite"><a href="#source-dialog" data-cite="2014-10-15-romans-8-29-foreknowledge" title="Source: Foreknowledge">37</a></sup>. Idols still take time <sup class="cite"><a href="#source-dialog" data-cite="2015-06-21-i-john-5-21-idol-time" title="Source: Idol Time">38</a></sup>. Peace with the enemy is a duty for the hour it arrives <sup class="cite"><a href="#source-dialog" data-cite="2016-10-03-exodus-23-4-peace-in-our-time-2" title="Source: Peace in Our Time">39</a></sup>, and a sign of the times can be as plain as food <sup class="cite"><a href="#source-dialog" data-cite="2017-05-16-ruth-1-6-a-sign-of-the-times" title="Source: A Sign of the Times">40</a></sup>. Outside ideas about God and time also shaped the prayers of the synagogue <sup class="cite"><a href="#source-dialog" data-cite="2017-12-20-influences" title="Source: Influences">41</a></sup>. The poor wait for someone to plead their cause <sup class="cite"><a href="#source-dialog" data-cite="2020-01-27-jeremiah-5-28b-what-time-is-it-6" title="Source: What Time Is It?">42</a></sup>. Travel notes and a summer schedule mark the same years <sup class="cite"><a href="#source-dialog" data-cite="2017-02-03-air-time-2" title="Source: Air Time">43</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2022-04-24-the-summer-schedule-2022" title="Source: The Summer Schedule 2022">44</a></sup>, and one quiet photo post asks you to look at the colors of the day <sup class="cite"><a href="#source-dialog" data-cite="2020-12-18-break-time" title="Source: Break Time">45</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

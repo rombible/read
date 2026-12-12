@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obedience</title>
+<meta name="description" content="In Hebrew, obedience is a way of hearing. The word shama covers listening, paying attention and doing what was heard, so a person who obeys has first listened well. The Bible sets obedience above ritual, links it to love, and trains it through suffering. It is not a burden added to faith but the sha">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Obedience</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Obedience</h1>
+    <p class="lead">In Hebrew, obedience is a way of hearing. The word shama covers listening, paying attention and doing what was heard, so a person who obeys has first listened well. The Bible sets obedience above ritual, links it to love, and trains it through suffering. It is not a burden added to faith but the shape faith takes in daily choices.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Hearing is obeying</h2></div><div class="section-body"><p>The Hebrew verb shama means to hear, to listen, to pay attention, to understand and to obey, and the context decides which sense is in view <sup class="cite"><a href="#source-dialog" data-cite="2003-02-12-psalm-69-33-hears" title="Source: Hears">1</a></sup>. Israel is charged with breaking the covenant, and the charge uses that same verb: you have not obeyed, you have not listened <sup class="cite"><a href="#source-dialog" data-cite="2005-05-05-judges-2-2-obeyed-2" title="Source: Listen">2</a></sup>. At Sinai the people answer in a strange order, we will do and we will hear, so action comes before full understanding <sup class="cite"><a href="#source-dialog" data-cite="2012-04-18-exodus-24-7-backwards-obedience" title="Source: Backwards Obedience">3</a></sup>.</p><p>Paul builds faith on the same root when he says that faith comes by hearing the word of Christ <sup class="cite"><a href="#source-dialog" data-cite="2013-01-06-romans-10-17-empty-hand-faith" title="Source: Empty Hand Faith">4</a></sup>. The psalmist asks God to hear and obey his cry, and the article treats that as the covenant right of kindness, not as a demand <sup class="cite"><a href="#source-dialog" data-cite="2013-04-19-psalm-130-2-gods-obligation" title="Source: God’s Obligation?">5</a></sup>. So obedience begins as attention, and attention is a form of humility.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The heart goes first</h2></div><div class="section-body"><p>God tells Solomon&#x27;s people to humble themselves first, then pray and turn, because submission comes before the prayer <sup class="cite"><a href="#source-dialog" data-cite="2004-07-29-2-chronicles-7-14-humble" title="Source: Humble">6</a></sup>. Peter says the same to leaders, that humility under God&#x27;s hand comes before honor <sup class="cite"><a href="#source-dialog" data-cite="2008-07-30-peter-5-6-the-prerequisite" title="Source: The Prerequisite">7</a></sup>. John calls sin lawlessness, and the article says that without submission there is only iniquity, whatever name we give it <sup class="cite"><a href="#source-dialog" data-cite="2007-02-28-1-john-3-4-rebellious-at-heart" title="Source: Rebellious At Heart">8</a></sup>.</p><p>The body shows the heart. Cain&#x27;s face falls when his offering is refused, and the Hebrew describes anger as a physical burn <sup class="cite"><a href="#source-dialog" data-cite="2008-11-16-genesis-4-5-sunburned-sin" title="Source: Sunburned Sin">9</a></sup>. A servant leader builds a pause into the moment of decision, so the choice is not made on impulse <sup class="cite"><a href="#source-dialog" data-cite="2004-03-12-luke-22-42-but-2" title="Source: But">10</a></sup>. Jesus waits two days before going to Lazarus, and the delay is obedience to the Father&#x27;s timing, not neglect <sup class="cite"><a href="#source-dialog" data-cite="2006-06-16-john-11-21-the-other-side" title="Source: The Other Side">11</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Ritual cannot replace it</h2></div><div class="section-body"><p>Saul brought animals and expected God to be pleased, and Samuel answers that to obey is better than sacrifice <sup class="cite"><a href="#source-dialog" data-cite="2010-11-19-1-samuel-15-22-the-man-who-would-be-king" title="Source: The Man Who Would Be King">12</a></sup>. Jesus ties love to keeping his commands <sup class="cite"><a href="#source-dialog" data-cite="2007-05-29-john-14-15-jesus-and-holiness" title="Source: Jesus and Holiness">13</a></sup>, and John says those commands are not burdensome <sup class="cite"><a href="#source-dialog" data-cite="2006-11-09-1-john-5-3-todays-assignment" title="Source: Today’s Assignment">14</a></sup>. At Sinai God shows mercy to those who love him and keep his commands, and the article says the keeping is not an optional extra <sup class="cite"><a href="#source-dialog" data-cite="2014-06-26-exodus-20-6-nailed-together" title="Source: Nailed Together">15</a></sup>.</p><p>Truth belongs here too. The Hebrew emeth means reliability, a person who does what he promised, and Jesus calls himself the truth in that sense <sup class="cite"><a href="#source-dialog" data-cite="2011-08-30-john-14-6-incorrect-theology" title="Source: “Incorrect” Theology">16</a></sup>. Habakkuk sets the proud man against the righteous, and the article says pride blocks obedience to the teaching <sup class="cite"><a href="#source-dialog" data-cite="2016-08-07-habakkuk-2-4-opposites" title="Source: Opposites">17</a></sup>. Worship without a changed life is the ritual the prophets reject.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Obedience is learned</h2></div><div class="section-body"><p>Hebrews says that Jesus, though a son, learned obedience through what he suffered <sup class="cite"><a href="#source-dialog" data-cite="2006-04-29-hebrews-5-8-gods-education-plan" title="Source: God’s Education Plan">18</a></sup>. Philippians adds that he humbled himself and became obedient to death, and the road to glory runs through that lowering <sup class="cite"><a href="#source-dialog" data-cite="2007-12-09-philippians-2-8-glory-road" title="Source: Glory Road">19</a></sup>. Paul tells the church to work out its salvation with fear and trembling, and the image is plowing, not polishing the soul <sup class="cite"><a href="#source-dialog" data-cite="2008-02-02-philippians-2-12-plowing" title="Source: Plowing">20</a></sup>.</p><p>Training produces recognition. A centurion astonishes Jesus because he understands authority and expects a word to be enough <sup class="cite"><a href="#source-dialog" data-cite="2011-11-07-luke-7-9-chain-of-command" title="Source: Chain of Command">21</a></sup>. Pharaoh asks who the Lord is that he should obey, and the question shows a man who sees no authority above his own <sup class="cite"><a href="#source-dialog" data-cite="2005-02-25-exodus-5-2-who" title="Source: Who">22</a></sup>. Repentance is the turn that follows, a clean break with the old practice and not only regret <sup class="cite"><a href="#source-dialog" data-cite="2006-02-10-2-corinthians-12-21-removing-the-makeup" title="Source: Removing the Makeup">23</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Walk as he walked</h2></div><div class="section-body"><p>John says that whoever claims to live in Christ must walk in the same manner as he walked, and the Greek phrase is kathos ekeinos, according to the same <sup class="cite"><a href="#source-dialog" data-cite="2008-04-20-john-2-6-the-world-according-to-jesus" title="Source: The World According to Jesus">24</a></sup>. The article on that verse argues that later teaching moved John&#x27;s Jewish practice into a different frame, so the pattern of Jesus got lost <sup class="cite"><a href="#source-dialog" data-cite="2011-03-18-1-john-2-6-the-more-we-see" title="Source: The More We See">25</a></sup>. Jesus told his hearers to read the Scriptures from a Jewish point of view if they wanted his meaning <sup class="cite"><a href="#source-dialog" data-cite="2009-01-13-mark-4-23-the-authorized-commentary" title="Source: The Authorized Commentary">26</a></sup>.</p><p>This is not a vague imitation. John says the claim to live in him obliges a person to walk as he did <sup class="cite"><a href="#source-dialog" data-cite="2008-12-17-john-2-5-6-follow-me" title="Source: Follow Me">27</a></sup>. Scripture is God-breathed and carries authority, so the reader does not sit above it <sup class="cite"><a href="#source-dialog" data-cite="2006-08-22-2-timothy-3-16-the-air-we-breathe" title="Source: The Air We Breathe">28</a></sup>. Paul asks for a renewed mind that can test what God&#x27;s will is, good and fitting and complete <sup class="cite"><a href="#source-dialog" data-cite="2008-08-24-romans-12-2-tautological-confusion" title="Source: Tautological Confusion">29</a></sup>. The seal on the heart in the Song of Songs is a claim of belonging, and belonging sets the direction of a life <sup class="cite"><a href="#source-dialog" data-cite="2009-02-05-song-of-solomon-8-6-ownership" title="Source: Ownership">30</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>When obedience is costly</h2></div><div class="section-body"><p>Moses reads the covenant aloud and the people promise to do it, and the promise comes before they know the cost <sup class="cite"><a href="#source-dialog" data-cite="2012-04-18-exodus-24-7-backwards-obedience" title="Source: Backwards Obedience">3</a></sup>. Jeremiah&#x27;s crowd says it will obey whether the word is good or evil, which is the only honest way to promise in advance <sup class="cite"><a href="#source-dialog" data-cite="2007-09-12-jeremiah-42-6-proper-pronouns" title="Source: Proper Pronouns">31</a></sup>. The curse for breaking the covenant is not a magic spell; it means things stop working as they should <sup class="cite"><a href="#source-dialog" data-cite="2008-06-12-jeremiah-11-3-all-tied-up" title="Source: All Tied Up">32</a></sup>.</p><p>Hosea is told to marry a woman of harlotry as a living sign, and the command contradicts every expectation <sup class="cite"><a href="#source-dialog" data-cite="2010-06-01-hosea-1-2-contradiction" title="Source: Contradiction">33</a></sup>. Judges repeats the cycle of evil and rescue, because a nation that forgets the garden keeps choosing its own voice <sup class="cite"><a href="#source-dialog" data-cite="2008-09-20-judges-6-1-back-to-the-garden" title="Source: Back to the Garden">34</a></sup>. Paul says the weapons of this fight are not fleshly, and that every thought must be taken captive to obedience <sup class="cite"><a href="#source-dialog" data-cite="2015-04-30-2-corinthians-10-4-6-a-leap-of-faith" title="Source: A Leap of Faith">35</a></sup>. Walking by the Spirit is the daily answer to the desire of the flesh <sup class="cite"><a href="#source-dialog" data-cite="2009-07-20-galatians-5-16-but-how-do-i-do-that" title="Source: But How Do I Do That?">36</a></sup>, and murmuring turns the same work into complaint <sup class="cite"><a href="#source-dialog" data-cite="2007-03-30-philippians-2-14-james-in-reverse" title="Source: James In Reverse">37</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>Start where you are</h2></div><div class="section-body"><p>Grace and command are not rivals. Deuteronomy ties blessing to careful listening, and the article notes that even the rabbis saw grace first <sup class="cite"><a href="#source-dialog" data-cite="2010-03-10-deuteronomy-11-13-graceland-2" title="Source: Graceland (2)">38</a></sup>. Holiness is God&#x27;s gift before it is our effort, because he sets his people apart <sup class="cite"><a href="#source-dialog" data-cite="2005-04-06-leviticus-20-26-holy-4" title="Source: The Call To Be Like God">39</a></sup>. The cross looks like foolishness to the world, and that is the point of a life that obeys a wisdom it cannot prove <sup class="cite"><a href="#source-dialog" data-cite="2010-12-20-1-corinthians-1-18-stupid-or-resistant" title="Source: Stupid Or Resistant?">40</a></sup>.</p><p>Then act on what you know. Shade is a gift, but a person must still walk into it <sup class="cite"><a href="#source-dialog" data-cite="2009-04-18-psalm-16-1-apply-sunscreen" title="Source: Apply Sunscreen">41</a></sup>. Wisdom does not come by Greek planning but by listening to God&#x27;s kind intention <sup class="cite"><a href="#source-dialog" data-cite="2004-11-27-ephesians-1-8-9-wisdom-2" title="Source: Wisdom">42</a></sup>. Jacob worships leaning on his staff, and worship is the posture that declares God will prevail <sup class="cite"><a href="#source-dialog" data-cite="2007-01-20-hebrews-11-21-the-greek-equivalent" title="Source: The Greek Equivalent">43</a></sup>. Obedience is that declaration made with a body.</p><figure class="pullquote"><blockquote>whether it is good, or whether it is evil, we will obey the voice of Jehovah our God</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2007-09-12-jeremiah-42-6-proper-pronouns">Proper Pronouns</a> <span class="refnum">[31]</span></figcaption></figure></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

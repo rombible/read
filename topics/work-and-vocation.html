@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work and Vocation</title>
+<meta name="description" content="Work begins in the garden, where a man serves the ground and serves God by the same act. Sin turns the task into drudgery, and a person can lose rest, community and honesty in the grind. The articles call work a gift and a calling, given by measure and paid by grace rather than earned. When the fiel">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Work and Vocation</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Work and Vocation</h1>
+    <p class="lead">Work begins in the garden, where a man serves the ground and serves God by the same act. Sin turns the task into drudgery, and a person can lose rest, community and honesty in the grind. The articles call work a gift and a calling, given by measure and paid by grace rather than earned. When the field fails, faith still says that God works, and the worker can rest on the seventh day.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Work is older than the fall</h2></div><div class="section-body"><p>Genesis puts a man in the garden to serve the ground. The Hebrew verb avad means to work and also to worship, so the two acts were one at the start <sup class="cite"><a href="#source-dialog" data-cite="2009-11-10-genesis-2-5-prologue" title="Source: Prologue">1</a></sup>. The earth was not yet fruitful because there was no adam to serve it. Work is not a punishment added later. It is the task given with life, and the wonders of God are without number for the one who takes it up <sup class="cite"><a href="#source-dialog" data-cite="2004-05-18-job-5-9-number" title="Source: Number">2</a></sup>.</p><p>God works too. Isaiah says that YHWH will do his task, his unusual task, and work his work <sup class="cite"><a href="#source-dialog" data-cite="2011-08-11-hosea-11-8-alien-righteousness-2" title="Source: Alien Righteousness">3</a></sup>. Jesus answers his critics by saying that the Son does what he sees the Father doing, so the pattern of work is watching and copying <sup class="cite"><a href="#source-dialog" data-cite="2008-01-10-john-5-19-torah-instant-replay" title="Source: Instant Replay">4</a></sup>. A person who works this way is an apprentice, not a hired hand.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Thorns in the task</h2></div><div class="section-body"><p>Sin changes the ground. Ecclesiastes describes days filled with pain and a mind that will not rest at night <sup class="cite"><a href="#source-dialog" data-cite="2007-08-16-ecclesiastes-2-23-the-workaholic" title="Source: The Workaholic">5</a></sup>. The Hebrew word ʿamal names drudgery more often than noble labour <sup class="cite"><a href="#source-dialog" data-cite="2025-04-20-ecclesiastes-4-3-turning-a-blind-eye" title="Source: Turning a Blind Eye">6</a></sup>. The same book sees a man leave with nothing from all his toil <sup class="cite"><a href="#source-dialog" data-cite="2017-08-24-ecclesiastes-5-15-16-the-myth-of-success" title="Source: The Myth of Success">7</a></sup>.</p><figure class="pullquote"><blockquote>In fact, many Christians seem to think that if they don&#x27;t work every minute in the campaign to restore the Kingdom, God&#x27;s will on earth will fail.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2007-08-16-ecclesiastes-2-23-the-workaholic">The Workaholic</a> <span class="refnum">[5]</span></figcaption></figure><p>The danger is not only tiredness. A man can chase what his eyes desire and call the result his reward <sup class="cite"><a href="#source-dialog" data-cite="2007-04-22-ecclesiastes-2-10-christian-capitalism" title="Source: Christian Capitalism">8</a></sup>. He can build a career and lose the community on the way. The workaholic carries a heavy master, because he believes the outcome depends on his hours alone <sup class="cite"><a href="#source-dialog" data-cite="2021-11-21-ecclesiastes-2-23-follow-your-heart" title="Source: Follow Your Heart">9</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Called, not hired</h2></div><div class="section-body"><p>Paul calls the gifts charisma, a gift given by grace, and he says that the giver also sets the measure of faith <sup class="cite"><a href="#source-dialog" data-cite="2008-09-01-romans-12-6-working-dna" title="Source: Working DNA">10</a></sup>. You do not choose the gift. That takes the pressure off performance and puts it on faithfulness, and trust is what straightens a path <sup class="cite"><a href="#source-dialog" data-cite="2003-01-07-proverbs-3-6-straight" title="Source: Straight">11</a></sup>.</p><p>The same Paul tells free people to serve one another as slaves, because love costs the one who gives it <sup class="cite"><a href="#source-dialog" data-cite="2009-07-24-galatians-5-13-quality-control" title="Source: Quality Control">12</a></sup>. The job becomes a place of service, not a stage. Good deeds done this way meet real needs and keep a person fruitful <sup class="cite"><a href="#source-dialog" data-cite="2009-05-14-titus-3-14-pound-for-pound" title="Source: Pound for Pound">13</a></sup>. Jesus says that such works are a light for others, not a trophy for the worker <sup class="cite"><a href="#source-dialog" data-cite="2016-05-23-matthew-5-16-sacrifice-without-the-temple-2" title="Source: Sacrifice Without the Temple">14</a></sup>.</p><p>The treasure sits in a clay jar, so the power stays with God and not with the person who carries it <sup class="cite"><a href="#source-dialog" data-cite="2006-06-22-2-corinthians-4-7-tupperware" title="Source: Tupperware">15</a></sup>. A church that runs like a business can forget this, because it counts buildings and budgets instead of service <sup class="cite"><a href="#source-dialog" data-cite="2007-02-13-why-walls-wont-work" title="Source: Why Walls Won’t Work">16</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Wages, credit and reward</h2></div><div class="section-body"><p>Ruth hears a blessing that her work will be repaid, and the word is closer to wage than to prize. The question that follows is who she is working for <sup class="cite"><a href="#source-dialog" data-cite="2005-02-02-ruth-2-12-reward" title="Source: Reward">17</a></sup>. Paul answers that question for the whole life. A person is justified by faith apart from works of the law, and the credit comes from God <sup class="cite"><a href="#source-dialog" data-cite="2008-05-06-romans-3-28-credit-only" title="Source: Credit Only">18</a></sup>. The letter to the Galatians argues the same point about faith and faithfulness <sup class="cite"><a href="#source-dialog" data-cite="2019-10-13-galatians-2-16-either-or" title="Source: Either Or">19</a></sup>.</p><figure class="pullquote"><blockquote>Wherever you go in the Kingdom of God, the only legal tender is credit, but only one kind of credit is valid, and you can&#x27;t earn that either.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2008-05-06-romans-3-28-credit-only">Credit Only</a> <span class="refnum">[18]</span></figcaption></figure><p>Religion turns this into a ledger. Eliphaz says that man is born for trouble, and his comfort rests on reward and punishment <sup class="cite"><a href="#source-dialog" data-cite="2025-05-16-job-5-7-a-law-of-nature" title="Source: A Law of Nature">20</a></sup>. The friends of Job press the same logic until they run out of words <sup class="cite"><a href="#source-dialog" data-cite="2023-03-17-job-32-1-the-end-of-conversation" title="Source: The End of Conversation">21</a></sup>. A public faith makes onlookers assume that suffering proves sin <sup class="cite"><a href="#source-dialog" data-cite="2022-08-11-john-9-2-deuteronomic-sin" title="Source: Deuteronomic Sin">22</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>When the field fails</h2></div><div class="section-body"><p>Habakkuk looks at empty vines, failed olives and empty stalls, and still chooses to exult <sup class="cite"><a href="#source-dialog" data-cite="2010-08-08-habakkuk-3-17-18-disaster-relief" title="Source: Disaster Relief">23</a></sup>. He does not pretend that the loss is small. A deal that seemed to come from grace can fall apart in a day <sup class="cite"><a href="#source-dialog" data-cite="2009-02-08-dis-appointed" title="Source: Dis-Appointed">24</a></sup>.</p><p>Paul says that God works all things for good, and he uses oida, a knowing that shows itself in action <sup class="cite"><a href="#source-dialog" data-cite="2018-02-09-romans-8-28-primal-dream-1" title="Source: Primal Dream (1)">25</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2021-07-09-romans-8-28-the-grind-revised-rewind" title="Source: The Grind (Revised Rewind)">26</a></sup>. The same verse calls the circumstances of a saint ordained <sup class="cite"><a href="#source-dialog" data-cite="2023-12-28-romans-8-28-divinely-ordained" title="Source: Divinely Ordained">27</a></sup>. David sings that the Lord is kind in all his works <sup class="cite"><a href="#source-dialog" data-cite="2013-10-25-psalm-145-17-variations-on-a-theme" title="Source: Variations on a Theme">28</a></sup>.</p><p>Job says that the Lord gives and takes, and he does not sin by blaming God <sup class="cite"><a href="#source-dialog" data-cite="2019-11-03-job-1-21-rule-number-1" title="Source: Rule Number 1">29</a></sup>. His wife urges him to curse and be done <sup class="cite"><a href="#source-dialog" data-cite="2017-11-06-job-1-21-2-10-sackcloth-and-ashes-travels-with-job-4" title="Source: Sackcloth and Ashes: Travels with Job (4)">30</a></sup>. The book asks whether faith can stand when the hand of God is heavy <sup class="cite"><a href="#source-dialog" data-cite="2018-11-27-job-1-11-blind-spot" title="Source: Blind Spot">31</a></sup>. Possessions are not ours to keep, and what a man holds sits in the hand of God <sup class="cite"><a href="#source-dialog" data-cite="2025-03-17-job-1-12-expendables" title="Source: Expendables">32</a></sup>. He can end his days worn away like cloth <sup class="cite"><a href="#source-dialog" data-cite="2025-06-24-job-13-28-and-in-the-end-6" title="Source: And in the End">33</a></sup>.</p><p>The wilderness question is whether God can prepare a table where nothing grows <sup class="cite"><a href="#source-dialog" data-cite="2019-04-05-psalm-78-19-he-prepares-a-table-before-me" title="Source: He Prepares A Table Before Me">34</a></sup>. God is not a man that he should answer on demand <sup class="cite"><a href="#source-dialog" data-cite="2025-06-02-jeremiah-17-9-the-answer-man" title="Source: The Answer Man">35</a></sup>. The answer to the question is grace, not supply <sup class="cite"><a href="#source-dialog" data-cite="2005-05-27-psalm-78-19-wilderness" title="Source: He Prepares A Table Before Me">36</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Keep the day and the ledger</h2></div><div class="section-body"><p>The fourth commandment sets a limit on work. Six days are for labour and the seventh is holy, and the Hebrew word melakah names the work that stops <sup class="cite"><a href="#source-dialog" data-cite="2011-12-13-exodus-20-8-10-taking-care-of-business-4" title="Source: Taking Care of Business">37</a></sup>. The Sabbath was made for people, not people for the Sabbath <sup class="cite"><a href="#source-dialog" data-cite="2006-03-07-exodus-20-8-the-rest-of-god" title="Source: The Rest of God">38</a></sup>. Rest is part of obedience, and remembering is the way it is kept <sup class="cite"><a href="#source-dialog" data-cite="2004-11-02-exodus-20-8-remember-2" title="Source: Remember">39</a></sup>.</p><p>Ecclesiastes says that God will bring every work into judgment, including what is hidden <sup class="cite"><a href="#source-dialog" data-cite="2011-09-24-ecclesiastes-12-14-scared-to-death-1" title="Source: Scared to Death (1)">40</a></sup>. That is a reason to work honestly, not a reason to despair, because the judge is the one who gives the gift. Repentance shows itself in deeds that fit it <sup class="cite"><a href="#source-dialog" data-cite="2011-04-16-galatians-5-22-23-certified-fresh" title="Source: Certified Fresh">41</a></sup>.</p><p>Tell the next generation what God has done, or they will grow up without the knowledge <sup class="cite"><a href="#source-dialog" data-cite="2017-06-06-judges-2-10-the-art-of-forgetting" title="Source: The Art of Forgetting">42</a></sup>. A purpose that holds comes from knowing the story you belong to <sup class="cite"><a href="#source-dialog" data-cite="2016-11-16-genesis-32-24-necessary-trauma" title="Source: Necessary Trauma">43</a></sup>. Every work of his, in every place, is invited to bless his name <sup class="cite"><a href="#source-dialog" data-cite="2015-08-18-psalm-103-22-the-outer-limits" title="Source: The Outer Limits">44</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

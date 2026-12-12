@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promise and Fulfillment</title>
+<meta name="description" content="A promise is a word that God binds himself to keep. The Bible ties it to covenant, to a name, and to a people, so fulfillment is never a private matter. The wait is long, and hope with endurance carries the promise forward. Doubt and failure do not cancel it. Fulfillment arrives in a resurrection gr">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Promise and Fulfillment</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Promise and Fulfillment</h1>
+    <p class="lead">A promise is a word that God binds himself to keep. The Bible ties it to covenant, to a name, and to a people, so fulfillment is never a private matter. The wait is long, and hope with endurance carries the promise forward. Doubt and failure do not cancel it. Fulfillment arrives in a resurrection greeting, in a law written on the heart, and in a return that settles every account.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>The God who keeps covenant</h2></div><div class="section-body"><p>God is the original promise keeper, and Solomon praises him for it. The prayer at the temple names the God who keeps covenant and shows mercy to servants who walk before him with a whole heart <sup class="cite"><a href="#source-dialog" data-cite="2004-07-31-2-chronicles-6-14-keeping" title="Source: Keeping">1</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2011-01-02-2-chronicles-6-14-promise-keeper" title="Source: Promise-Keeper">2</a></sup>. Paul reminds the Gentiles that they once stood outside those covenants of promise, with no hope and without God in the world <sup class="cite"><a href="#source-dialog" data-cite="2009-09-20-ephesians-2-12-return-to-me" title="Source: Return To Me">3</a></sup>.</p><figure class="pullquote"><blockquote>God has always given Mankind responsibility for keeping promises.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2004-07-31-2-chronicles-6-14-keeping">Keeping</a> <span class="refnum">[1]</span></figcaption></figure><p>The promises have an address. Paul lists them among the things that belong to Israel: the adoption, the glory, the covenants, the law, the worship and the promises <sup class="cite"><a href="#source-dialog" data-cite="2013-09-26-romans-9-4-whose-is-this" title="Source: Whose Is This?">4</a></sup>. Israel is also called the firstborn son of God, a title the text uses with care rather than in passing <sup class="cite"><a href="#source-dialog" data-cite="2011-04-12-exodus-4-22-one-of-a-kind" title="Source: One of a Kind">5</a></sup>. The child of Isaiah 9 carries the name abi-ad, father joined to the word for perpetual, so his rule has no end <sup class="cite"><a href="#source-dialog" data-cite="2007-12-27-isaiah-9-6-irrevocable" title="Source: Irrevocable">6</a></sup>. Even the promise of land to Abraham carries a hidden particle, a small marker of request inside the sentence <sup class="cite"><a href="#source-dialog" data-cite="2009-03-05-the-hidden-please" title="Source: The Hidden Please">7</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The long wait</h2></div><div class="section-body"><p>The Hebrew word qawa means to wait with eager expectation, not to sit still. Faith takes the shape of patient endurance because God is expected to act <sup class="cite"><a href="#source-dialog" data-cite="2003-01-02-isaiah-40-31-wait-2" title="Source: Wait">8</a></sup>. Habakkuk receives the same word: the one who is coming will come and will not delay, and the righteous live by faith while they wait <sup class="cite"><a href="#source-dialog" data-cite="2017-07-25-habakkuk-2-3-4-the-promise" title="Source: The Promise">9</a></sup>.</p><p>Hebrews turns that promise into a call for endurance. The reader needs to hold on so that after doing the will of God he may receive what was promised <sup class="cite"><a href="#source-dialog" data-cite="2013-05-25-hebrews-10-36-paycheck-believers" title="Source: Paycheck Believers">10</a></sup>. The psalm adds courage to the waiting, since the person who lives by faith is the person who hopes and acts on it <sup class="cite"><a href="#source-dialog" data-cite="2006-12-31-psalm-27-14-the-second-declaration-of-emotional-theology" title="Source: The Second Declaration of Emotional Theology">11</a></sup>.</p><p>Time itself belongs to the promise. Ecclesiastes speaks of an appointed time for every event, and one old teacher defined mercy as God giving more time <sup class="cite"><a href="#source-dialog" data-cite="2015-07-14-ecclesiastes-3-1-the-divine-day-planner" title="Source: The Divine Day-planner">12</a></sup>. Jesus says his time is not yet here, and the cry &#x27;It is finished&#x27; marks a kairos moment rather than a clock reading <sup class="cite"><a href="#source-dialog" data-cite="2015-02-10-john-7-6-what-time-is-it-5" title="Source: What Time Is It?">13</a></sup>. Paul says eternal life was promised long ages ago and appeared in its own season <sup class="cite"><a href="#source-dialog" data-cite="2011-12-14-titus-1-1-3-time-and-again" title="Source: Time and Again">14</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Certainty in the middle</h2></div><div class="section-body"><p>Confidence rests on the one who started the work. Paul is sure that God will carry it to completion until the day of Christ <sup class="cite"><a href="#source-dialog" data-cite="2011-09-15-philippians-1-6-divine-certainty" title="Source: Divine Certainty">15</a></sup>. Grace is enough for the weak, and that contentment assumes deep trust in God&#x27;s faithfulness <sup class="cite"><a href="#source-dialog" data-cite="2003-01-22-ii-corinthians-12-9-sufficient-3" title="Source: Sufficient">16</a></sup>.</p><p>The psalmist says he will not be greatly shaken, and the Hebrew word shares a root with the pole of a walking stick that plants itself on the ground <sup class="cite"><a href="#source-dialog" data-cite="2014-10-10-psalm-62-2-shake-rattle-and-roll-2" title="Source: Shake, Rattle and Roll">17</a></sup>. Trust, batach, names the settled security that comes from having someone reliable to lean on <sup class="cite"><a href="#source-dialog" data-cite="2016-01-21-psalm-40-4-the-hiding-place-from-2012" title="Source: The Hiding Place – from 2012">18</a></sup>. Paul even calls faith a measure, because the standard is God&#x27;s own trustworthiness <sup class="cite"><a href="#source-dialog" data-cite="2008-08-26-romans-12-3-the-divine-metric" title="Source: The Divine Metric">19</a></sup>.</p><p>Faith begins with the Hebrew root aman, which gives emunah, amen and emeth, the words for steadfastness and truth <sup class="cite"><a href="#source-dialog" data-cite="2018-02-06-hebrews-11-1-unbelievable" title="Source: Unbelievable">20</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Tested and still kept</h2></div><div class="section-body"><p>Trials do not mean the promise failed. Peter calls them many-colored, poikilos, and says they last only a little while <sup class="cite"><a href="#source-dialog" data-cite="2012-08-13-1-peter-1-6-the-spice-of-life" title="Source: The Spice of Life">21</a></sup>. David asks God to test him in the crucible, trusting that he will not be given more than his growth needs <sup class="cite"><a href="#source-dialog" data-cite="2007-10-07-psalm-139-23-the-acid-test" title="Source: The Acid Test">22</a></sup>.</p><p>The family of the promise carries doubt with it. Abraham had years of struggle before he trusted, and his detour into Egypt showed the lack of faith plainly <sup class="cite"><a href="#source-dialog" data-cite="2010-03-04-open-eyes-faith" title="Source: OPEN EYES FAITH">23</a></sup>. Sarai took Hagar and gave her to Abram, in the same way Eve took the fruit and gave it to Adam, and Abram listened to the voice of his wife <sup class="cite"><a href="#source-dialog" data-cite="2009-11-26-genesis-16-2-adam-and-abram" title="Source: Adam and Abram">24</a></sup>. Tamar sat in the gateway with her eyes open to desire and closed to sin <sup class="cite"><a href="#source-dialog" data-cite="2004-01-10-genesis-38-14-in-the-gateway-of-enaim" title="Source: In the gateway of Enaim">25</a></sup>, yet the promise still reached Isaac, and Sarah laughed when it did <sup class="cite"><a href="#source-dialog" data-cite="2018-09-23-genesis-16-6-history-and-story-5" title="Source: History and Story (5)">26</a></sup>.</p><p>Peter shows the same gap between vow and act. He swore loyalty and then wept bitterly outside the courtyard, because one sentence undid years of effort <sup class="cite"><a href="#source-dialog" data-cite="2016-07-21-luke-22-62-disappointment" title="Source: Disappointment">27</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>What fulfillment looks like</h2></div><div class="section-body"><p>The resurrection morning gives the promise a face. Jesus meets the women with the greeting chairete, and the shepherd teaching about sheep who know his voice comes true in that moment <sup class="cite"><a href="#source-dialog" data-cite="2004-04-13-matthew-28-9-greetings-2" title="Source: Greetings">28</a></sup>. The new covenant brings its own sign, since the law is written on the heart instead of on stone <sup class="cite"><a href="#source-dialog" data-cite="2008-05-13-matthew-5-18-the-beginning-of-the-end-2" title="Source: The Beginning of the End (2)">29</a></sup>.</p><p>Paul calls his message the gospel of God, and he admits that it was not what his readers expected <sup class="cite"><a href="#source-dialog" data-cite="2016-10-16-romans-1-1-not-what-we-expected" title="Source: Not What We Expected">30</a></sup>. The return of Christ is the final answer, the summing up of God&#x27;s purpose for the world <sup class="cite"><a href="#source-dialog" data-cite="2006-10-09-1-timothy-6-15-is-that-your-final-answer" title="Source: Is That Your Final Answer?">31</a></sup>. Death comes before that life, so the believer dies with him in order to live with him <sup class="cite"><a href="#source-dialog" data-cite="2007-04-07-2-timothy-2-11-spiritual-suicide-2-2" title="Source: Spiritual Suicide 2">32</a></sup>.</p><p>The promise also opens outward. In Christ the blessing of Abraham reaches the Gentiles, and with it the promise of the Spirit received by faith <sup class="cite"><a href="#source-dialog" data-cite="2012-01-18-galatians-3-14-checking-the-margins" title="Source: Checking the Margins">33</a></sup>. Paul refuses the idea that God has rejected his people; the answer is &#x27;me genoito&#x27;, impossible, and the branches tell the story <sup class="cite"><a href="#source-dialog" data-cite="2017-06-16-romans-11-1-tribal-identity" title="Source: Tribal Identity">34</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Living by the promise</h2></div><div class="section-body"><p>The promise covers shame and absence. God himself says his people will not be put to shame <sup class="cite"><a href="#source-dialog" data-cite="2003-02-04-isaiah-54-4-put-to-shame" title="Source: Put to shame">35</a></sup>. He also says he will never desert or forsake, and the Hebrew azav means to be cut off from the house, which is exactly what he promises not to do <sup class="cite"><a href="#source-dialog" data-cite="2012-03-13-deuteronomy-31-6-down-the-rabbit-hole" title="Source: Down The Rabbit Hole">36</a></sup>.</p><p>Prayer can ask for fulfillment, as long as the desire is shaped by God. The psalm blesses the man whose counsel God fulfills, because inner desire and outer advice must match God&#x27;s purposes <sup class="cite"><a href="#source-dialog" data-cite="2004-05-28-psalm-20-4-counsel" title="Source: Counsel">37</a></sup>. Jesus warns about rewards too, since some people receive their payment in full and close the account early <sup class="cite"><a href="#source-dialog" data-cite="2006-07-16-matthew-6-2-pay-day" title="Source: Pay Day">38</a></sup>.</p><p>The promise also gives work. Scripture equips the man of God for every good work, where passion and usefulness to others meet <sup class="cite"><a href="#source-dialog" data-cite="2004-12-11-2-timothy-3-17-good-work-2" title="Source: Good Work">39</a></sup>. The church is equipped in the same way, for service rather than for consuming <sup class="cite"><a href="#source-dialog" data-cite="2009-06-20-ephesians-4-11-12-who-lives-next-door-2" title="Source: Who Lives Next Door? (2)">40</a></sup>.</p><p>A wife can be such a help, an ezer kenegdo who brings strength to the house <sup class="cite"><a href="#source-dialog" data-cite="2017-02-16-guardian-angel-a-postscript" title="Source: Guardian Angel: A postscript">41</a></sup>. Life is short and hebel, a breath that does not wait <sup class="cite"><a href="#source-dialog" data-cite="2005-07-28-ecclesiastes-6-12-life-expectancy" title="Source: Life Expectancy">42</a></sup>, and iniquity is heavy, since the same root carries the weight of glory <sup class="cite"><a href="#source-dialog" data-cite="2014-03-18-isaiah-1-16-boy-youre-gonna-carry-that-weight-2" title="Source: “Boy, you’re gonna’ carry that weight”">43</a></sup>. Under that weight the promise still offers rest for the soul, the anapausis that Jesus gives to those who take his yoke <sup class="cite"><a href="#source-dialog" data-cite="2003-01-09-matthew-11-29-rest-4" title="Source: Rest">44</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psalms and Poetry</title>
+<meta name="description" content="Hebrew poetry rhymes ideas, not sounds, and that shape decides how a psalm means. The headings name tunes, singers and settings, so they belong to the poem. The collection gives grief a full voice and praise many forms, from the sun and moon to a broken spirit. The Song of Songs and the proverbs sho">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Psalms and Poetry</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Psalms and Poetry</h1>
+    <p class="lead">Hebrew poetry rhymes ideas, not sounds, and that shape decides how a psalm means. The headings name tunes, singers and settings, so they belong to the poem. The collection gives grief a full voice and praise many forms, from the sun and moon to a broken spirit. The Song of Songs and the proverbs show the same craft at work on love and on daily conduct. Read the pairs, keep the hard lines, and sing what you find.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Poetry that rhymes ideas</h2></div><div class="section-body"><p>Hebrew poetry does not rhyme sounds. It rhymes ideas, and a second line restates or sharpens the first <sup class="cite"><a href="#source-dialog" data-cite="2007-11-04-proverbs-31-10-heroine" title="Source: Heroine">1</a></sup>. One study shows the pattern in a proverb about adultery: both halves describe the same act, and the second half names the damage <sup class="cite"><a href="#source-dialog" data-cite="2010-09-12-proverbs-6-32-arum-arom" title="Source: ‘Arum/ ‘Arom">2</a></sup>. A reader who listens for sound will miss the argument that the pairs build.</p><figure class="pullquote"><blockquote>Hebrew poetry rhymes ideas or concepts.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2007-11-04-proverbs-31-10-heroine">Heroine</a> <span class="refnum">[1]</span></figcaption></figure><p>The craft travels. Two poems from the archive use short broken lines to hold a long grief, and the compression does the work that a paragraph cannot <sup class="cite"><a href="#source-dialog" data-cite="2009-06-09-bridges-a-long-time-ago" title="Source: Two Poems From the Past">3</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Titles, tunes and acrostics</h2></div><div class="section-body"><p>The heading over a psalm carries information. Psalm 39 names Jeduthun and the choir director, and that name is a clue to the setting <sup class="cite"><a href="#source-dialog" data-cite="2018-12-09-psalm-39-1-hebrew-the-audience-matters" title="Source: The Audience Matters">4</a></sup>. Psalm 32 calls itself a maskil, a contemplation, and the word means insight that guides conduct <sup class="cite"><a href="#source-dialog" data-cite="2010-01-14-psalm-32-1-missing-context" title="Source: Missing Context">5</a></sup>. Psalm 60 carries a tune name and a battle story, and both change how the lament reads <sup class="cite"><a href="#source-dialog" data-cite="2015-08-23-psalm-60-1-2-hebrew-text-overture" title="Source: Overture">6</a></sup>.</p><p>Many psalms are lyrics for songs, written for a music director <sup class="cite"><a href="#source-dialog" data-cite="2024-04-24-psalm-88-1-sing-it-again-with-additions" title="Source: Sing It Again (with Additions)">7</a></sup>. Some are acrostics, built letter by letter, and the form itself is an offering of the whole self <sup class="cite"><a href="#source-dialog" data-cite="2014-02-22-psalm-25-1-canceling-the-debt" title="Source: Canceling the Debt">8</a></sup>. A title can also name a family. The sons of Korah sang psalms long after the earth swallowed their ancestor <sup class="cite"><a href="#source-dialog" data-cite="2019-07-02-numbers-16-32-who-died" title="Source: Who Died?">9</a></sup>. The community decided which poems belonged in the canon, and that decision shapes what we sing now <sup class="cite"><a href="#source-dialog" data-cite="2016-10-18-proverbs-24-12-the-borrowed-text" title="Source: The Borrowed Text">10</a></sup>.</p><p>Translation hides some of this. The Hebrew word lifne means in the face of, not simply before <sup class="cite"><a href="#source-dialog" data-cite="2021-01-15-not-so-obvious" title="Source: Not So Obvious">11</a></sup>. Psalm 16 has a line so hard that versions guess at it, and the poem still carries the sense of a good that comes only from God <sup class="cite"><a href="#source-dialog" data-cite="2022-06-19-psalm-16-2-hebrew-scrabble" title="Source: Hebrew Scrabble">12</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Lament is worship</h2></div><div class="section-body"><p>The psalms make room for grief. Psalm 88 ends in darkness and keeps no happy turn <sup class="cite"><a href="#source-dialog" data-cite="2021-09-29-psalm-88-15-slow-train-coming" title="Source: Slow Train Coming">13</a></sup>. Psalm 137 hangs the harps on the poplars because the singers cannot sing in a foreign land <sup class="cite"><a href="#source-dialog" data-cite="2023-10-22-psalm-137-1-4-adding-a-few-rewind" title="Source: Adding a Few (Rewind)">14</a></sup>. Psalm 38 describes a body with no healthy part, and the poem does not separate sickness from prayer <sup class="cite"><a href="#source-dialog" data-cite="2022-10-23-psalm-38-6-8-sick-to-death" title="Source: Sick to Death">15</a></sup>.</p><p>Silence can make sorrow worse, as Psalm 39 admits <sup class="cite"><a href="#source-dialog" data-cite="2018-09-06-psalm-39-2-3-dont-say-a-word-2" title="Source: Don’t Say a Word">16</a></sup>. The same psalm ends by asking God to look away so the singer can smile before he dies <sup class="cite"><a href="#source-dialog" data-cite="2018-12-30-psalm-39-13-a-psalm-of-contradiction" title="Source: A Psalm of Contradiction">17</a></sup>. Psalm 71 asks God to hurry, and the words are familiar to anyone who has waited <sup class="cite"><a href="#source-dialog" data-cite="2022-08-12-acts-17-28-how-long-2" title="Source: How Long?">18</a></sup>. Psalm 18 pictures death as a flood that rushes through a desert ravine <sup class="cite"><a href="#source-dialog" data-cite="2015-12-19-psalm-18-4-death-in-the-desert" title="Source: Death in the Desert">19</a></sup>.</p><p>The curses belong here too. Psalm 109 asks that a name be blotted out, an image of ink that cannot be erased <sup class="cite"><a href="#source-dialog" data-cite="2011-09-16-psalm-109-13-indelible-ink" title="Source: Indelible Ink">20</a></sup>. Asaph watches the wicked and describes their end with terrors rather than with calm <sup class="cite"><a href="#source-dialog" data-cite="2012-04-27-psalm-73-18-19-asaph-doubles-down" title="Source: Asaph Doubles Down">21</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Praise has many voices</h2></div><div class="section-body"><p>Praise in the psalms is loud and public. Psalm 117 opens and closes with halelu, the command to praise, and it names a God who is known personally <sup class="cite"><a href="#source-dialog" data-cite="2005-05-12-psalm-117-2-praise-the-lord" title="Source: Beginning and End">22</a></sup>. Psalm 148 turns the sun and moon into singers and strips them of any power of their own <sup class="cite"><a href="#source-dialog" data-cite="2014-12-23-psalm-148-3-inarticulate-praise" title="Source: Inarticulate Praise">23</a></sup>. Psalm 66 calls for instruments and for the nerve to join the choir <sup class="cite"><a href="#source-dialog" data-cite="2018-02-02-psalm-66-2-heavy-metal" title="Source: Heavy Metal">24</a></sup>. The word kavod can mean weight or shame, so the singer has to test the setting <sup class="cite"><a href="#source-dialog" data-cite="2013-07-19-psalm-57-8-weighty-matters" title="Source: Weighty Matters">25</a></sup>.</p><p>Praise can also take the place of sacrifice. Psalm 69 says that song is better to God than a bull with horns and hooves <sup class="cite"><a href="#source-dialog" data-cite="2023-12-15-psalm-69-31-32-better-bull" title="Source: Better Bull">26</a></sup>. Psalm 51 asks for a broken spirit, not an offering, and the study warns that poetry is not systematic theology <sup class="cite"><a href="#source-dialog" data-cite="2015-10-01-psalm-51-17-but-what-about-the-cross" title="Source: But What about the Cross?">27</a></sup>. Psalm 119 sets praise seven times a day, a rhythm closer to a call from a tower than to a weekly service <sup class="cite"><a href="#source-dialog" data-cite="2025-01-29-psalm-119-164-the-call-to-prayer" title="Source: The Call to Prayer">28</a></sup>.</p><figure class="pullquote"><blockquote>The sacrifices of God are a broken spirit; a broken and a contrite heart, O God, You will not despise.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2015-10-01-psalm-51-17-but-what-about-the-cross">But What about the Cross?</a> <span class="refnum">[27]</span></figcaption></figure><p>Praise can be small and plain. Psalm 121 thanks God for waking up, and the study refuses to postpone peace to a later life <sup class="cite"><a href="#source-dialog" data-cite="2015-06-13-psalm-121-3-4-simple-things" title="Source: Simple Things">29</a></sup>. A pardon that comes abundantly is enough reason for a lament to turn toward song <sup class="cite"><a href="#source-dialog" data-cite="2021-12-13-isaiah-55-7-god-is-good" title="Source: God Is Good">30</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>The Song and its lovers</h2></div><div class="section-body"><p>The Song of Songs is love poetry, and its images carry weight. The banner over the loved one is degel, a standard that marks identity <sup class="cite"><a href="#source-dialog" data-cite="2003-02-17-song-of-solomon-2-4-banner" title="Source: Banner">31</a></sup>. The word teshuqa, desire, appears three times in Scripture, and in Genesis it names a force that wants to rule <sup class="cite"><a href="#source-dialog" data-cite="2006-09-13-genesis-4-7-one-of-three" title="Source: One of Three">32</a></sup>. In the Song the woman asks to be drawn, and she still lets the man lead <sup class="cite"><a href="#source-dialog" data-cite="2013-04-04-song-of-songs-1-4-overwhelming-passion" title="Source: Overwhelming Passion">33</a></sup>. The word for beloved, dodh, also stands behind the command to love one another <sup class="cite"><a href="#source-dialog" data-cite="2008-07-21-john-13-34-love-your-enemy" title="Source: Love Your Enemy">34</a></sup>.</p><p>Readers have long turned the poem into allegory. One study explains why: the plain sense is physical, and both Jewish and Christian teachers chose a second meaning <sup class="cite"><a href="#source-dialog" data-cite="2014-09-08-song-of-songs-5-4-not-quite-2" title="Source: Not Quite">35</a></sup>. Rabbi Akiva read the whole Torah as beloved, and the study says the same method can make the Song say almost anything <sup class="cite"><a href="#source-dialog" data-cite="2020-05-08-song-of-songs-4-5-ishmael-or-akiva" title="Source: Ishmael or Akiva">36</a></sup>. The poetry about lips that drip honey needs adult readers, which is why some communities keep the book for grown-ups <sup class="cite"><a href="#source-dialog" data-cite="2005-12-29-proverbs-5-3-saying-what-cant-be-said" title="Source: Saying What Can’t Be Said">37</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Wisdom poems for living</h2></div><div class="section-body"><p>Proverbs is poetry with a purpose. It opens by naming wisdom and instruction as things to learn, not as two separate kinds of knowledge <sup class="cite"><a href="#source-dialog" data-cite="2004-06-07-proverbs-1-2-wisdom" title="Source: Wisdom">38</a></sup>. It sorts the careless into the simple, the scoffer and the fool <sup class="cite"><a href="#source-dialog" data-cite="2007-04-19-proverbs-1-22-three-for-the-money" title="Source: Three For The Money">39</a></sup>. It closes with a heroic poem about a valiant wife, and the study reads her as a model for the whole community <sup class="cite"><a href="#source-dialog" data-cite="2007-11-04-proverbs-31-10-heroine" title="Source: Heroine">1</a></sup>.</p><p>The same book puts strength and dignity on that woman as clothing <sup class="cite"><a href="#source-dialog" data-cite="2011-01-29-proverbs-31-25-the-best-dressed-woman" title="Source: The Best Dressed Woman">40</a></sup> and warns that shame in a family rots like bone <sup class="cite"><a href="#source-dialog" data-cite="2019-02-10-proverbs-12-4-the-family-name" title="Source: The Family Name">41</a></sup>. A proverb defines a neighbor as the person in need <sup class="cite"><a href="#source-dialog" data-cite="2009-11-03-proverbs-3-28-scribal-error" title="Source: Scribal Error">42</a></sup>. Kindness and truth, hesed ve&#x27;emet, must be tied on and never left behind <sup class="cite"><a href="#source-dialog" data-cite="2014-04-23-proverbs-3-3-truth-justice-and-the-american-way" title="Source: Truth, Justice and the American Way">43</a></sup>. Mercy is hesed, and the merciful person does himself good <sup class="cite"><a href="#source-dialog" data-cite="2022-04-21-proverbs-11-17-the-spiritual-tautology" title="Source: The Spiritual Tautology">44</a></sup>.</p><p>Proverbs also speaks to money and desire. Treasures of wickedness profit nothing <sup class="cite"><a href="#source-dialog" data-cite="2009-03-11-galatians-5-19-the-treasure-principle" title="Source: The Treasure Principle">45</a></sup>. Folly sends a person astray like a drunk <sup class="cite"><a href="#source-dialog" data-cite="2004-12-21-proverbs-5-23-go-astray" title="Source: Go astray">46</a></sup>. Training a child aims at character, and disappointment comes when a parent wants an outcome more than a person <sup class="cite"><a href="#source-dialog" data-cite="2012-09-22-proverbs-22-6-disappointed" title="Source: Disappointed">47</a></sup>. Correction and instruction meet in the covenant <sup class="cite"><a href="#source-dialog" data-cite="2021-07-25-proverbs-1-2-real-education" title="Source: Real Education">48</a></sup>. Pride in Ezekiel is haughtiness that ignores the poor, and the poem names it as the sin of a city <sup class="cite"><a href="#source-dialog" data-cite="2021-02-07-february-8-extra" title="Source: February 7 Extra">49</a></sup>.</p><p>The double-minded man of Psalm 119 is not the one who cannot decide. He is the man who does not live by the law he praises <sup class="cite"><a href="#source-dialog" data-cite="2013-11-18-psalm-119-113-the-consequences-of-indecision" title="Source: The Consequences of Indecision">50</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>Praying a psalm</h2></div><div class="section-body"><p>Start with the heading, then read the poem aloud. Notice the pairs, because the second line tells you how to hear the first <sup class="cite"><a href="#source-dialog" data-cite="2007-11-04-proverbs-31-10-heroine" title="Source: Heroine">1</a></sup>. Keep the hard psalms open, since a lament that ends in the dark is still prayer <sup class="cite"><a href="#source-dialog" data-cite="2021-09-29-psalm-88-15-slow-train-coming" title="Source: Slow Train Coming">13</a></sup>.</p><p>Then join the song. Hope in Psalm 130 leans on the word of God and waits for him to act <sup class="cite"><a href="#source-dialog" data-cite="2016-05-02-psalm-130-5-the-solid-rock-rewind" title="Source: The Solid Rock – Rewind">51</a></sup>. Psalm 28 asks for help and finds strength and shield in the same breath <sup class="cite"><a href="#source-dialog" data-cite="2017-06-23-psalm-28-7-a-call-to-arms" title="Source: A Call to Arms">52</a></sup>. Psalm 5 asks God to pay attention, using a verb the psalms use for prayer <sup class="cite"><a href="#source-dialog" data-cite="2018-05-30-psalm-5-1-2-look-now" title="Source: Look Now">53</a></sup>. Lamentations seeks God with darash, the same verb used for a careful search <sup class="cite"><a href="#source-dialog" data-cite="2019-11-08-lamentations-3-25-silence-of-the-lambs-5" title="Source: Silence of the Lambs (5)">54</a></sup>. No one can ransom another, so praise rests on God&#x27;s mercy rather than on an offering <sup class="cite"><a href="#source-dialog" data-cite="2021-04-26-sol-sorry-out-of-luck" title="Source: SOL (Sorry, Out of Luck)">55</a></sup>. Knowledge of God stays too wonderful to master, and that is the right end of study <sup class="cite"><a href="#source-dialog" data-cite="2023-01-06-psalm-139-6-what-cant-be-understood" title="Source: What Can’t Be Understood">56</a></sup>. What was plain to one generation may not be plain to the next, so ask what the poem assumes <sup class="cite"><a href="#source-dialog" data-cite="2023-05-19-proverbs-8-9-about-blank" title="Source: About Blank">57</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

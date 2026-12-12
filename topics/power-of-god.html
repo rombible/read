@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power of God</title>
+<meta name="description" content="The power of God does not look like the power people chase. It shows up in a cross, in weakness, and in quiet authority rather than crushing force. God holds the world he made, and he limits the power of evil without matching its methods. Human strength becomes a rival god when it is trusted, and a ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Power of God</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Power of God</h1>
+    <p class="lead">The power of God does not look like the power people chase. It shows up in a cross, in weakness, and in quiet authority rather than crushing force. God holds the world he made, and he limits the power of evil without matching its methods. Human strength becomes a rival god when it is trusted, and a servant when it is given back. The study ends where the gospel begins: power perfected in weakness.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Power that looks like weakness</h2></div><div class="section-body"><p>Paul calls the message of the cross the power of God, and the Greek word is `dynamis` <sup class="cite"><a href="#source-dialog" data-cite="2006-10-13-1-corinthians-1-18-i-am-able" title="Source: I Am Able">1</a></sup>. The word gives us dynamite and dynamo, yet Paul ties it to a shameful death. That is the first surprise. Power in Scripture is not measured by the force it can apply.</p><p>God tells Paul that his grace is enough and that power reaches its goal in weakness <sup class="cite"><a href="#source-dialog" data-cite="2005-01-04-2-corinthians-12-9-is-perfected" title="Source: Is perfected">2</a></sup>. Paul then boasts about the very things that made him look small, so that the power of Christ could rest on him <sup class="cite"><a href="#source-dialog" data-cite="2016-06-07-2-corinthians-12-9-what-i-cant-do" title="Source: What I Can’t Do">3</a></sup>. Weakness is not a flaw in the plan; it is the channel <sup class="cite"><a href="#source-dialog" data-cite="2020-06-19-2-corinthians-12-9-transcendentally-disengaged" title="Source: Transcendentally Disengaged">4</a></sup>.</p><figure class="pullquote"><blockquote>My grace is sufficient for you for my power is perfected in weakness</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-01-04-2-corinthians-12-9-is-perfected">Is perfected</a> <span class="refnum">[2]</span></figcaption></figure></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Authority, not force</h2></div><div class="section-body"><p>Jesus says that all authority in heaven and on earth has been given to him <sup class="cite"><a href="#source-dialog" data-cite="2005-04-07-matthew-28-18-authority-2" title="Source: Authority By Invitation">5</a></sup>. The one with final authority does not arrive with crushing force; he comes by invitation. A centurion understands this better than the crowd, because he knows what it is to stand under authority and to speak for it <sup class="cite"><a href="#source-dialog" data-cite="2006-03-28-matthew-8-9-who-says-so" title="Source: Who says so?">6</a></sup>. The gentleness Paul praises is not softness. It is the power to do right when it costs <sup class="cite"><a href="#source-dialog" data-cite="2006-12-17-2-corinthians-10-1-right-when-it-hurts" title="Source: Right When It Hurts">7</a></sup>.</p><figure class="pullquote"><blockquote>This word is about power; the power to do what is right even when it hurts.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2006-12-17-2-corinthians-10-1-right-when-it-hurts">Right When It Hurts</a> <span class="refnum">[7]</span></figcaption></figure><p>Wisdom works the same way. Its power is in, with and under people, not over them <sup class="cite"><a href="#source-dialog" data-cite="2017-07-18-genesis-22-2-the-assignment" title="Source: The Assignment">8</a></sup>. Israel had to learn that God is not Baal, the one who rules by force, but Ish, the one who relates in love <sup class="cite"><a href="#source-dialog" data-cite="2016-04-06-ephesians-5-21-gods-of-power" title="Source: Gods of Power">9</a></sup>. The name we use for God shapes the way we use power.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>A power over evil</h2></div><div class="section-body"><p>The letter to the Hebrews says that through death Jesus made powerless the one who held the power of death <sup class="cite"><a href="#source-dialog" data-cite="2003-01-16-hebrews-2-14-15-deliver-2" title="Source: Deliver">10</a></sup>. Fear kept people in slavery, and the cross broke that fear. John is blunt about the present state: the whole world lies in the power of the evil one <sup class="cite"><a href="#source-dialog" data-cite="2005-02-13-1-john-5-19-whole-world" title="Source: Whole world">11</a></sup>. That is not a reason to panic. It is a reason to stop pretending the fight is small.</p><p>God wins this war when his people submit to him, not when they try to collect spiritual power against an enemy already beaten <sup class="cite"><a href="#source-dialog" data-cite="2008-10-08-ephesians-2-2-the-big-blue" title="Source: The Big Blue">12</a></sup>. Babylon was a golden cup in the hand of the Lord, used for a purpose it did not choose <sup class="cite"><a href="#source-dialog" data-cite="2005-06-24-jeremiah-51-7-hand" title="Source: Divine Conspiracy">13</a></sup>. The nations drank and went mad, and God&#x27;s purpose stood <sup class="cite"><a href="#source-dialog" data-cite="2010-10-25-jeremiah-51-7-the-pursuit-of-power-4" title="Source: The Pursuit of Power (4)">14</a></sup>. Evil is real, and it is not in charge.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The limits of human power</h2></div><div class="section-body"><p>Moses warns the people not to say that their own power made them rich <sup class="cite"><a href="#source-dialog" data-cite="2007-04-27-deuteronomy-8-17-give-and-take" title="Source: Give and Take">15</a></sup>. Dominion was a gift with a duty attached, and dignity comes only with responsibility <sup class="cite"><a href="#source-dialog" data-cite="2013-03-24-genesis-1-26-master-and-commander" title="Source: Master and Commander">16</a></sup>. A nation whose strength becomes its god is still guilty before God <sup class="cite"><a href="#source-dialog" data-cite="2016-08-05-habakkuk-1-11-backwards-theology" title="Source: Backwards Theology">17</a></sup>. The prophets return to this theme again and again, because a people that trusts power stops listening <sup class="cite"><a href="#source-dialog" data-cite="2018-08-21-zephaniah-3-2-the-pursuit-of-power-1-2" title="Source: The Pursuit of Power (1)">18</a></sup>.</p><p>Money is the common form of that trust. Paul lists lovers of money among the proud and the ungrateful <sup class="cite"><a href="#source-dialog" data-cite="2014-10-29-2-timothy-3-2-a-little-dabll-do-ya" title="Source: A Little Dab’ll Do Ya">19</a></sup>. Greed grows by tolerance, since more never satisfies <sup class="cite"><a href="#source-dialog" data-cite="2015-05-24-ephesians-4-19-the-tolerance-principle" title="Source: The Tolerance Principle">20</a></sup>. God takes no bribe, so no offering can buy his favour <sup class="cite"><a href="#source-dialog" data-cite="2015-10-28-deuteronomy-10-17-shohad-appeasement" title="Source: Appeasement">21</a></sup>. Obscene speech is one more step on the road to violence <sup class="cite"><a href="#source-dialog" data-cite="2009-03-03-the-obscene-truth" title="Source: The Obscene Truth">22</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Treasure in weak vessels</h2></div><div class="section-body"><p>The treasure is carried in clay pots so that the excellence belongs to God and not to the carrier <sup class="cite"><a href="#source-dialog" data-cite="2006-06-22-2-corinthians-4-7-tupperware" title="Source: Tupperware">23</a></sup>. A hero who never admits need cannot show that power <sup class="cite"><a href="#source-dialog" data-cite="2010-05-16-psalm-34-9-an-internal-paradox" title="Source: An Internal Paradox">24</a></sup>. Prayer works in the same direction: the prayer of a righteous person is not merely strong, it is very strong <sup class="cite"><a href="#source-dialog" data-cite="2012-11-03-james-5-16-last-things-first" title="Source: Last Things First">25</a></sup>. God is able to keep a person from stumbling and to set him blameless in glory <sup class="cite"><a href="#source-dialog" data-cite="2012-02-08-delbert-mcclinton" title="Source: Delbert McClinton">26</a></sup>.</p><p>Shame has power too, and it rules by hiding. Paul answers it by naming his shame in public <sup class="cite"><a href="#source-dialog" data-cite="2005-07-18-1-corinthians-4-14-the-power-of-shame" title="Source: The Power of Shame">27</a></sup>. He renounces secret and shameful ways, and the secret loses its hold <sup class="cite"><a href="#source-dialog" data-cite="2006-05-02-2-corinthians-4-2-what-destroys-superman" title="Source: What Destroys Superman">28</a></sup>. A declaration of dependence names God as sovereign over creation and names the self as lost without him <sup class="cite"><a href="#source-dialog" data-cite="2009-06-10-a-declaration-of-dependence" title="Source: A Declaration of Dependence">29</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>The hand that holds the world</h2></div><div class="section-body"><p>The waves and the cataracts of Psalm 42 stay under God&#x27;s control <sup class="cite"><a href="#source-dialog" data-cite="2011-05-12-psalm-42-9-hurricane-force" title="Source: Hurricane Force">30</a></sup>. Help comes from the Lord who made heaven and earth, and he is a God of possibilities before he is a God of raw force <sup class="cite"><a href="#source-dialog" data-cite="2019-11-25-psalm-121-1-2-the-helper" title="Source: The Helper">31</a></sup>. Rain falls on the just and the unjust, and that kindness is God&#x27;s battle plan <sup class="cite"><a href="#source-dialog" data-cite="2008-03-04-matthew-5-45-rain-falls" title="Source: Rain Falls">32</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2014-02-18-rain-falls-2" title="Source: Rain Falls">33</a></sup>. Elijah stands against the prophets of Baal on the question of who sends rain <sup class="cite"><a href="#source-dialog" data-cite="2016-09-23-1-king-17-1-baal-and-the-canaanite-religion" title="Source: Ba’al and the Canaanite Religion">34</a></sup>. Time itself has an appointed order <sup class="cite"><a href="#source-dialog" data-cite="2020-10-21-ecclesiastes-3-1-timekeeper" title="Source: Timekeeper">35</a></sup>.</p><p>This God is mighty in the midst of his people, and he rejoices over them <sup class="cite"><a href="#source-dialog" data-cite="2003-02-19-zephaniah-3-17-rejoice-2" title="Source: Rejoice">36</a></sup>. He is great in a way that has nothing to do with size or number <sup class="cite"><a href="#source-dialog" data-cite="2014-06-29-psalm-48-1-big-not-many" title="Source: Big, Not Many">37</a></sup>. No rival god can claim the authority of speech, because every idol depends on human work <sup class="cite"><a href="#source-dialog" data-cite="2014-05-10-exodus-20-3-fun-with-hieroglyphics" title="Source: Fun With Hieroglyphics">38</a></sup>. Wisdom and power belong to him, and blessing his name is the right answer to that fact <sup class="cite"><a href="#source-dialog" data-cite="2007-11-01-daniel-2-20-hallowed-be-thy-name" title="Source: Hallowed Be Thy Name">39</a></sup>. Awe is the proper response when authority shows itself <sup class="cite"><a href="#source-dialog" data-cite="2010-09-14-matthew-9-8-when-god-acts" title="Source: When God Acts">40</a></sup>.</p><p>So the study ends with a small, hard practice. Do not chase power; put your weight on the One who holds it. Endurance in affliction is the shape that trust takes over years <sup class="cite"><a href="#source-dialog" data-cite="2008-08-03-corinthians-6-4-im-tore-down-httpwww-youtube-comwatchvdjraf-ph3tq" title="Source: I’m Tore Down (http://www.youtube.com/watch?v=djRAF_ph3TQ)">41</a></sup>. Even the way you read the Bible is shaped by the way you picture God, and a wrong picture quietly takes his place <sup class="cite"><a href="#source-dialog" data-cite="2015-02-02-the-power-of-the-paradigm" title="Source: The Power of the Paradigm">42</a></sup>. Choose the picture the cross gives you, and let weakness be the place where his power shows.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

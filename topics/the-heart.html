@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Heart</title>
+<meta name="description" content="The heart in Scripture is the whole inner person: mind, will and feeling together. It can be sick and deceitful, and God sees what it hides. God also has a heart that feels grief, tears and compassion. He reshapes the heart and asks for love from both human inclinations. The heart is proved by what ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">The Heart</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>The Heart</h1>
+    <p class="lead">The heart in Scripture is the whole inner person: mind, will and feeling together. It can be sick and deceitful, and God sees what it hides. God also has a heart that feels grief, tears and compassion. He reshapes the heart and asks for love from both human inclinations. The heart is proved by what the hands do.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>The whole inner person</h2></div><div class="section-body"><p>Hebrew has no separate word for the mind. The heart, lev, covers emotion, will and thought together, and Moses asks for love with all the heart and all the soul because the two words overlap <sup class="cite"><a href="#source-dialog" data-cite="2004-09-16-deuteronomy-10-12-heart-and-soul" title="Source: Heart and soul">1</a></sup>. If the heart already holds the mind, the soul adds the life that breathes. The command assumes that a person can give both <sup class="cite"><a href="#source-dialog" data-cite="2007-02-02-deuteronomy-4-29-hide-and-seek-1" title="Source: Hide and Seek (1)">2</a></sup>.</p><p>The heart also holds what a person hides. Asaph says that Israel means those with a clean heart, so purity of heart defines the people <sup class="cite"><a href="#source-dialog" data-cite="2012-03-29-psalm-73-1-who-are-we" title="Source: Who Are We?">3</a></sup>. David asks for truth in the innermost being, and the hidden part is where wisdom is taught <sup class="cite"><a href="#source-dialog" data-cite="2020-11-30-psalm-51-6-inside-job-4" title="Source: Inside Job">4</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The heart is sick</h2></div><div class="section-body"><p>Jeremiah calls the heart deceitful above all things and desperately sick, and he uses the language of a cancer <sup class="cite"><a href="#source-dialog" data-cite="2004-05-22-jeremiah-17-9-sick" title="Source: Sick">5</a></sup>. The sickness is subtle. The heart can rationalise wickedness and give a good reason for it <sup class="cite"><a href="#source-dialog" data-cite="2010-07-08-hosea-6-8-red-light-warning" title="Source: Red LIght Warning">6</a></sup>. That is why the psalmist says that if he regards wickedness in his heart, God will not hear <sup class="cite"><a href="#source-dialog" data-cite="2020-01-13-psalm-66-18-im-lost" title="Source: I’m Lost">7</a></sup>.</p><figure class="pullquote"><blockquote>Our hearts have the insidious ability to rationalize wickedness.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2010-07-08-hosea-6-8-red-light-warning">Red LIght Warning</a> <span class="refnum">[6]</span></figcaption></figure><p>Stubbornness grows in the same soil. Jeremiah says the people walked after the stubbornness of their heart because their fathers taught them the way <sup class="cite"><a href="#source-dialog" data-cite="2015-02-02-jeremiah-9-14-heart-of-stone" title="Source: Heart of Stone">8</a></sup>. To be overwhelmed, ataph, is to feel that God is absent, and a heart can faint under that weight <sup class="cite"><a href="#source-dialog" data-cite="2016-02-29-psalm-142-3-heart-attack" title="Source: Heart Attack">9</a></sup>. A funeral teaches the lesson that a feast hides, and the living are told to take it to heart <sup class="cite"><a href="#source-dialog" data-cite="2010-04-24-ecclesiastes-7-2-the-sleeper-awakes" title="Source: The Sleeper Awakes">10</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>God has a heart too</h2></div><div class="section-body"><p>God speaks as one who feels. He wishes that his people had a heart to fear him, and the wish is a sigh, not a cold decree <sup class="cite"><a href="#source-dialog" data-cite="2008-03-04-deuteronomy-5-29-the-heart-of-god" title="Source: The Heart of God">11</a></sup>. He answers his servant with Here I am, because he is not a ruler whose word is law but whose heart is cold <sup class="cite"><a href="#source-dialog" data-cite="2005-12-18-isaiah-58-9-a-servants-reply-day-6" title="Source: A Servant’s Reply: Day 6">12</a></sup>. Jesus weeps over Jerusalem with a grief that tears the heart <sup class="cite"><a href="#source-dialog" data-cite="2007-09-06-luke-19-41-tears-of-heaven" title="Source: Tears of Heaven">13</a></sup>.</p><figure class="pullquote"><blockquote>God is not an Almighty Ruler whose word is Law but whose heart is cold.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-12-18-isaiah-58-9-a-servants-reply-day-6">A Servant’s Reply: Day 6</a> <span class="refnum">[12]</span></figcaption></figure><p>The name of God carries the same warmth. Gracious, hanan, is the second characteristic in the great proclamation, and mercy is too small a word for it <sup class="cite"><a href="#source-dialog" data-cite="2021-02-11-exodus-34-6-number-2" title="Source: Number 2">14</a></sup>. Hesed is the heart of the covenant, and forgiveness, mercy and justice all rest on it <sup class="cite"><a href="#source-dialog" data-cite="2011-11-22-ruth-1-8-the-heart-of-the-covenant" title="Source: The Heart of the Covenant">15</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Delight and desire</h2></div><div class="section-body"><p>Desire is not the enemy of faith. Delight in God is a rich garment, anag, and the promise that follows is a heart that wants the right thing <sup class="cite"><a href="#source-dialog" data-cite="2003-01-05-psalm-37-4-delight" title="Source: Delight">16</a></sup>. The word for desires, mishala, comes from asking, so the heart is invited to ask <sup class="cite"><a href="#source-dialog" data-cite="2012-11-17-psalm-37-4-what-do-you-want-1" title="Source: What Do You Want? (1)">17</a></sup>. The promise is not a blank cheque. It is the discovery of God&#x27;s desires inside a person who delights in him <sup class="cite"><a href="#source-dialog" data-cite="2016-10-25-psalm-37-4-the-egocentric-gospel-2" title="Source: The Egocentric Gospel (2)">18</a></sup>.</p><p>David is honest about the other desires. He says that all his desire lies open before God, including the ones he would rather hide <sup class="cite"><a href="#source-dialog" data-cite="2011-01-06-psalm-38-10-heart-of-darkness" title="Source: Heart of Darkness">19</a></sup>. Paul adds that no eye has seen and no heart has imagined what God prepared, so the heart still has room to grow <sup class="cite"><a href="#source-dialog" data-cite="2017-03-06-1-corinthians-2-9-imagine-that" title="Source: Imagine That">20</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>A clean heart</h2></div><div class="section-body"><p>David asks God to create a clean heart, and the grammar puts the emphasis on clean rather than on create <sup class="cite"><a href="#source-dialog" data-cite="2015-09-24-psalm-51-10-the-genesis-of-david" title="Source: The Genesis of David">21</a></sup>. Jesus ties that cleanness to sight: the pure in heart will see God <sup class="cite"><a href="#source-dialog" data-cite="2018-02-25-matthew-5-8-character-1" title="Source: Character (1)">22</a></sup>. James tells double-minded readers to purify their hearts as they come near <sup class="cite"><a href="#source-dialog" data-cite="2007-03-05-james-4-8-hes-coming" title="Source: He’s Coming">23</a></sup>.</p><p>The goal is a heart that stands without blame until the day of Christ <sup class="cite"><a href="#source-dialog" data-cite="2005-03-01-philippians-1-10-blameless" title="Source: Blameless">24</a></sup>. The potter can start again with the same clay, so a ruined vessel is not the end <sup class="cite"><a href="#source-dialog" data-cite="2010-09-16-jeremiah-18-6-basic-material" title="Source: Basic Material">25</a></sup>. The pilgrim finds strength when the highways of God lie in his heart, and the road becomes the place where God meets him <sup class="cite"><a href="#source-dialog" data-cite="2013-06-29-psalm-84-5-highway-60-from-beer-sheva-to-jerusalem" title="Source: Highway 60 from Be’er Sheva to Jerusalem">26</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Put the heart to work</h2></div><div class="section-body"><p>Giving shows the heart. Paul wants each person to give as he purposed in his heart, and cheerfulness is the sign that joy is behind the gift <sup class="cite"><a href="#source-dialog" data-cite="2005-09-04-2-corinthians-9-7-the-only-way-to-give" title="Source: The Only Way to Give">27</a></sup>. Nehemiah treats compassion as a gift from God, not a mood he can produce <sup class="cite"><a href="#source-dialog" data-cite="2006-07-25-nehemiah-1-11-human-bankruptcy" title="Source: Human Bankruptcy">28</a></sup>. David tells the leaders to set heart and soul to seek God and then to arise and build <sup class="cite"><a href="#source-dialog" data-cite="2008-07-16-chronicles-22-19-proof-in-the-pudding" title="Source: Proof in the Pudding">29</a></sup>.</p><p>The burnt offering, olah, is what goes up, and it pictures the whole heart given away <sup class="cite"><a href="#source-dialog" data-cite="2008-12-02-exodus-29-18-a-heart-on-fire" title="Source: A Heart On Fire">30</a></sup>. Moses says the command is not in heaven, so the heart does not need a special journey to find it <sup class="cite"><a href="#source-dialog" data-cite="2012-07-21-deuteronomy-30-12-where-do-i-look" title="Source: Where Do I Look?">31</a></sup>. Jesus asks for love with both inclinations, the good yetzer and the evil one <sup class="cite"><a href="#source-dialog" data-cite="2011-04-14-deuteronomy-6-5-a-little-deeper" title="Source: A Little Deeper">32</a></sup>. He also asks the disciple to deny himself and take up the cross each day <sup class="cite"><a href="#source-dialog" data-cite="2011-06-07-luke-9-23-the-heart-of-darkness-second-edition" title="Source: The Heart of Darkness – second edition">33</a></sup>. A gift given for gain can still count as righteous, but the motive remains in the heart <sup class="cite"><a href="#source-dialog" data-cite="2014-10-04-motivation" title="Source: Motivation">34</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>A heart that listens</h2></div><div class="section-body"><p>Knowledge of the head is not knowledge of the heart. Laodicea says it is rich, but eido, the knowledge that reaches the heart, is missing <sup class="cite"><a href="#source-dialog" data-cite="2005-06-02-revelation-3-17-do-not-know-2" title="Source: Head vs. Heart">35</a></sup>. Isaiah describes hearts made dull so that they cannot understand and turn <sup class="cite"><a href="#source-dialog" data-cite="2007-10-22-isaiah-6-10-prevention-plan" title="Source: Prevention Plan">36</a></sup>. The prophet Habakkuk answers with the one line that matters: the righteous will live by faith <sup class="cite"><a href="#source-dialog" data-cite="2010-01-06-habakkuk-2-4-the-man-of-faith" title="Source: The Man of Faith">37</a></sup>.</p><p>Jesus quotes the commandments with a change, and the change asks the reader to think about what the heart is being told <sup class="cite"><a href="#source-dialog" data-cite="2013-12-13-mark-10-19-misquoting-the-commandments" title="Source: Misquoting the Commandments">38</a></sup>. David asks to be tested for integrity, not for sinless perfection, because a forgiven sinner can still walk straight <sup class="cite"><a href="#source-dialog" data-cite="2009-09-18-mateo-5-48-llename" title="Source: Lléname">39</a></sup>. Work brings pain and worry, and Ecclesiastes names the heart&#x27;s care as the source <sup class="cite"><a href="#source-dialog" data-cite="2021-11-21-ecclesiastes-2-23-follow-your-heart" title="Source: Follow Your Heart">40</a></sup>.</p></div></section>
+<section class="section" id="s8"><div class="section-head"><span class="num">8</span><h2>A heart for others</h2></div><div class="section-body"><p>Love for others runs through the heart of God first. That is the route Peter describes before brotherly kindness can be real <sup class="cite"><a href="#source-dialog" data-cite="2004-11-26-2-peter-1-7-brotherly-kindness" title="Source: Brotherly kindness">41</a></sup>. Paul calls himself the chief of sinners, because a clear view of his own heart keeps him humble before others <sup class="cite"><a href="#source-dialog" data-cite="2006-04-22-1-timothy-1-15-chief-of-the-tribe" title="Source: Chief of the Tribe">42</a></sup>.</p><p>Samson tells a woman everything in his heart and loses his strength, a warning about what the heart lets out <sup class="cite"><a href="#source-dialog" data-cite="2017-06-09-judges-16-17-call-of-the-wild-1" title="Source: Call of the Wild (1)">43</a></sup>. Jesus says he is the way, and a compromise that avoids the claim is not submission but retreat <sup class="cite"><a href="#source-dialog" data-cite="2018-05-03-john-14-6-lets-just-compromise" title="Source: Let’s Just Compromise">44</a></sup>. A community arguing about Torah is asked to row gently into the storm, with the same heart toward one another <sup class="cite"><a href="#source-dialog" data-cite="2009-04-23-rowing-gently-into-the-storm" title="Source: Rowing Gently Into The Storm">45</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

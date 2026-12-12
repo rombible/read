@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Land</title>
+<meta name="description" content="The land is a gift with a border, a promise with a cost, and a place that keeps memory. Scripture ties it to inheritance rather than achievement, because God chooses the portion and gives it to heirs. The land can be polluted by blood, lost through fear, and mourned from a distance. Strangers who li">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">The Land</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>The Land</h1>
+    <p class="lead">The land is a gift with a border, a promise with a cost, and a place that keeps memory. Scripture ties it to inheritance rather than achievement, because God chooses the portion and gives it to heirs. The land can be polluted by blood, lost through fear, and mourned from a distance. Strangers who live in it must be loved, since Israel was once a stranger. The study closes with what the land asks of the reader now: honour the giver, keep the boundary, and make room for the outsider.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A gift with boundaries</h2></div><div class="section-body"><p>Proverbs sets the proud against the widow. God tears down the house of the proud, but he establishes the boundary of the widow <sup class="cite"><a href="#source-dialog" data-cite="2004-04-29-proverbs-15-25-boundary" title="Source: Boundary">1</a></sup>. The boundary there is not only a line on a map. It is the moral and social space God gives for the right use of his territory <sup class="cite"><a href="#source-dialog" data-cite="2004-04-29-proverbs-15-25-boundary" title="Source: Boundary">1</a></sup>. A gift with a border protects the weak person who cannot defend a border alone.</p><p>The story also has a land that was never promised. After the garden, Adam eats bread by the sweat of his face and returns to the ground, and the study calls that place the un-promised land <sup class="cite"><a href="#source-dialog" data-cite="2008-05-16-genesis-3-19-the-un-promised-land" title="Source: The Un-promised Land">2</a></sup>. Cain goes further out. He becomes a fugitive and a wanderer, and the Hebrew joins two words for wandering in the name of the land of Nod <sup class="cite"><a href="#source-dialog" data-cite="2006-05-09-genesis-4-12-the-land-of-nod" title="Source: The Land of Nod">3</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2020-09-24-genesis-4-12-the-land-of-nod-rewind" title="Source: The Land of Nod – Rewind">4</a></sup>. Cain then complains that his punishment is greater than he can bear, using the same word for his own evil act, and the story keeps the measure-for-measure pattern <sup class="cite"><a href="#source-dialog" data-cite="2008-11-27-genesis-4-13-measure-for-measure-2" title="Source: Measure-for-Measure">5</a></sup>.</p><figure class="pullquote"><blockquote>Once you realize that sin brought us into the un-promised land, then you can appreciate God’s description of the Promised Land.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2008-05-16-genesis-3-19-the-un-promised-land">The Un-promised Land</a> <span class="refnum">[2]</span></figcaption></figure><p>Blood matters to the ground. Numbers says that blood pollutes the land and that no expiation can be made for it except by the blood of the one who shed it <sup class="cite"><a href="#source-dialog" data-cite="2011-09-10-numbers-35-33-measure-for-measure-3" title="Source: Measure For Measure">6</a></sup>. Land in this Bible is not neutral real estate. It carries the moral weight of what people do on it.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Inheritance, not achievement</h2></div><div class="section-body"><p>Paul calls believers heirs of God and fellow heirs with Christ, and an inheritance normally arrives through a death <sup class="cite"><a href="#source-dialog" data-cite="2004-11-15-romans-8-17-heirs-and-fellow-heirs" title="Source: Heirs and Fellow heirs">7</a></sup>. The share is set by the benefactor, not by the heir <sup class="cite"><a href="#source-dialog" data-cite="2004-11-15-romans-8-17-heirs-and-fellow-heirs" title="Source: Heirs and Fellow heirs">7</a></sup>. The psalm says the same: God chooses our inheritance for us, the glory of Jacob whom he loves <sup class="cite"><a href="#source-dialog" data-cite="2005-04-15-psalm-47-4-glory-of-jacob" title="Source: The Right Heritage">8</a></sup>. That is why the psalter can call the Lord himself the portion and the cup, with the lot held in his hand <sup class="cite"><a href="#source-dialog" data-cite="2009-05-01-psalm-16-5-the-hebrew-bill-of-rights-1" title="Source: The Hebrew Bill of Rights (1)">9</a></sup>.</p><p>Esau shows the other way. He trades the birthright for a meal, and the study notes that our exchange rate usually reduces everything to money <sup class="cite"><a href="#source-dialog" data-cite="2005-09-08-genesis-25-31-exchange-rates" title="Source: Exchange Rates">10</a></sup>. Inheritance is a gift for those in the right relationship, which is why the lawyer&#x27;s question about inheriting eternal life starts in the wrong place <sup class="cite"><a href="#source-dialog" data-cite="2010-06-05-luke-10-25-the-wrong-question-2" title="Source: The Wrong Question">11</a></sup>. Even the land can be weary. The psalm speaks of a weary inheritance refreshed by rain, and nakhalah there means the promised land, not a weather report <sup class="cite"><a href="#source-dialog" data-cite="2005-10-25-psalm-68-9-niv-worn-out-metaphor" title="Source: Worn Out Metaphor">12</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>A land that remembers</h2></div><div class="section-body"><p>The pilgrims in Psalm 84 carry highways in their heart, and the Hebrew puts the roads inside the person rather than on the ground <sup class="cite"><a href="#source-dialog" data-cite="2013-06-29-psalm-84-5-highway-60-from-beer-sheva-to-jerusalem" title="Source: Highway 60 from Be’er Sheva to Jerusalem">13</a></sup>. They go from strength to strength until each one appears before God in Zion, and the phrase every one of them is an English addition <sup class="cite"><a href="#source-dialog" data-cite="2014-11-14-psalm-84-7-poetic-license" title="Source: Poetic License">14</a></sup>. Isaiah promises a meal from the inheritance of Jacob, a picture the study sets at a Christmas table <sup class="cite"><a href="#source-dialog" data-cite="2005-12-24-isaiah-58-14-christmas-dinner-day-12" title="Source: Christmas Dinner: Day 12">15</a></sup>.</p><p>Memory works in both directions. Ruth leaves the land and then returns to the land of Judah, and the verse uses two verbs for the same journey <sup class="cite"><a href="#source-dialog" data-cite="2012-06-20-ruth-1-7-in-and-out" title="Source: In and Out">16</a></sup>. Zion complains that the Lord has forsaken her, and the answer rests on God&#x27;s personal name rather than on the size of her army <sup class="cite"><a href="#source-dialog" data-cite="2006-09-19-isaiah-49-14-personal-and-categorical" title="Source: Personal and Categorical">17</a></sup>. Confession in Psalm 51 ends with a request to build the walls of Jerusalem, because forgiveness needs a visible sign <sup class="cite"><a href="#source-dialog" data-cite="2015-10-03-psalm-51-18-change-of-venue-3" title="Source: Change of Venue">18</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Strangers in the land</h2></div><div class="section-body"><p>Leviticus gives the land a rule that protects the outsider: when a stranger lives among you, do not wrong him, and love him as yourself, because you were strangers in Egypt <sup class="cite"><a href="#source-dialog" data-cite="2015-07-18-leviticus-19-33-34-emphatic-ethics" title="Source: Emphatic Ethics">19</a></sup>. Peter calls his readers aliens scattered across five provinces, and the study says the believer is a resident alien because he lives between earth and heaven <sup class="cite"><a href="#source-dialog" data-cite="2020-07-21-1-peter-1-1-stranger-in-a-strange-land" title="Source: Stranger in a Strange Land">20</a></sup>. Genesis 1 already sets the tone. The Greek word cosmos means order, and the Hebrew account does not treat the world as a system to escape <sup class="cite"><a href="#source-dialog" data-cite="2018-03-30-genesis-1-1-strangers-in-a-strange-land" title="Source: Strangers in a Strange Land">21</a></sup>.</p><figure class="pullquote"><blockquote>He’s a resident alien because he lives between earth and heaven.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2020-07-21-1-peter-1-1-stranger-in-a-strange-land">Stranger in a Strange Land</a> <span class="refnum">[20]</span></figcaption></figure><p>The first church had to manage the same mix. Hellenistic Jews complained that their widows were overlooked by the native Hebrews, and the word Hellenist describes a culture rather than a language <sup class="cite"><a href="#source-dialog" data-cite="2014-07-19-acts-6-1-corrected-additions" title="Source: Corrected Additions">22</a></sup>. Paul calls the Way a sect, hairesis, a word that could also be translated heresy <sup class="cite"><a href="#source-dialog" data-cite="2013-08-31-acts-24-14-paul-and-jerusalem-2" title="Source: Paul and Jerusalem">23</a></sup>. In Athens he says the people are very religious, and the Greek word behind it means afraid of the gods <sup class="cite"><a href="#source-dialog" data-cite="2016-07-22-acts-17-22-the-man-of-athens-the-man-of-jerusalem-2" title="Source: The Man of Athens – The Man of Jerusalem">24</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Entering, and failing to enter</h2></div><div class="section-body"><p>God tells Moses to send men for himself to spy out the land, and the idiom is the same as the call to Abraham to go for himself <sup class="cite"><a href="#source-dialog" data-cite="2012-10-21-numbers-13-1-2-free-to-choose" title="Source: Free to Choose">25</a></sup>. The point is that a person has to come out of himself in order to follow the command <sup class="cite"><a href="#source-dialog" data-cite="2019-08-04-numbers-13-1-2-the-statue-of-limitation" title="Source: The Statute of Limitation">26</a></sup>. Deuteronomy retells the same event years later, and the retelling shows how a plan became a failure <sup class="cite"><a href="#source-dialog" data-cite="2019-07-30-deuteronomy-1-22-off-the-pedestal" title="Source: Off the Pedestal">27</a></sup>. Moses is refused entry himself, and he says that the Lord was angry because of the people, so a leader carries the corporate response <sup class="cite"><a href="#source-dialog" data-cite="2007-05-07-deuteronomy-3-26-the-tie-that-binds" title="Source: The Tie That Binds">28</a></sup>.</p><p>The call began with a command to leave. Abram is told to go from his country to a land God will show him, and lekh lekha means go for yourself <sup class="cite"><a href="#source-dialog" data-cite="2019-02-01-genesis-12-1-inside-passage" title="Source: Inside Passage">29</a></sup>. Abraham later admits that God caused him to wander, and the phrase means everywhere, with no destination in view <sup class="cite"><a href="#source-dialog" data-cite="2018-10-05-genesis-20-13-the-disassembling-of-abraham" title="Source: The Disassembling of Abraham">30</a></sup>. Before the people enter, Moses expounds the law in Moab, and the Hebrew verb means to make it plain <sup class="cite"><a href="#source-dialog" data-cite="2016-03-13-deuteronomy-1-5-the-key-to-success" title="Source: The Key to Success">31</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>The land among the nations</h2></div><div class="section-body"><p>Isaiah says that Torah goes out from Zion in the last days, and the study uses that line to ask what the nations are meant to receive <sup class="cite"><a href="#source-dialog" data-cite="2010-10-08-isaiah-2-3-the-end-of-days" title="Source: The End Of Days">32</a></sup>. Zion also becomes a measure of God&#x27;s mercy. The psalm asks God to arise and have compassion on Zion, and the word for compassion comes from the word for a womb <sup class="cite"><a href="#source-dialog" data-cite="2021-02-10-psalm-102-13-metonym" title="Source: Metonym">33</a></sup>. The next verse says God built Zion and appeared in his glory, which the study reads as his reputation among the kings <sup class="cite"><a href="#source-dialog" data-cite="2021-02-15-psalm-102-16-showing-off" title="Source: Showing Off">34</a></sup>.</p><p>Kings are judged by what they do to the land. Solomon&#x27;s forty thousand stalls would have needed about ninety square miles of hay from the country&#x27;s arable ground <sup class="cite"><a href="#source-dialog" data-cite="2020-03-03-1-kings-4-26-politics" title="Source: Politics">35</a></sup>. Jeroboam sets up calves at Bethel and Dan, and one English version quietly drops the words the one in Bethel <sup class="cite"><a href="#source-dialog" data-cite="2021-11-30-1-kings-12-28-30-whats-missing" title="Source: What’s Missing?">36</a></sup>. A Qumran copy of the Genesis story alters the command to Jacob to leave the land, which shows how a text about land could be edited <sup class="cite"><a href="#source-dialog" data-cite="2022-04-05-exodus-15-22-a-qumran-story" title="Source: A Qumran Story">37</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>Seeing the land</h2></div><div class="section-body"><p>Some of these files are pictures rather than arguments. One shows a woman pressing toward the Western Wall in Jerusalem and asks whether anyone sees her <sup class="cite"><a href="#source-dialog" data-cite="2009-10-31-do-you-see-me-once-more" title="Source: Do You See Me? Once More">38</a></sup>. One is a view from Masada with the line that this is not exactly what we expected <sup class="cite"><a href="#source-dialog" data-cite="2015-06-25-the-promised-land-from-masada" title="Source: The Promised Land from Masada">39</a></sup>. A third is simply called The Symbols, and the picture carries the post alone <sup class="cite"><a href="#source-dialog" data-cite="2015-10-29-the-symbols" title="Source: The Symbols">40</a></sup>. The Moses song about a desert land where God guarded his people like the pupil of an eye also comes to the reader as an image <sup class="cite"><a href="#source-dialog" data-cite="2016-09-16-deuteronomy-32-10-the-song-of-moses" title="Source: The Song of Moses">41</a></sup>.</p><p>The tours in the archive show how the land is taught. One invitation lists the basalt synagogue and the view over the Sea of Galilee <sup class="cite"><a href="#source-dialog" data-cite="2011-06-21-your-invitation-to-lessons-in-israel-april-24-may-6-2012" title="Source: YOUR INVITATION to Lessons In Israel April 24-May 6, 2012">42</a></sup>. A second gives the full itinerary <sup class="cite"><a href="#source-dialog" data-cite="2014-05-22-israel-2015-preliminary-announcement" title="Source: ISRAEL 2015: Preliminary Announcement">43</a></sup>, and a third summarises a later trip with its nights at the Dead Sea and in Jerusalem <sup class="cite"><a href="#source-dialog" data-cite="2014-09-02-israel-tour-number-2-sign-up" title="Source: ISRAEL TOUR NUMBER 2 SUMMARY">44</a></sup>. One article warns that Hebrew thought treats faith as an action, while Greek thought treats it as a description of a nature, and that difference changes how a reader walks on this ground <sup class="cite"><a href="#source-dialog" data-cite="2015-02-09-1-john-3-22-land-lines" title="Source: Land Lines">45</a></sup>.</p><p>So the land asks three things. Honour the giver, because the portion is chosen and not earned <sup class="cite"><a href="#source-dialog" data-cite="2005-04-15-psalm-47-4-glory-of-jacob" title="Source: The Right Heritage">8</a></sup>. Keep the boundary that protects the widow and the stranger <sup class="cite"><a href="#source-dialog" data-cite="2004-04-29-proverbs-15-25-boundary" title="Source: Boundary">1</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2015-07-18-leviticus-19-33-34-emphatic-ethics" title="Source: Emphatic Ethics">19</a></sup>. And remember that you live between earth and heaven, with your highways in your heart <sup class="cite"><a href="#source-dialog" data-cite="2020-07-21-1-peter-1-1-stranger-in-a-strange-land" title="Source: Stranger in a Strange Land">20</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2013-06-29-psalm-84-5-highway-60-from-beer-sheva-to-jerusalem" title="Source: Highway 60 from Be’er Sheva to Jerusalem">13</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

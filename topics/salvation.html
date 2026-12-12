@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salvation</title>
+<meta name="description" content="Salvation in Scripture means rescue, and the rescue happens in this world before it is completed in the next. God saves a people from danger, from slavery and from their own sin, and he does it for his own name. The articles hold grace and obedience together: the gift is not earned, and it is not pa">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Salvation</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Salvation</h1>
+    <p class="lead">Salvation in Scripture means rescue, and the rescue happens in this world before it is completed in the next. God saves a people from danger, from slavery and from their own sin, and he does it for his own name. The articles hold grace and obedience together: the gift is not earned, and it is not passive. The saved person confesses, endures and works out what God has already given.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Saved means rescued</h2></div><div class="section-body"><p>The Hebrew word azar means to help, to rescue and to save, and God ties it to his own hand. He holds the right hand of his people and says not to fear <sup class="cite"><a href="#source-dialog" data-cite="2003-01-03-isaiah-41-13-help-2" title="Source: Help">1</a></sup>. The Psalms ask for rescue from a real enemy with a real grip, and the request is for today rather than for the life to come <sup class="cite"><a href="#source-dialog" data-cite="2015-03-21-psalm-71-4-in-the-shadows" title="Source: In the Shadows">2</a></sup>.</p><figure class="pullquote"><blockquote>Rescue is a very practical experience. It isn&#x27;t to be found in the next world.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2015-03-21-psalm-71-4-in-the-shadows">In the Shadows</a> <span class="refnum">[2]</span></figcaption></figure><p>David calls God the God of deliverances, and the plural matters. The escapes belong to God, and the last one is an escape from death <sup class="cite"><a href="#source-dialog" data-cite="2017-08-22-psalm-68-20-in-a-time-of-need" title="Source: In a Time of Need">3</a></sup>. Salvation belongs to YHWH in the plainest sense, because rescue and the Rescuer are one <sup class="cite"><a href="#source-dialog" data-cite="2010-12-14-psalm-37-39-sole-proprietor" title="Source: Sole Proprietor">4</a></sup>. A miktam is a poem about personal deliverance in danger, and the psalms assume that every reader needs one <sup class="cite"><a href="#source-dialog" data-cite="2009-04-16-psalm-16-1-what-is-it" title="Source: What Is It?">5</a></sup>.</p><p>The rescue reaches into dark places. The psalmist asks God to bring his soul out of prison so that he can give thanks <sup class="cite"><a href="#source-dialog" data-cite="2016-03-04-psalm-142-7-a-personal-dungeon" title="Source: A Personal Dungeon">6</a></sup>. David asks to be pulled from a hidden net, because a trap caught in one part of a person touches the rest <sup class="cite"><a href="#source-dialog" data-cite="2018-06-27-psalm-31-4-now-the-enemy-shows-up" title="Source: Now the Enemy Shows Up">7</a></sup>. The helper who answers is the Creator, and the psalm names him that way <sup class="cite"><a href="#source-dialog" data-cite="2019-11-25-psalm-121-1-2-the-helper" title="Source: The Helper">8</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Not a ticket out</h2></div><div class="section-body"><p>Joel promises that whoever calls on the name of YHWH will be saved, and the Hebrew verb means rescue from danger. It does not mean escape from a place of punishment <sup class="cite"><a href="#source-dialog" data-cite="2009-10-11-genesis-4-26-the-perfect-getaway" title="Source: The Perfect Getaway">9</a></sup>. The article on heaven states the point without softening it: the goal of salvation is not a ticket to heaven <sup class="cite"><a href="#source-dialog" data-cite="2009-02-02-blue-heaven" title="Source: Blue Heaven">10</a></sup>.</p><figure class="pullquote"><blockquote>Evangelical Christianity has convinced the world that the goal of salvation is a ticket to heaven. Nothing could be further from the truth.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2009-02-02-blue-heaven">Blue Heaven</a> <span class="refnum">[10]</span></figcaption></figure><p>Paul describes the purpose of the cross as rescue from this present evil age, which is a rescue inside history <sup class="cite"><a href="#source-dialog" data-cite="2020-02-04-galatians-1-4-galatian-salvation" title="Source: Galatian Salvation">11</a></sup>. John says that the Son came so that the world should be saved through him, and the saving is the removal of what defiles creation <sup class="cite"><a href="#source-dialog" data-cite="2013-04-29-john-3-17-point-of-view" title="Source: Point-of-View">12</a></sup>. The gospel itself is the announcement of a king, not a private benefit <sup class="cite"><a href="#source-dialog" data-cite="2018-08-28-romans-1-1-what-is-the-gospel" title="Source: What Is the Gospel?">13</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Gift and work</h2></div><div class="section-body"><p>Ephesians 2:8 uses a perfect passive participle for saved: the action is complete, it was done to the reader, and the gift comes from God <sup class="cite"><a href="#source-dialog" data-cite="2004-02-21-ephesians-2-8-saved-2" title="Source: Saved">14</a></sup>. Paul tells Timothy that God saved us by his own purpose and grace and not by our works <sup class="cite"><a href="#source-dialog" data-cite="2018-08-10-2-timothy-1-9-saved-by-effort" title="Source: Saved by Effort">15</a></sup>. Luther built a wall between faith and works, and Paul did not build that wall <sup class="cite"><a href="#source-dialog" data-cite="2018-08-10-2-timothy-1-9-saved-by-effort" title="Source: Saved by Effort">15</a></sup>.</p><p>The same Paul tells a church to work out its salvation with fear and trembling. The Greek verb carries the picture of working the ground, so the task is obedience with dirt on it <sup class="cite"><a href="#source-dialog" data-cite="2008-02-02-philippians-2-12-plowing" title="Source: Plowing">16</a></sup>. The command sits beside the promise that God works in the same person to will and to act <sup class="cite"><a href="#source-dialog" data-cite="2011-08-05-philippians-2-12-taking-care-of-business-3" title="Source: Taking Care of Business">17</a></sup>. The puzzle of grace and effort is real, and it does not cancel either side <sup class="cite"><a href="#source-dialog" data-cite="2020-09-02-philippians-2-12-13-overwhelmed-3" title="Source: Overwhelmed">18</a></sup>.</p><p>For this writer, faith and obedience are not two things. To believe is to act on what God has said, so a claim of faith without a changed life is empty <sup class="cite"><a href="#source-dialog" data-cite="2011-11-18-philippians-1-27-anti-ecclesiastes" title="Source: Anti-Ecclesiastes">19</a></sup>. Grace does not give permission to keep sinning, and Paul rejects the thought at once <sup class="cite"><a href="#source-dialog" data-cite="2010-09-05-romans-6-1-shooting-blanks-2" title="Source: Shooting Blanks (2)">20</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Grace that keeps a people</h2></div><div class="section-body"><p>Jude reminds his readers that the Lord saved a people out of Egypt and later judged those who did not believe <sup class="cite"><a href="#source-dialog" data-cite="2014-05-06-jude-1-5-safe-and-secure" title="Source: Safe and Secure">21</a></sup>. The rescue was real, and so was the loss. The church in Acts faced the same question when some wanted to add circumcision to the terms of salvation, and Peter called the added yoke a test of God <sup class="cite"><a href="#source-dialog" data-cite="2008-07-10-acts-15-10-man-made-religion" title="Source: Man-Made Religion">22</a></sup>.</p><p>Noah found favor, hen, and the word describes a gift that runs against what a person deserves <sup class="cite"><a href="#source-dialog" data-cite="2014-10-07-genesis-6-8-the-backwards-man" title="Source: The Backwards Man">23</a></sup>. Joel grounds the call to return in the character of God: gracious, compassionate, slow to anger and full of loyal love <sup class="cite"><a href="#source-dialog" data-cite="2008-10-16-joel-2-13-multiples" title="Source: Multiples">24</a></sup>. The rescue at the sea began with God remembering his covenant, not with Israel remembering it <sup class="cite"><a href="#source-dialog" data-cite="2013-09-18-exodus-6-6-the-four-spiritual-stages-2" title="Source: The Four Spiritual Stages (2)">25</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>The servant who saves</h2></div><div class="section-body"><p>Isaiah says that there is no savior beside YHWH, and the servant carries that saving witness to the nations <sup class="cite"><a href="#source-dialog" data-cite="2010-06-09-isaiah-43-11-on-purpose-witness" title="Source: On Purpose Witness">26</a></sup>. Jesus says that the Son of Man came to seek and to save the lost, and the sentence repeats the language of an older prophet <sup class="cite"><a href="#source-dialog" data-cite="2005-12-03-luke-19-10-filtering-the-message" title="Source: Filtering the Message">27</a></sup>. The psalmist cries from the water and asks God to save him, and the name of Jesus carries the same promise <sup class="cite"><a href="#source-dialog" data-cite="2006-10-06-psalm-69-1-free-me-jesus" title="Source: Free me, Jesus">28</a></sup>.</p><p>The redeemer in Psalm 103 is a go&#x27;el, a family member with the duty to buy back a relative <sup class="cite"><a href="#source-dialog" data-cite="2015-07-28-psalm-103-4-double-double-toil-and-trouble" title="Source: Double, Double, Toil and Trouble">29</a></sup>. The letter to Timothy names one mediator between God and people, and he is a man <sup class="cite"><a href="#source-dialog" data-cite="2016-11-27-1-timothy-2-5-taking-the-gloves-off" title="Source: Taking the Gloves Off">30</a></sup>. John points at him and says that he takes away the sin of the world <sup class="cite"><a href="#source-dialog" data-cite="2019-05-01-john-1-29-garbage-removal-1" title="Source: Garbage Removal (1)">31</a></sup>.</p><p>The saving reaches the guilty. David asks to be delivered from blood guilt and calls God the God of his salvation <sup class="cite"><a href="#source-dialog" data-cite="2015-09-28-psalm-51-14-the-problem-with-blood" title="Source: The Problem with Blood">32</a></sup>. The woman who wept at the feet of Jesus loved much because she was forgiven much <sup class="cite"><a href="#source-dialog" data-cite="2018-01-23-luke-7-47-why-should-i-believe" title="Source: Why Should I Believe?">33</a></sup>. Paul says that all have sinned and fall short, and the sentence is a level ground and not a weapon <sup class="cite"><a href="#source-dialog" data-cite="2019-08-07-romans-3-23-the-consequences-2" title="Source: The Consequences">34</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to receive it</h2></div><div class="section-body"><p>Paul tells the jailer to believe, and he adds that the household will be saved with him. Salvation in that sentence has a door wide enough for a family <sup class="cite"><a href="#source-dialog" data-cite="2008-03-09-acts-16-31-rescuing-one" title="Source: Rescuing One">35</a></sup>. Confession with the mouth was a risk to life, and the church still names it as part of the response <sup class="cite"><a href="#source-dialog" data-cite="2013-03-12-romans-10-9-benefits-evangelism" title="Source: Benefits Evangelism">36</a></sup>. Paul is not ashamed of the gospel, because it is the power of God for rescue <sup class="cite"><a href="#source-dialog" data-cite="2012-02-14-romans-1-16-biblical-self-esteem" title="Source: Biblical Self-Esteem">37</a></sup>.</p><p>Jesus sets the gate narrow and does not pretend that the road is easy <sup class="cite"><a href="#source-dialog" data-cite="2007-11-23-matthew-7-13-unscathed-salvation" title="Source: Unscathed Salvation">38</a></sup>. He asks what a person gains by owning the world and losing the soul, and the question reframes every success <sup class="cite"><a href="#source-dialog" data-cite="2006-12-28-matthew-16-26-the-god-of-failure" title="Source: The God of Failure">39</a></sup>. The one who endures to the end will be saved, which makes patience part of the answer <sup class="cite"><a href="#source-dialog" data-cite="2015-12-31-matthew-10-22-reciprocity-2" title="Source: Reciprocity">40</a></sup>.</p><p>Habakkuk rejoices in the God of his salvation while the fields are empty <sup class="cite"><a href="#source-dialog" data-cite="2010-03-05-habakkuk-3-18-end-of-days" title="Source: End of Days">41</a></sup>. Micah waits for God to plead his case, and the waiting is trust rather than passivity <sup class="cite"><a href="#source-dialog" data-cite="2008-04-08-micah-7-9-the-god-of-justice-3" title="Source: The God of Justice (3)">42</a></sup>. The psalmist asks to be led in truth and calls God the God of his rescue <sup class="cite"><a href="#source-dialog" data-cite="2014-03-05-psalm-25-5-lost" title="Source: Lost">43</a></sup>. The day of salvation is nearer now than when you first believed, so wake up and live like it <sup class="cite"><a href="#source-dialog" data-cite="2015-05-09-romans-13-11-time-enough" title="Source: Time Enough">44</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

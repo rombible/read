@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Words and Speech</title>
+<meta name="description" content="The Bible begins with speech: God speaks and the world exists. Hebrew joins the word to the event, so hearing a command and obeying it are one act. Believers receive a strange freedom to speak before God, and the tongue still carries the power to build or destroy. Silence is not safe either, because">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Words and Speech</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Words and Speech</h1>
+    <p class="lead">The Bible begins with speech: God speaks and the world exists. Hebrew joins the word to the event, so hearing a command and obeying it are one act. Believers receive a strange freedom to speak before God, and the tongue still carries the power to build or destroy. Silence is not safe either, because it lets evil grow. The last word belongs to guarded, honest speech.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Speech makes a world</h2></div><div class="section-body"><p>The Bible starts with speech. God speaks and the worlds are prepared, so the word of God is the most powerful force the letter to the Hebrews can name <sup class="cite"><a href="#source-dialog" data-cite="2005-01-26-hebrews-11-3-word" title="Source: Word">1</a></sup>. John takes the same idea and calls it logos, but he does not use the word the way the Greeks did. He fills it with the opening of Genesis <sup class="cite"><a href="#source-dialog" data-cite="2010-05-03-john-1-1-people-places-things" title="Source: People, Places, Things">2</a></sup>.</p><p>In Hebrew the word dabar joins speech to event. Jesus says that he speaks what he heard from the Father, and the claim ties speaking to obedience <sup class="cite"><a href="#source-dialog" data-cite="2010-09-01-john-8-26-back-to-deuteronomy" title="Source: Back To Deuteronomy">3</a></sup>. Hebrews opens by saying that God spoke long ago through the prophets and now speaks in his Son <sup class="cite"><a href="#source-dialog" data-cite="2019-11-17-hebrews-1-1-what-is-it-3" title="Source: What Is It?">4</a></sup>. Two people who sit and speak words of the Law have the divine presence between them <sup class="cite"><a href="#source-dialog" data-cite="2015-05-11-pirke-avot-3-2-in-the-midst" title="Source: In the Midst">5</a></sup>. God speaks in the desert too, midbar, the place with no resources of its own <sup class="cite"><a href="#source-dialog" data-cite="2005-06-15-deuteronomy-32-10-desert" title="Source: Where God Speaks">6</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Hearing comes first</h2></div><div class="section-body"><p>Speech needs a hearer. Shema means hear and obey at the same time, and the first shema in the garden is a confession of fear <sup class="cite"><a href="#source-dialog" data-cite="2009-06-14-genesis-3-10-the-first-shema" title="Source: The First Shema">7</a></sup>. Israel repeats the words every day: Hear, O Israel <sup class="cite"><a href="#source-dialog" data-cite="2015-11-09-deuteronomy-6-4-mother-tongue" title="Source: Mother Tongue">8</a></sup>. The shepherd calls his own sheep by name, and they know his voice <sup class="cite"><a href="#source-dialog" data-cite="2007-03-19-john-10-3-divine-audiology" title="Source: Divine Audiology">9</a></sup>.</p><p>The language of that voice matters. Jesus says Talitha kum to a girl who has died, and the gospel keeps the Aramaic words <sup class="cite"><a href="#source-dialog" data-cite="2020-10-08-mark-5-41-native-tongue-the-language-of-yeshua" title="Source: Native Tongue – The Language of Yeshua">10</a></sup>. Some writers argue that the gospels were first written in Hebrew and only later translated, and that the Greek hides the word play <sup class="cite"><a href="#source-dialog" data-cite="2009-02-15-hebrew-gospels-and-the-mother-tongue-of-jesus" title="Source: Hebrew Gospels and the Mother Tongue of Jesus">11</a></sup>. Quoting a verse raises the same question: which text is quoted, the Hebrew or the Greek <sup class="cite"><a href="#source-dialog" data-cite="2011-03-02-isaiah-6-9-10-changing-isaiah" title="Source: Changing Isaiah">12</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Freedom to speak</h2></div><div class="section-body"><p>Believers have a strange freedom. Parresia means freedom in the act of speaking, and the word carries boldness before God <sup class="cite"><a href="#source-dialog" data-cite="2003-02-28-heb-10-35-confidence-2" title="Source: Confidence">13</a></sup>. The throne of grace is open, so a believer may draw near and speak <sup class="cite"><a href="#source-dialog" data-cite="2006-08-13-hebrews-4-16-the-believers-first-amendment" title="Source: The Believer’s First Amendment">14</a></sup>.</p><p>That freedom does not make speech careless. Isaiah warns a people who made plans without consulting God <sup class="cite"><a href="#source-dialog" data-cite="2005-08-03-isaiah-30-2-you-have-not-because-you-ask-not" title="Source: You have not because you ask not">15</a></sup>. Jesus tells the disciples to ask in prayer and to believe, and the article says such pleading prayer belongs to the desperate, not the self-reliant <sup class="cite"><a href="#source-dialog" data-cite="2007-12-17-matthew-21-22-the-long-run" title="Source: The Long Run">16</a></sup>. David speaks to God by his personal name, and that name is the ground of his boldness <sup class="cite"><a href="#source-dialog" data-cite="2005-10-08-psalm-38-1-my-personal-god" title="Source: My Personal God">17</a></sup>. The same psalm opens with the personal name in the Hebrew text, not the title Lord <sup class="cite"><a href="#source-dialog" data-cite="2020-08-18-psalm-38-1-my-personal-god-3" title="Source: My Personal God">18</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The tongue has power</h2></div><div class="section-body"><p>The tongue is small and it struts. The psalmist sees mouths set against heaven and a tongue that walks through the earth <sup class="cite"><a href="#source-dialog" data-cite="2012-04-04-psalm-73-9-lets-take-a-walk" title="Source: Let’s Take a Walk">19</a></sup>. Paul forbids slander, and the rabbis called it lashon hara, any damaging statement about a person <sup class="cite"><a href="#source-dialog" data-cite="2022-02-24-titus-3-2-image-eraser" title="Source: Image Eraser">20</a></sup>.</p><p>Guilt shapes grammar. Job says that guilt teaches the mouth and that the guilty choose the language of the crafty <sup class="cite"><a href="#source-dialog" data-cite="2014-05-23-job-15-5-gardening" title="Source: Gardening">21</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2019-05-23-job-15-5-gardening-rewind" title="Source: Gardening (Rewind)">22</a></sup>. Jesus warns that blasphemy against the Spirit is a sin with no forgiveness, which shows how far words can reach <sup class="cite"><a href="#source-dialog" data-cite="2019-09-12-mark-3-29-a-matt-woodward-study" title="Source: A Matt Woodward Study">23</a></sup>. A wise man restrains his lips, because many words bring transgression <sup class="cite"><a href="#source-dialog" data-cite="2016-12-22-proverbs-10-19-the-ethics-of-silence" title="Source: The Ethics of Silence">24</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>The cost of silence</h2></div><div class="section-body"><p>Silence is not neutral. David kept silent about his sin and his body wasted away <sup class="cite"><a href="#source-dialog" data-cite="2017-06-08-psalm-32-3-the-quiet-killer" title="Source: The Quiet Killer">25</a></sup>. He held back even from good, and his sorrow grew worse <sup class="cite"><a href="#source-dialog" data-cite="2018-10-17-psalm-39-2-3-the-sin-of-noah" title="Source: The Sin of Noah">26</a></sup>. The rabbis notice that Noah also kept his mouth shut, and by that silence he left the world to its destruction <sup class="cite"><a href="#source-dialog" data-cite="2018-12-16-psalm-39-2-cultural-context" title="Source: Cultural Context">27</a></sup>.</p><figure class="pullquote"><blockquote>When good men remain silent, evil in the community triumphs.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2018-12-16-psalm-39-2-cultural-context">Cultural Context</a> <span class="refnum">[27]</span></figcaption></figure><p>The complaint of Psalm 22 is worse than silence, because God does not answer <sup class="cite"><a href="#source-dialog" data-cite="2007-07-30-psalm-22-2-the-sign-of-the-afflicted" title="Source: The Sign of the Afflicted">28</a></sup>. Lamentations speaks of the silence of God&#x27;s anguish, and faith has to remember that side of correction too <sup class="cite"><a href="#source-dialog" data-cite="2019-11-06-lamentations-3-27-silence-of-the-lambs-3" title="Source: Silence of the Lambs (3)">29</a></sup>. The Hebrew word for sin, het, even hides an aleph, as if one letter were swallowed <sup class="cite"><a href="#source-dialog" data-cite="2011-06-06-leviticus-16-16-hidden-in-sin" title="Source: Hidden In Sin">30</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Pure speech</h2></div><div class="section-body"><p>Zephaniah promises a pure speech, safa berura, that lets the peoples call on the name together after Babel scattered them <sup class="cite"><a href="#source-dialog" data-cite="2013-09-22-zephaniah-3-9-the-gate-of-god" title="Source: The Gate of God">31</a></sup>. Acts shows the sign of that new speech: tongues as of fire on each person, a picture of blessing <sup class="cite"><a href="#source-dialog" data-cite="2008-07-27-acts-2-3-a-sign-of-blessing" title="Source: A Sign of Blessing">32</a></sup>.</p><p>Paul cares about order in that speech. Tongues and prophecy both serve understanding, and he asks the church to be mature in mind, phren <sup class="cite"><a href="#source-dialog" data-cite="2014-02-03-1-corinthians-14-20-childs-play" title="Source: Child’s Play">33</a></sup>. Peter explains the day by midrash, applying one text to the setting of another <sup class="cite"><a href="#source-dialog" data-cite="2012-12-12-acts-2-16-exegetical-exercises" title="Source: Exegetical Exercises">34</a></sup>. Paul tells Timothy that all Scripture is inspired and useful for correction <sup class="cite"><a href="#source-dialog" data-cite="2019-04-17-2-timothy-3-16-reflections" title="Source: Reflections">35</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>Guard your mouth</h2></div><div class="section-body"><p>Joshua is told to keep the book in his mouth, to meditate on it and then to do it <sup class="cite"><a href="#source-dialog" data-cite="2021-04-08-joshua-1-8-how-to-read-the-bible-1" title="Source: How to Read the Bible (1)">36</a></sup>. Meditation in that sense is not empty repetition. Jesus points to the lilies and asks the disciple to consider how they grow <sup class="cite"><a href="#source-dialog" data-cite="2017-08-15-luke-12-27-a-meditation" title="Source: A Meditation">37</a></sup>. God&#x27;s devisings, mahashaba, are higher than ours, so his speech corrects our plans <sup class="cite"><a href="#source-dialog" data-cite="2021-10-05-isaiah-55-8-9-if-a-lion-could-speak" title="Source: If a Lion Could Speak">38</a></sup>.</p><figure class="pullquote"><blockquote>Faith is trusting in the word spoken to me because of the character of the One who speaks it.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2017-08-15-luke-12-27-a-meditation">A Meditation</a> <span class="refnum">[37]</span></figcaption></figure><p>The parables test the hearer. Five bridesmaids are called foolish, and the question is not how to get into the feast but whether the heart understands <sup class="cite"><a href="#source-dialog" data-cite="2018-01-30-matthew-25-2-logistically-challenged" title="Source: Logistically Challenged">39</a></sup>. Paul tells the church to set its mind on things above <sup class="cite"><a href="#source-dialog" data-cite="2018-08-02-colossians-3-2-heaven-speak" title="Source: Heaven Speak">40</a></sup>.</p><p>Plain words carry the most weight. Ruth is seen as a person with a name, not as a Moabite label <sup class="cite"><a href="#source-dialog" data-cite="2016-07-31-genesis-22-5-ruth-exposed" title="Source: Ruth Exposed">41</a></sup>. Hebrew keeps man and woman singular, with no plural to blur them <sup class="cite"><a href="#source-dialog" data-cite="2021-07-16-genesis-2-23-plural-problems-4" title="Source: Plural Problems (4)">42</a></sup>. A rabbi argues about nomos and what law means in his own setting <sup class="cite"><a href="#source-dialog" data-cite="2014-11-23-romans-10-4-a-rabbi-speaks" title="Source: A Rabbi Speaks">43</a></sup>. A community note about books and speaking dates shows speech serving ordinary life <sup class="cite"><a href="#source-dialog" data-cite="2010-01-09-just-news" title="Source: Just News">44</a></sup>. The third commandment covers all of it, because the name is not to be carried into deceit <sup class="cite"><a href="#source-dialog" data-cite="2006-04-05-exodus-20-7-name-keeping" title="Source: Name Keeping">45</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

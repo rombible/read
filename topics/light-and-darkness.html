@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Light and Darkness</title>
+<meta name="description" content="Light and darkness begin as plain facts of creation, and they stay in the text as places where a person meets God or hides from him. The Bible uses darkness for danger, for mystery and for moral blindness, and it uses light for life, guidance and truth. God is not limited by either, since he makes d">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Light and Darkness</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Light and Darkness</h1>
+    <p class="lead">Light and darkness begin as plain facts of creation, and they stay in the text as places where a person meets God or hides from him. The Bible uses darkness for danger, for mystery and for moral blindness, and it uses light for life, guidance and truth. God is not limited by either, since he makes darkness his covering and dwells in unapproachable light. The reader is called a child of light, and that calling shows in what he exposes and what he loves.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Light at the beginning</h2></div><div class="section-body"><p>Genesis 1:2 puts darkness on the earth before any light arrives, and God does not treat it as an enemy in that verse. The Hebrew compares it to the light without making it evil <sup class="cite"><a href="#source-dialog" data-cite="2019-01-17-genesis-1-2-in-the-beginning-2" title="Source: In the Beginning">1</a></sup>. Light then becomes a picture of plenty. Isaiah promises a city where the sun is no longer the light, because God himself is the everlasting light <sup class="cite"><a href="#source-dialog" data-cite="2003-02-06-isaiah-60-19-light-2" title="Source: Light">2</a></sup>. The blessing of the priests asks for the face of God to shine, and the face stands for favor and attention <sup class="cite"><a href="#source-dialog" data-cite="2004-08-04-numbers-6-25-shine" title="Source: Shine">3</a></sup>.</p><p>Light also marks the moments when God comes near. The glory of the Lord shines around the shepherds, and the night of the shepherds turns bright without warning <sup class="cite"><a href="#source-dialog" data-cite="2004-04-18-luke-2-9-shone-around" title="Source: Shone around">4</a></sup>. The psalmist says that God is clothed with splendor and majesty, so light is a garment before it is a symbol <sup class="cite"><a href="#source-dialog" data-cite="2016-06-15-psalm-104-1-doubled-duty" title="Source: Doubled Duty">5</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The two ways</h2></div><div class="section-body"><p>Jesus calls himself the light of the world, and the saying divides people into those who follow and those who stay in the dark <sup class="cite"><a href="#source-dialog" data-cite="2006-04-03-john-8-12-wysiwyg-2" title="Source: WYSIWYG">6</a></sup>. John writes that a person who claims fellowship with God while walking in the darkness is lying, and the Greek word skotia names that darkness as a realm and not a mood <sup class="cite"><a href="#source-dialog" data-cite="2009-05-15-1-john-1-6-skotia-shady-lane" title="Source: Shady Lane">7</a></sup>. Paul says that God rescued believers and moved them into the kingdom of his beloved Son, which is a change of country <sup class="cite"><a href="#source-dialog" data-cite="2007-08-07-colossians-1-13-google-earth" title="Source: Google Earth">8</a></sup>. The same verse calls the old country the domain of darkness <sup class="cite"><a href="#source-dialog" data-cite="2008-03-09-colossians-1-13-the-domain-of-darkness" title="Source: The Domain of Darkness">9</a></sup>.</p><p>The moral use of the image is plain in Paul. He tells the Romans to cast off the deeds of darkness and put on the armor of light <sup class="cite"><a href="#source-dialog" data-cite="2003-02-25-rom-13-12-cast-off" title="Source: Cast off">10</a></sup>. He tells the Ephesians not to join the hidden works but to expose them <sup class="cite"><a href="#source-dialog" data-cite="2004-12-31-ephesians-5-11-expose" title="Source: Expose">11</a></sup>. John gives the reason: the light came into the world first, and people loved the darkness because their deeds were evil <sup class="cite"><a href="#source-dialog" data-cite="2015-04-05-john-3-19-good-enough-2" title="Source: Good Enough">12</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Darkness and fear</h2></div><div class="section-body"><p>The valley of the shadow is not a place where God is absent. The psalm puts the shepherd inside that valley, and the rod and staff stay with the sheep <sup class="cite"><a href="#source-dialog" data-cite="2006-10-19-psalm-23-4-blind-obedience" title="Source: Blind Obedience">13</a></sup>. Another psalm asks whom a person should dread when the Lord is his light, his rescue and his defense <sup class="cite"><a href="#source-dialog" data-cite="2004-01-25-psalm-27-1-dread" title="Source: Dread">14</a></sup>. Abraham is sent out before he knows where he is going, and that walking in the dark is called obedience rather than confusion <sup class="cite"><a href="#source-dialog" data-cite="2005-11-19-genesis-12-1-walking-in-the-dark" title="Source: Walking in the Dark">15</a></sup>.</p><p>Some darkness has no comfort in it. Psalm 88 places the speaker in a pit where even the dead are forgotten, and it calls that place the land of no memory <sup class="cite"><a href="#source-dialog" data-cite="2016-12-23-psalm-88-12-the-purposeless-place" title="Source: The Purposeless Place">16</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2021-09-26-psalm-88-12-the-purposeless-place-revised-from-december-23-2016" title="Source: The Purposeless Place (revised from December 23, 2016)">17</a></sup>. The language of the psalm is deliberately bleak, and the editors do not soften it. Another psalm describes a heart that pounds and eyes whose light has gone <sup class="cite"><a href="#source-dialog" data-cite="2011-01-06-psalm-38-10-heart-of-darkness" title="Source: Heart of Darkness">18</a></sup>. Wilderness politics names the same experience in public life, where a leader leads people through country he cannot see <sup class="cite"><a href="#source-dialog" data-cite="2007-02-08-wilderness-politics" title="Source: Wilderness Politics">19</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>When the lights go out</h2></div><div class="section-body"><p>Psalm 102 compares a life to a lengthened shadow, and the image shrinks as the sun goes down <sup class="cite"><a href="#source-dialog" data-cite="2021-02-07-psalm-102-11-hdr" title="Source: HDR">20</a></sup>. Psalm 63 asks for God at daybreak, which is the hour when light returns and need is sharpest <sup class="cite"><a href="#source-dialog" data-cite="2013-11-25-psalm-63-1-breaking-dawn" title="Source: Breaking Dawn">21</a></sup>. The promise that God is a shade at the right hand turns the sun itself into a threat that he blocks <sup class="cite"><a href="#source-dialog" data-cite="2019-11-28-psalm-121-5-spf-100" title="Source: SPF 100">22</a></sup>.</p><p>Job receives a question instead of an answer: where is the way to the dwelling of light, and where does darkness live? The question puts both inside the rule of God <sup class="cite"><a href="#source-dialog" data-cite="2010-05-27-job-38-19-boundary-lines" title="Source: Boundary Lines">23</a></sup>. A plain task like cutting grass can carry the same lesson, because the mind fills an empty hour with its own shadows <sup class="cite"><a href="#source-dialog" data-cite="2011-09-13-while-i-was-cutting-grass" title="Source: While I Was Cutting Grass">24</a></sup>. The world can break in and shatter a tidy picture, and then a person probes the dark instead of denying it <sup class="cite"><a href="#source-dialog" data-cite="2021-07-11-broken-reflections" title="Source: Broken Reflections">25</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Seeing and not seeing</h2></div><div class="section-body"><p>The prophets warn about eyes that work and still miss the point. Isaiah pronounces woe on those who call evil good and good evil, because they have reversed the labels <sup class="cite"><a href="#source-dialog" data-cite="2011-01-31-isaiah-5-20-blasphemy-against-the-spirit" title="Source: Blasphemy Against the Spirit">26</a></sup>. Adam and Eve eat, their eyes open, and the first result is that they hide from the light <sup class="cite"><a href="#source-dialog" data-cite="2014-10-08-genesis-3-7-blinded-by-the-light" title="Source: Blinded by the Light">27</a></sup>. Hosea shows a people who multiply altars and call it devotion, and the text asks what God cannot do with such a gift <sup class="cite"><a href="#source-dialog" data-cite="2009-11-04-hosea-8-11-what-god-cant-do" title="Source: What God Can’t Do">28</a></sup>.</p><p>Self-deception has its own language. Isaiah says that wisdom and knowledge deceived a city, so the danger came from inside its own confidence <sup class="cite"><a href="#source-dialog" data-cite="2010-07-16-isaiah-47-10-sight-unseen" title="Source: Sight Unseen">29</a></sup>. The psalm calls the denial of God a matter of the will and not of the mind <sup class="cite"><a href="#source-dialog" data-cite="2008-10-02-psalm-14-1-mq-not-iq" title="Source: MQ not IQ">30</a></sup>. Yet the same psalms invite the search, since God examines the heart and knows the way through every labyrinth <sup class="cite"><a href="#source-dialog" data-cite="2019-01-01-psalm-139-1-the-labyrinth" title="Source: The Labyrinth">31</a></sup>. A change of perspective can still arrive, and the mercy of God reaches to the clouds <sup class="cite"><a href="#source-dialog" data-cite="2013-07-21-psalm-57-10-change-of-perspective" title="Source: Change of Perspective">32</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Living as children of light</h2></div><div class="section-body"><p>Jesus tells his followers to let their light shine before people, and he warns that a public display can also be a way to seek praise <sup class="cite"><a href="#source-dialog" data-cite="2010-04-20-matthew-6-1-im-gonna-let-it-shine" title="Source: I’m Gonna’ Let It Shine">33</a></sup>. Paul says that believers are children of light and of the day, so the label changes how they wait for the end <sup class="cite"><a href="#source-dialog" data-cite="2012-03-26-1-thessalonians-5-5-the-unbearable-lightness" title="Source: The Unbearable Lightness">34</a></sup>. That waiting is not idle, because Paul wants to know the power of the resurrection and the fellowship of suffering <sup class="cite"><a href="#source-dialog" data-cite="2019-08-20-philippians-3-10-11-waiting-2" title="Source: Waiting">35</a></sup>.</p><p>The gospel shows what light does to a person. The man who had lived among the tombs sits at the feet of Jesus, clothed and in his right mind <sup class="cite"><a href="#source-dialog" data-cite="2019-06-17-luke-8-35-who-can-do-this" title="Source: Who Can Do This?">36</a></sup>. Jesus himself is driven into the wilderness to face the dark, so the light does not avoid the contest <sup class="cite"><a href="#source-dialog" data-cite="2020-09-23-mark-1-12-confronting-the-dark" title="Source: Confronting the Dark">37</a></sup>. Paul asks three times for a thorn to leave and receives grace instead, which is light enough for the road <sup class="cite"><a href="#source-dialog" data-cite="2016-09-19-2-corinthians-12-7-8-get-thee-behind-me" title="Source: Get Thee Behind Me">38</a></sup>.</p><p>The practice then becomes visible. Forgiveness repairs the breach that sin opens, and the one who is forgiven much loves much <sup class="cite"><a href="#source-dialog" data-cite="2015-12-06-luke-7-47-48-sacrifice-and-forgiveness" title="Source: Sacrifice and Forgiveness">39</a></sup>. Every good gift comes down from the Father of lights, and that phrase makes light the source of generosity <sup class="cite"><a href="#source-dialog" data-cite="2005-09-03-james-1-17-gift-and-giver" title="Source: Gift and Giver">40</a></sup>. The light affliction of the present produces a weight of glory, so trouble is measured against a heavier scale <sup class="cite"><a href="#source-dialog" data-cite="2005-09-18-2-corinthians-4-17-the-weight-of-glory-2-weight-limits" title="Source: The Weight of Glory (2) Weight Limits">41</a></sup>. The day of the Lord is still described as a day of darkness, so the light of God can also be the light that judges <sup class="cite"><a href="#source-dialog" data-cite="2006-03-02-joel-2-1-2-niv-the-second-day" title="Source: The Second Day">42</a></sup>. Hosea says that God&#x27;s judgments go forth like light, which joins truth and verdict in one image <sup class="cite"><a href="#source-dialog" data-cite="2011-03-14-hosea-6-5-dune" title="Source: Dune">43</a></sup>. Prayer keeps the balance: ask not to be rebuked in wrath, and ask for the light that corrects without crushing <sup class="cite"><a href="#source-dialog" data-cite="2018-06-12-psalm-38-1-ex-con-2" title="Source: Ex-Con">44</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

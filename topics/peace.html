@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peace</title>
+<meta name="description" content="Peace in Scripture is shalom: completeness, wholeness and harmony in a life and in a relationship. It is a gift from God that rests on trust, not on good circumstances. The articles follow the word from the blessing of Numbers 6 to the greeting of the risen Christ, and they put peace with God first.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Peace</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Peace</h1>
+    <p class="lead">Peace in Scripture is shalom: completeness, wholeness and harmony in a life and in a relationship. It is a gift from God that rests on trust, not on good circumstances. The articles follow the word from the blessing of Numbers 6 to the greeting of the risen Christ, and they put peace with God first. They also keep the conflict in view, because a sword divides before a household is healed. Peace in an ordinary week looks like a settled mind, a calm night and honest care for the neighbor.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>The word means wholeness</h2></div><div class="section-body"><p>The blessing of Numbers 6 asks God to lift his face on his people and give them peace. The word is shalom, and it names more than a quiet afternoon. It carries the sense of a life that is complete and well <sup class="cite"><a href="#source-dialog" data-cite="2004-08-06-numbers-6-26-peace-2" title="Source: Peace">1</a></sup>. Psalm 131 draws the same rest as a picture: a weaned child that no longer fights for the breast lies still against its mother <sup class="cite"><a href="#source-dialog" data-cite="2005-09-12-psalm-131-2-nasb-shalom-on-display" title="Source: Shalom on display">2</a></sup>.</p><figure class="pullquote"><blockquote>Shalom does imply that God&#x27;s intention is your complete, fulfilled well-being.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2004-08-06-numbers-6-26-peace-2">Peace</a> <span class="refnum">[1]</span></figcaption></figure><p>Shalom also held first place in how people met and parted. Every Hebrew knew it as the highest priority in a relationship <sup class="cite"><a href="#source-dialog" data-cite="2008-04-14-corinthians-16-18-thoroughly" title="Source: Thoroughly">3</a></sup>. When the risen Jesus met the women, the greeting was chairete, grace said in one word, and the old hope of peace became a gift <sup class="cite"><a href="#source-dialog" data-cite="2004-04-12-matthew-28-9-greetings" title="Source: Greetings">4</a></sup>. The Greek eirene keeps that wider sense and does not shrink to a truce <sup class="cite"><a href="#source-dialog" data-cite="2012-03-12-john-14-27-conflict-resolution" title="Source: Conflict Resolution">5</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>A mind that stays</h2></div><div class="section-body"><p>Isaiah ties peace to the way a person thinks. God keeps in perfect peace the one whose mind is fixed, because that person trusts him <sup class="cite"><a href="#source-dialog" data-cite="2004-03-20-isaiah-26-3-steadfast-of-mind" title="Source: Steadfast of mind">6</a></sup>. The promise is not that trouble stops. It is that the heart stops sliding away from God.</p><p>Jesus made the same offer in his own words. His yoke is gentle, and the rest he gives is anapuasis, a release of what has been drawn too tight <sup class="cite"><a href="#source-dialog" data-cite="2003-01-09-matthew-11-29-rest-4" title="Source: Rest">7</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2004-01-09-matthew-11-29-rest-3" title="Source: Rest">8</a></sup>. He was echoing a prophet who told Israel to ask for the old paths and find rest for their souls <sup class="cite"><a href="#source-dialog" data-cite="2008-03-17-matthew-11-29-jesus-and-jeremiah" title="Source: Jesus and Jeremiah">9</a></sup>. The word can name sleep, the recovery of breath or an inner calm <sup class="cite"><a href="#source-dialog" data-cite="2012-01-29-matthew-11-29-soul-sleep" title="Source: Soul-Sleep">10</a></sup>.</p><p>Thanksgiving belongs here too. When prayer names what God has done, the prayer sits inside shalom, because gratitude is part of well-being and not a separate duty <sup class="cite"><a href="#source-dialog" data-cite="2007-01-22-psalm-26-7-sub-categorical-prayer" title="Source: Sub-Categorical Prayer">11</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Peace with God first</h2></div><div class="section-body"><p>The New Testament starts peace at the cross. Paul says that we were enemies and were reconciled to God through the death of his Son <sup class="cite"><a href="#source-dialog" data-cite="2011-12-08-romans-5-10-atonement-expiation-and-appeasement" title="Source: Atonement, Expiation and Appeasement">12</a></sup>. The appeal that follows is plain: be reconciled to God <sup class="cite"><a href="#source-dialog" data-cite="2010-07-25-2-corinthians-5-20-marriage-counseling" title="Source: Marriage Counseling">13</a></sup>.</p><p>James describes wisdom from above as first pure and then peaceable, and he links the two on purpose <sup class="cite"><a href="#source-dialog" data-cite="2013-01-20-james-3-17-state-of-play" title="Source: State of Play">14</a></sup>. A church that keeps the tie of fellowship has to walk with humility and patience <sup class="cite"><a href="#source-dialog" data-cite="2009-05-21-ephesians-4-1-blessed-be-the-tie" title="Source: Blessed Be The Tie">15</a></sup>. Naomi&#x27;s return from Moab is a picture of the same turning, a road back that ends in a restored place <sup class="cite"><a href="#source-dialog" data-cite="2012-07-08-ruth-1-22-double-deal" title="Source: Double Deal">16</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The sword before the peace</h2></div><div class="section-body"><p>Jesus refused the easy version of peace. He said he came to bring a sword and not a truce, because truth divides a household before it heals it <sup class="cite"><a href="#source-dialog" data-cite="2006-11-19-matthew-10-34-the-necessity-of-pain" title="Source: The Necessity of Pain">17</a></sup>. The sword is an image of harm and loss, and the rule of God advances through that conflict <sup class="cite"><a href="#source-dialog" data-cite="2010-11-04-matthew-10-34-damage-assessment" title="Source: Damage Assessment">18</a></sup>.</p><p>That is why a peacemaker takes a risk. You cannot make peace unless you stand in the middle of a quarrel <sup class="cite"><a href="#source-dialog" data-cite="2009-09-17-matthew-5-9-risk" title="Source: RISK: Reflections on Peacemakers">19</a></sup>. Isaiah goes further and says that God forms light and creates darkness, makes peace and creates evil, so both sides of the conflict answer to him <sup class="cite"><a href="#source-dialog" data-cite="2010-12-19-isaiah-45-6-7-biblical-antonyms" title="Source: Biblical Antonyms">20</a></sup>. His anger does not last forever, and the fighting stops when he stops it <sup class="cite"><a href="#source-dialog" data-cite="2015-08-03-psalm-103-9-combat-zone" title="Source: Combat Zone">21</a></sup>.</p><p>The angels at Bethlehem announced peace on earth, and the announcement was also a death notice for the old order <sup class="cite"><a href="#source-dialog" data-cite="2005-12-25-luke-2-14-the-end-at-the-beginning" title="Source: The End at the Beginning">22</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Peace in an ordinary week</h2></div><div class="section-body"><p>Peace shows up in small places. Jesus asked a lame man a bigger question than he expected: do you want to be well? <sup class="cite"><a href="#source-dialog" data-cite="2012-08-27-john-5-6-a-life-of-shalom" title="Source: A Life of Shalom">23</a></sup>. The end of a blameless life is peace, and the psalm sets that hope beside the success of the wicked <sup class="cite"><a href="#source-dialog" data-cite="2010-12-12-psalm-37-37-what-lies-behind-2" title="Source: What Lies Behind">24</a></sup>.</p><p>Sleep is one test. The psalmist lies down and wakes because God holds him <sup class="cite"><a href="#source-dialog" data-cite="2015-06-13-psalm-121-3-4-simple-things" title="Source: Simple Things">25</a></sup>. Refuge under God&#x27;s wings is another, for the day when destruction comes near <sup class="cite"><a href="#source-dialog" data-cite="2013-07-08-psalm-57-1-life-happens" title="Source: Life Happens">26</a></sup>. Peter tells the anxious to throw their cares on God, since they are the object of his concern <sup class="cite"><a href="#source-dialog" data-cite="2008-07-29-peter-5-7-a-new-diet" title="Source: A New Diet">27</a></sup>.</p><p>The waiting psalms set a path: do not walk in the counsel of the wicked while you wait <sup class="cite"><a href="#source-dialog" data-cite="2015-10-17-psalm-1-1-what-you-do-while-waiting" title="Source: What You Do While Waiting">28</a></sup>. Jacob lived as a stranger in the land his fathers had held, and peace did not come from owning it <sup class="cite"><a href="#source-dialog" data-cite="2016-06-27-genesis-37-1-give-you-all-ive-got-for-a-little" title="Source: Give You All I’ve Got for a Little">29</a></sup>. A clean heart and a willing spirit are what restoration looks like from the inside <sup class="cite"><a href="#source-dialog" data-cite="2015-01-02-deuteronomy-28-63-after-the-end-2" title="Source: After the End (2)">30</a></sup>. At the end of the day, God pays each worker from his own kindness <sup class="cite"><a href="#source-dialog" data-cite="2013-09-04-psalm-62-12-at-the-end-of-the-day" title="Source: At the End of the Day">31</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Where the archive looks further</h2></div><div class="section-body"><p>The topic reaches many corners of the archive. Paul tells Rome to pursue what makes for peace and builds up the neighbor <sup class="cite"><a href="#source-dialog" data-cite="2009-07-01-romanos-14-19-persiguiendo-el-sueno" title="Source: Persiguiendo el Sueño">32</a></sup>. Leviticus calls the same word a greeting offered to God in the offering of well-being <sup class="cite"><a href="#source-dialog" data-cite="2010-07-21-levitico-7-11-saludando-a-dios" title="Source: Saludando a Dios">33</a></sup>. The child of Isaiah 9 carries the title sar-shalom, prince of peace <sup class="cite"><a href="#source-dialog" data-cite="2007-12-28-isaiah-9-6-the-help-desk" title="Source: The Help Desk">34</a></sup>.</p><p>Peace also depends on a whole heart. Moses wished for a people who feared God with an undivided heart <sup class="cite"><a href="#source-dialog" data-cite="2008-03-04-deuteronomy-5-29-the-heart-of-god" title="Source: The Heart of God">35</a></sup>, and David told Solomon to serve with a willing mind <sup class="cite"><a href="#source-dialog" data-cite="2007-04-14-1-chronicles-28-9-internal-affairs" title="Source: Internal Affairs">36</a></sup>. Cain heard the same call at the altar before anger ruled him <sup class="cite"><a href="#source-dialog" data-cite="2011-04-15-genesis-4-6-ancient-order" title="Source: Ancient Order">37</a></sup>. A mind set on the flesh cannot submit, so hostility is a matter of direction <sup class="cite"><a href="#source-dialog" data-cite="2010-04-16-romans-8-7-implications-implications" title="Source: Implications, Implications">38</a></sup>. The prayer to be delivered from evil asks God to tear down the places where we hide <sup class="cite"><a href="#source-dialog" data-cite="2009-02-05-matthew-6-13-deliver-us-from-evil" title="Source: “Deliver us from evil”">39</a></sup>.</p><p>The archive also ties peace to mercy and to money. The hungry in Matthew 25 are hungry for more than bread <sup class="cite"><a href="#source-dialog" data-cite="2009-08-11-matthew-25-37-the-greater-need" title="Source: The Greater Need">40</a></sup>. A hasty vow can cost years of wages, and a promise that costs a life is worth more still <sup class="cite"><a href="#source-dialog" data-cite="2008-04-17-leviticus-27-2-how-much-is-it-worth" title="Source: How Much Is It Worth?">41</a></sup>. God waits until a people&#x27;s guilt is full before he acts <sup class="cite"><a href="#source-dialog" data-cite="2010-01-04-genesis-15-16-better-safe-than-sorry" title="Source: Better Safe Than Sorry">42</a></sup>. Paul asks each believer to please the neighbor for his good <sup class="cite"><a href="#source-dialog" data-cite="2014-01-09-romans-15-2-everywhere-you-look" title="Source: Everywhere You Look">43</a></sup>, and he thanks those who refreshed his spirit <sup class="cite"><a href="#source-dialog" data-cite="2013-06-23-1-thessalonians-5-12-support-appeal" title="Source: Support Appeal">44</a></sup>. Even a demon&#x27;s loud testimony in Philippi shows that truth shouted for the wrong reason brings no peace <sup class="cite"><a href="#source-dialog" data-cite="2004-12-28-acts-16-17-crying-out" title="Source: Crying out">45</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

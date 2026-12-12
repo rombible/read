@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blessing and Curse</title>
+<meta name="description" content="Hebrew has more than one word for blessing, and the difference matters. One word names favour given by a greater to a lesser, with no regard for effort. Another names the good state of a person who walks in God&#x27;s way. Curse is not a magic word but a direction away from God. The Bible also shows bles">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Blessing and Curse</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Blessing and Curse</h1>
+    <p class="lead">Hebrew has more than one word for blessing, and the difference matters. One word names favour given by a greater to a lesser, with no regard for effort. Another names the good state of a person who walks in God&#x27;s way. Curse is not a magic word but a direction away from God. The Bible also shows blessed people who suffer, and it teaches them to bless God in the dark.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Two words for blessing</h2></div><div class="section-body"><p>`Barak` is the common word for blessing, and it means to receive something good from someone greater <sup class="cite"><a href="#source-dialog" data-cite="2003-01-20-deuteronomy-23-5-blessing" title="Source: Blessing">1</a></sup>. It comes as a gift and not as wages. `Ashar` works in another way: it describes a person who is in a good state because of the path he takes <sup class="cite"><a href="#source-dialog" data-cite="2006-11-16-psalm-1-1-directional-attributes" title="Source: Directional Attributes">2</a></sup>. One word looks at the giver, and the other looks at the walk.</p><p>Psalm 112 joins the two. The man who fears the Lord and delights in his commands is called blessed, and the state is one of deep well-being <sup class="cite"><a href="#source-dialog" data-cite="2006-04-13-psalm-112-1-the-human-word" title="Source: The Human Word">3</a></sup>. The Beatitudes use the same word for an inner condition, not for outward success <sup class="cite"><a href="#source-dialog" data-cite="2007-03-07-james-1-12-james-beatitude" title="Source: James’ Beatitude">4</a></sup>. A person who fears God at all times stands in that state <sup class="cite"><a href="#source-dialog" data-cite="2012-10-07-proverbs-28-14-the-joy-of-fear" title="Source: The Joy of Fear">5</a></sup>. Forgiveness belongs there too, because the one whose sin is covered is called blessed <sup class="cite"><a href="#source-dialog" data-cite="2010-01-19-psalm-32-1-2-combination-punch" title="Source: Combination Punch">6</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The curse that turns</h2></div><div class="section-body"><p>Deuteronomy 23:5 says God turned a curse into a blessing, and it gives one reason: he loves his people <sup class="cite"><a href="#source-dialog" data-cite="2003-01-20-deuteronomy-23-5-blessing" title="Source: Blessing">1</a></sup>. That is grace, not payment. The promise to Abraham makes his offspring the means by which the nations receive blessing <sup class="cite"><a href="#source-dialog" data-cite="2009-10-29-exodus-6-5-the-blessing" title="Source: The Blessing">7</a></sup>. So the way a person treats that family decides whether he stands under blessing or under curse <sup class="cite"><a href="#source-dialog" data-cite="2015-07-16-genesis-12-3-its-in-your-hand" title="Source: It’s in Your Hand">8</a></sup>.</p><figure class="pullquote"><blockquote>Yet God promises to turn that curse into a blessing for no other reason than that He loves us.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2003-01-20-deuteronomy-23-5-blessing">Blessing</a> <span class="refnum">[1]</span></figcaption></figure><p>The other side is heavy. When a sin is not forgiven, the name is removed from the book <sup class="cite"><a href="#source-dialog" data-cite="2011-09-16-psalm-109-13-indelible-ink" title="Source: Indelible Ink">9</a></sup>. The curse is not a spell; it is the loss that follows a refusal to turn.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The direction of a life</h2></div><div class="section-body"><p>Blessing is pictured as a target. The person who listens to the voice of God stays near the centre, and the blessings land on him there <sup class="cite"><a href="#source-dialog" data-cite="2008-05-14-deuteronomy-28-2-capital-gains" title="Source: Capital Gains">10</a></sup>. The one who trusts in flesh steps off that centre and moves toward curse <sup class="cite"><a href="#source-dialog" data-cite="2020-02-06-jeremiah-17-5-outside-the-fence" title="Source: Outside the Fence">11</a></sup>. Rejecting instruction turns a good law into a deadly one, and a people can walk from blessing into curse in one generation <sup class="cite"><a href="#source-dialog" data-cite="2009-08-15-ezekiel-20-25-horrifying-decrees" title="Source: Horrifying Decrees">12</a></sup>.</p><p>Being chosen raises the standard instead of lowering it. Amos says the family that God knew above all others is the family he corrects first <sup class="cite"><a href="#source-dialog" data-cite="2014-09-30-the-consequences-of-election" title="Source: The Consequences of Election">13</a></sup>. Correction is still a kindness, because God reproves the person he loves <sup class="cite"><a href="#source-dialog" data-cite="2006-10-05-job-5-17-divine-correction" title="Source: Divine Correction">14</a></sup>. The rabbis said that Torah is learned through affliction, which turns pain into a classroom <sup class="cite"><a href="#source-dialog" data-cite="2020-06-05-deuteronomy-32-4-due-diligence-2" title="Source: Due Diligence">15</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>When the blessing is not visible</h2></div><div class="section-body"><p>Job blesses the name of the Lord after he loses everything, and that is the standard of a righteous man <sup class="cite"><a href="#source-dialog" data-cite="2011-03-16-job-1-21-the-righteous-man" title="Source: The Righteous Man">16</a></sup>. Later he curses the day he was born, so the same book holds both responses <sup class="cite"><a href="#source-dialog" data-cite="2017-11-07-job-3-1-sackcloth-and-ashes-travels-with-job-5" title="Source: Sackcloth and Ashes: Travels with Job (5)">17</a></sup>. Many God-fearing people look anything but blessed <sup class="cite"><a href="#source-dialog" data-cite="2017-09-22-psalm-112-1-straight-talk" title="Source: Straight Talk">18</a></sup>. Jeremiah complains that his wound will not heal and asks if God is a stream that runs dry <sup class="cite"><a href="#source-dialog" data-cite="2012-07-24-jeremiah-15-18-calling-god-a-liar" title="Source: Calling God a Liar">19</a></sup>. A soul can be filled to the brim with trouble <sup class="cite"><a href="#source-dialog" data-cite="2021-09-14-psalm-88-3-the-abundant-life-december-19-2017" title="Source: The Abundant Life (December 19, 2017)">20</a></sup>, and some of the worst storms come from human anger and not from circumstance <sup class="cite"><a href="#source-dialog" data-cite="2007-07-25-isaiah-54-11-an-angry-wind" title="Source: An Angry Wind">21</a></sup>.</p><figure class="pullquote"><blockquote>Blessed be – The standard of righteousness is not exhibited in peace and prosperity.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2011-03-16-job-1-21-the-righteous-man">The Righteous Man</a> <span class="refnum">[16]</span></figcaption></figure></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>The economics of blessing</h2></div><div class="section-body"><p>A gift to the poor is a loan to God, and he repays it <sup class="cite"><a href="#source-dialog" data-cite="2004-02-29-proverbs-19-17-repay" title="Source: Repay">22</a></sup>. Give without a contract, because the point is the right act and not the return <sup class="cite"><a href="#source-dialog" data-cite="2011-12-04-ecclesiastes-11-1-giving-up-getting-back" title="Source: Giving Up, Getting Back">23</a></sup>. Fruit exists for the good of others, and a person who keeps it for himself corrupts the gift <sup class="cite"><a href="#source-dialog" data-cite="2008-09-18-galatians-5-22-23-blessing-tree" title="Source: Blessing Tree">24</a></sup>. The one who considers the poor is called blessed and is rescued in a bad day <sup class="cite"><a href="#source-dialog" data-cite="2013-06-30-psalm-41-1-thinking-about-it" title="Source: Thinking About It">25</a></sup>.</p><p>Wealth can hide a man from his own need. The rich man in the story still treats Lazarus as a servant after death <sup class="cite"><a href="#source-dialog" data-cite="2006-06-14-luke-16-24-the-presence-of-need" title="Source: The Presence of Need">26</a></sup>. Jesus begins with the beggars instead, and he calls them blessed <sup class="cite"><a href="#source-dialog" data-cite="2018-11-29-luke-6-20-loss-prevention" title="Source: Loss Prevention">27</a></sup>. Grace is the last word on the subject, and it is more than a doctrine; it is the warm presence of God with his people <sup class="cite"><a href="#source-dialog" data-cite="2016-10-23-2-corinthians-13-14-animated-exuberance" title="Source: Animated Exuberance">28</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Blessing in the mouth</h2></div><div class="section-body"><p>The psalms answer the question of what to do with a blessing. David calls the whole creation to bless the Lord <sup class="cite"><a href="#source-dialog" data-cite="2015-08-18-psalm-103-22-the-outer-limits" title="Source: The Outer Limits">29</a></sup>. He then turns inward and asks everything within him to join <sup class="cite"><a href="#source-dialog" data-cite="2019-02-13-psalm-103-1-the-plea-for-integration" title="Source: The Plea for Integration">30</a></sup>. Praise continues for as long as life lasts <sup class="cite"><a href="#source-dialog" data-cite="2020-11-18-psalm-63-4-divine-desire" title="Source: Divine Desire">31</a></sup>. Silence is honest too, because waiting on God can hurt while it lasts <sup class="cite"><a href="#source-dialog" data-cite="2013-08-07-psalm-62-1-silent-night" title="Source: Silent Night">32</a></sup>.</p><p>Jesus calls the poor in spirit blessed because the reign of God is theirs <sup class="cite"><a href="#source-dialog" data-cite="2005-08-12-matthew-5-3-a-mental-mistake" title="Source: A Mental Mistake">33</a></sup>. The ones who are pursued for the sake of right are blessed in the same way <sup class="cite"><a href="#source-dialog" data-cite="2010-04-11-exodus-15-9-hebrew-in-greek-2" title="Source: Hebrew in Greek (2)">34</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2016-03-03-matthew-5-10-a-corrected-beatitude" title="Source: A Corrected Beatitude">35</a></sup>. Clean robes open the gate of the city <sup class="cite"><a href="#source-dialog" data-cite="2008-06-29-revelation-22-14-laundry-day-1" title="Source: Laundry Day (1)">36</a></sup>. Freedom is a blessing worth naming in prayer <sup class="cite"><a href="#source-dialog" data-cite="2021-05-23-hebrew-political-correctness" title="Source: Hebrew Political Correctness">37</a></sup>. Marriages carry the curse of the fall, and the song of the redeemed shows that friction reversed <sup class="cite"><a href="#source-dialog" data-cite="2009-02-04-genesis-2-18-balancing-act" title="Source: Balancing Act: Parts 1 &amp; 2">38</a></sup>. A curse spoken in a tent can travel for generations, so the story asks what really happened there <sup class="cite"><a href="#source-dialog" data-cite="2015-05-08-genesis-9-21-22-whats-left-out" title="Source: What’s Left Out">39</a></sup>. The man who holds to his wife is joined to her in a way no English word captures <sup class="cite"><a href="#source-dialog" data-cite="2016-07-07-genesis-2-24-the-end-of-the-individual" title="Source: The End of the Individual">40</a></sup>. The blessing you speak today may outlive you.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

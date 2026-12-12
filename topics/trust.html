@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trust</title>
+<meta name="description" content="Trust in the Bible is weight placed on something that will hold. The psalms call the person who leans on God blessed, and they tie that confidence to the name of God rather than to good news. The mind stays steady when it stops looking anxiously around. Trouble tests the claim, and the test is meant">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Trust</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Trust</h1>
+    <p class="lead">Trust in the Bible is weight placed on something that will hold. The psalms call the person who leans on God blessed, and they tie that confidence to the name of God rather than to good news. The mind stays steady when it stops looking anxiously around. Trouble tests the claim, and the test is meant to prepare a person rather than to break him. Trust then shows in small household choices and in the habits that keep it alive.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A place to stand</h2></div><div class="section-body"><p>Psalm 40:4 calls the person who trusts in YHWH blessed, and the sentence treats trust as a weight laid on a dependable God <sup class="cite"><a href="#source-dialog" data-cite="2003-01-04-psalm-40-4-trust" title="Source: Trust">1</a></sup>. The same verse is read again later to ask what kind of man that is, and the answer describes a person by where he puts his confidence <sup class="cite"><a href="#source-dialog" data-cite="2010-04-12-psalm-40-4-who-trusts-yhwh" title="Source: Who Trusts YHWH?">2</a></sup>. The psalm calls that place a hiding place, and it invites the reader to bring his secrets there <sup class="cite"><a href="#source-dialog" data-cite="2012-01-13-psalm-40-4-the-hiding-place" title="Source: The Hiding Place">3</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2015-11-23-psalm-40-4-the-hiding-place-a-reminder" title="Source: The Hiding Place (A Reminder)">4</a></sup>.</p><p>Trust in the psalms rests on knowledge of the name. Those who know the name put their trust in it, because God does not abandon the one who seeks him <sup class="cite"><a href="#source-dialog" data-cite="2007-08-02-psalm-9-10-the-marriage-vow" title="Source: The Marriage Vow">5</a></sup>. Shame is the fear that trust will look foolish, so the psalmist asks not to be put to shame for waiting <sup class="cite"><a href="#source-dialog" data-cite="2014-02-25-psalm-25-2-shamed-or-ashamed" title="Source: Shamed or Ashamed?">6</a></sup>. He also places his times in the hand of God, which is trust with a calendar attached <sup class="cite"><a href="#source-dialog" data-cite="2018-07-11-psalm-31-15-communication" title="Source: Communication">7</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The mind that stays steady</h2></div><div class="section-body"><p>Isaiah ties peace to a mind that is stayed, because the person leans on God and not on the latest report <sup class="cite"><a href="#source-dialog" data-cite="2004-03-20-isaiah-26-3-steadfast-of-mind" title="Source: Steadfast of mind">8</a></sup>. The command not to look anxiously around assumes that fear turns the head in every direction <sup class="cite"><a href="#source-dialog" data-cite="2005-02-11-isaiah-41-10-anxiously-look-about" title="Source: Anxiously look about">9</a></sup>. Psalm 37 tells the reader to roll his way onto the Lord, and the image is a load moved to stronger shoulders <sup class="cite"><a href="#source-dialog" data-cite="2010-08-13-psalm-37-5-rolling-right-along" title="Source: Rolling Right Along">10</a></sup>. The same verse comes back years later with the picture of a battery that runs down when the load stays on the traveler <sup class="cite"><a href="#source-dialog" data-cite="2018-11-18-psalm-37-5-battery-life" title="Source: Battery Life">11</a></sup>.</p><p>Paul gives the mind a list to stand on: whatever is true, honorable, right and pure <sup class="cite"><a href="#source-dialog" data-cite="2009-03-19-philippians-4-8-firm-footing" title="Source: Firm Footing">12</a></sup>. He also says that the one who began a good work will finish it, so trust becomes a bet on God&#x27;s persistence rather than on our own <sup class="cite"><a href="#source-dialog" data-cite="2011-09-15-philippians-1-6-divine-certainty" title="Source: Divine Certainty">13</a></sup>. Waiting is where that bet is tested, and the psalmist waits with his whole being, not only with an opinion <sup class="cite"><a href="#source-dialog" data-cite="2013-04-23-psalm-130-5-speed-limit" title="Source: Speed Limit">14</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>When the answer is late</h2></div><div class="section-body"><p>Sleep is a test of trust. The psalm about the beloved who sleeps raises the question of whether God gives while his people rest or only while they work <sup class="cite"><a href="#source-dialog" data-cite="2005-04-21-psalm-127-2-even-in-his-sleep" title="Source: The Sleeping Solution">15</a></sup>. Jesus asks whether he will find faith on the earth when he returns, and the question lands on the waiting church <sup class="cite"><a href="#source-dialog" data-cite="2016-02-08-luke-18-8-treasure-hunt" title="Source: Treasure Hunt">16</a></sup>. Job sits on the ash heap for a long year, and the lesson of humility comes before any sight of grace <sup class="cite"><a href="#source-dialog" data-cite="2009-05-10-a-year-on-the-ash-heap" title="Source: A Year on the Ash Heap">17</a></sup>. The same book ends with an old man who dies full of days, which is a quiet answer to the complaint <sup class="cite"><a href="#source-dialog" data-cite="2017-11-14-job-42-17-an-idiomatic-life" title="Source: An Idiomatic Life">18</a></sup>.</p><p>Gethsemane shows trust under pressure. Jesus asks for the cup to pass and then leaves the outcome with his Father <sup class="cite"><a href="#source-dialog" data-cite="2016-05-16-luke-22-42-leaving-it-alone" title="Source: Leaving It Alone">19</a></sup>. Paul says that hope does not put the believer to shame, because the love of God has already been poured out <sup class="cite"><a href="#source-dialog" data-cite="2012-03-21-romans-5-5-the-end-in-sight" title="Source: The End in Sight">20</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Trust tested by fire</h2></div><div class="section-body"><p>Peter writes to people in trauma and tells them to entrust their souls to a faithful Creator while they keep doing good <sup class="cite"><a href="#source-dialog" data-cite="2004-09-07-1-peter-4-19-what-is-right" title="Source: What is right">21</a></sup>. He calls the trials many-colored, and he may have had Joseph in mind, since the troubles of Joseph changed shape more than once <sup class="cite"><a href="#source-dialog" data-cite="2013-09-12-1-peter-1-6-backwash-rewind" title="Source: Backwash – REWIND">22</a></sup>. Revelation asks for faithfulness unto death, and it treats the reward as a crown rather than a rescue <sup class="cite"><a href="#source-dialog" data-cite="2007-11-28-revelation-2-10-solid-as-a-rock" title="Source: Solid As A Rock">23</a></sup>.</p><p>Unbelief is the door that closes. Hebrews says the desert generation did not enter because of unbelief, and the word means the plain absence of trust <sup class="cite"><a href="#source-dialog" data-cite="2014-01-15-hebrews-3-18-19-the-closed-door" title="Source: The Closed Door">24</a></sup>. The psalm calls the same failure a creedal mistake, because the people did not believe that God could act in the wilderness <sup class="cite"><a href="#source-dialog" data-cite="2021-06-14-psalm-78-21-22-creedal-mistakes" title="Source: Creedal Mistakes">25</a></sup>. Jesus warns of stumbling so that his followers are not caught off guard, and he ends with courage because he has overcome the world <sup class="cite"><a href="#source-dialog" data-cite="2010-11-10-john-16-1-on-the-offense" title="Source: On the Offense">26</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2012-10-02-john-16-33-keep-my-commandments" title="Source: Keep My Commandments">27</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Trust in the body</h2></div><div class="section-body"><p>Trust shows in the small economy of a household. Hannah receives children because God keeps his favor on her, and the text notes the deliberate steps he took <sup class="cite"><a href="#source-dialog" data-cite="2004-12-04-1-samuel-2-21" title="Source: _________">28</a></sup>. The trust account of Abraham fills at the moment he lifts the knife, and the account had been building for years <sup class="cite"><a href="#source-dialog" data-cite="2008-02-14-trust-accounts" title="Source: Trust Accounts">29</a></sup>. A husband trusts his wife, and the proverb treats that trust as wealth rather than sentiment <sup class="cite"><a href="#source-dialog" data-cite="2020-11-13-losing" title="Source: Losing">30</a></sup>.</p><p>The widow gives two small coins, and the gift makes sense only if the care of God is real <sup class="cite"><a href="#source-dialog" data-cite="2011-04-30-luke-21-2-affordable-charity" title="Source: Affordable Charity">31</a></sup>. Moses asks for love with the whole heart, and love of that size cannot be produced by a formula <sup class="cite"><a href="#source-dialog" data-cite="2019-08-28-deuteronomy-6-5-process-theology" title="Source: Process Theology">32</a></sup>. John says that perfect love casts out fear, and he sets a standard that no one meets alone <sup class="cite"><a href="#source-dialog" data-cite="2020-07-05-1-john-4-18-the-impossible-standard" title="Source: The Impossible Standard">33</a></sup>. Peace with God is the ground of the practice, and baptism into death is the picture of a life handed over <sup class="cite"><a href="#source-dialog" data-cite="2010-09-04-romans-5-1-shooting-blanks" title="Source: Shooting Blanks">34</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2009-07-14-romans-6-3-the-dead-pool-2" title="Source: The Dead Pool">35</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Practices that build trust</h2></div><div class="section-body"><p>The wilderness census starts with a question about place, and the answer locates a person before it counts him <sup class="cite"><a href="#source-dialog" data-cite="2019-03-13-numbers-1-1-where-are-you-3" title="Source: Where Are You?">36</a></sup>. The prayer of Solomon asks for humility before it asks for healing <sup class="cite"><a href="#source-dialog" data-cite="2017-04-17-2-chronicles-7-14-a-history-lesson-2-2" title="Source: A History Lesson (2)">37</a></sup>. The psalmist delights in the commandments because they are a path and not a fence <sup class="cite"><a href="#source-dialog" data-cite="2015-05-31-psalm-119-16-mesillat-yesharim" title="Source: Mesillat Yesharim">38</a></sup>. A lot thrown into a lap still has every decision from the Lord, so chance is not outside his rule <sup class="cite"><a href="#source-dialog" data-cite="2006-06-19-proverbs-16-33-risky-business" title="Source: Risky Business?">39</a></sup>.</p><figure class="pullquote"><blockquote>The lot is cast into the lap, but its every decision is from the LORD.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2006-06-19-proverbs-16-33-risky-business">Risky Business?</a> <span class="refnum">[39]</span></figcaption></figure><p>Idols teach the opposite lesson, since a person becomes like what he makes, and trust placed in a thing shrinks the one who trusts <sup class="cite"><a href="#source-dialog" data-cite="2006-10-28-psalm-115-8-you-are-what-you-make" title="Source: You Are What You Make">40</a></sup>. The test arrives as an early warning and prepares a person for the trouble that follows <sup class="cite"><a href="#source-dialog" data-cite="2008-10-05-isaiah-32-14-whos-looking-out-for-you" title="Source: Who’s Looking Out For You">41</a></sup>. God tells Isaac not to fear because the promise stands with him, and the reassurance comes at night <sup class="cite"><a href="#source-dialog" data-cite="2021-10-22-genesis-26-24-skip-the-line" title="Source: Skip the Line">42</a></sup>.</p><p>The hardest question is personal: do I trust you, or only the gift? Abraham was asked to give up the very thing he had waited for <sup class="cite"><a href="#source-dialog" data-cite="2009-02-04-but-do-i-really-trust-you-2" title="Source: But Do I Really Trust You?">43</a></sup>. Public argument also tests trust, and a careful answer keeps the door open <sup class="cite"><a href="#source-dialog" data-cite="2014-11-21-a-reply-to-andrew-mccoll" title="Source: A Reply to Andrew McColl">44</a></sup>. Isaiah promises guidance for the one who trusts, with streams in dry ground <sup class="cite"><a href="#source-dialog" data-cite="2005-12-20-isaiah-58-11-niv-look-up-ahead-day-8" title="Source: Look Up Ahead!: Day 8">45</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

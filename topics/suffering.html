@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suffering</title>
+<meta name="description" content="Suffering is not a sign that faith failed. Jesus promised trouble in the world and peace in himself, and the letters treat pain as part of the inheritance. The articles set present sorrow beside a weight of glory that is still ahead. They also show how to carry pain: with honest grief, with companio">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Suffering</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Suffering</h1>
+    <p class="lead">Suffering is not a sign that faith failed. Jesus promised trouble in the world and peace in himself, and the letters treat pain as part of the inheritance. The articles set present sorrow beside a weight of glory that is still ahead. They also show how to carry pain: with honest grief, with companions, and with hope in the resurrection.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Trouble is promised</h2></div><div class="section-body"><p>Jesus does not offer a life without pressure. He says that his followers will have affliction in the world and that he has overcome the world <sup class="cite"><a href="#source-dialog" data-cite="2022-09-09-john-16-33-nobody-knows" title="Source: Nobody Knows">1</a></sup>. The Greek word thlipsis names crushing pressure, the kind that comes from a wine press. Peace is possible inside that pressure, but escape from it is not <sup class="cite"><a href="#source-dialog" data-cite="2008-01-07-john-16-33-understanding-the-paradigm-inevitable-consequences" title="Source: Understanding the Paradigm: Inevitable Consequences">2</a></sup>.</p><figure class="pullquote"><blockquote>It is not possible to escape thlipsis – crushing affliction – in this world, but it is absolutely certain that you can have peace in the midst of the battle.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2008-01-07-john-16-33-understanding-the-paradigm-inevitable-consequences">Understanding the Paradigm: Inevitable Consequences</a> <span class="refnum">[2]</span></figcaption></figure><p>Paul goes further and calls suffering part of the family inheritance. The children of God are joint heirs with Christ, and the path to glory runs through the same kind of pain he knew <sup class="cite"><a href="#source-dialog" data-cite="2004-11-16-romans-8-17-suffer-3" title="Source: Suffer">3</a></sup>. Jesus himself asked how it was written that the Son of Man must suffer, and he asked it right after his glory was shown <sup class="cite"><a href="#source-dialog" data-cite="2013-02-12-mark-9-12-purposeful-passion" title="Source: Purposeful Passion">4</a></sup>. The sword he brings divides households, and the division hurts <sup class="cite"><a href="#source-dialog" data-cite="2006-11-19-matthew-10-34-the-necessity-of-pain" title="Source: The Necessity of Pain">5</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2010-11-04-matthew-10-34-damage-assessment" title="Source: Damage Assessment">6</a></sup>.</p><p>The letter to the Hebrews lists people who were stoned, sawn and left in deserts. The world was not worthy of them, and their story is still called good news <sup class="cite"><a href="#source-dialog" data-cite="2006-03-12-hebrews-11-37-38-the-other-gospel" title="Source: The Other Gospel">7</a></sup>. A gospel that promises only comfort has left something out.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The weight that waits</h2></div><div class="section-body"><p>Paul weighs the present against the future and gives a verdict: the sufferings of this age do not deserve comparison with the glory to come <sup class="cite"><a href="#source-dialog" data-cite="2004-01-09-romans-8-18-consider" title="Source: Consider">8</a></sup>. He uses oida, the knowing that comes from experience, because he has been in the fire himself <sup class="cite"><a href="#source-dialog" data-cite="2012-03-18-romans-5-3-into-the-fire" title="Source: Into the Fire">9</a></sup>. The affliction is momentary and light, he says, and it produces a weight of glory that lasts <sup class="cite"><a href="#source-dialog" data-cite="2005-09-19-2-corinthians-4-17-the-weight-of-glory-3-consequences-not-calamities" title="Source: The Weight of Glory (3) Consequences not Calamities">10</a></sup>.</p><p>The same passage keeps its realism. Paul says that he is afflicted but not crushed, perplexed but not despairing, struck down but not destroyed <sup class="cite"><a href="#source-dialog" data-cite="2013-10-10-2-corinthians-4-8-polar-opposites-2" title="Source: Polar Opposites (2)">11</a></sup>. The promise is not that the tank stays full, but that the engine does not stop <sup class="cite"><a href="#source-dialog" data-cite="2013-10-10-2-corinthians-4-8-polar-opposites-2" title="Source: Polar Opposites (2)">11</a></sup>. The end of the story is a hand that wipes every tear away <sup class="cite"><a href="#source-dialog" data-cite="2005-11-14-revelation-21-4-divinely-soluble" title="Source: Divinely Soluble">12</a></sup>.</p><p>Suffering also has a purpose in the person who bears it. It works patience, patience works proven character, and character works hope <sup class="cite"><a href="#source-dialog" data-cite="2012-03-18-romans-5-3-into-the-fire" title="Source: Into the Fire">9</a></sup>. The weight of glory is not a reward handed over later; it is produced in the same hours that hurt now <sup class="cite"><a href="#source-dialog" data-cite="2012-03-18-romans-5-3-into-the-fire" title="Source: Into the Fire">9</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Sorrow that heals</h2></div><div class="section-body"><p>The New Testament names two kinds of grief. Sorrow that follows the will of God leads to a change of mind and to life, while the sorrow of the world leads to death <sup class="cite"><a href="#source-dialog" data-cite="2011-11-10-2-corinthians-7-10-knowing-the-difference" title="Source: Knowing the Difference">13</a></sup>. The difference is not the amount of tears. It is the direction the tears run.</p><p>Ecclesiastes says that a house of mourning teaches more than a house of feasting, because the living take the end to heart <sup class="cite"><a href="#source-dialog" data-cite="2010-04-24-ecclesiastes-7-2-the-sleeper-awakes" title="Source: The Sleeper Awakes">14</a></sup>. David says that his life is spent with sorrow and his years with sighing, and the word behind sighing belongs at a funeral <sup class="cite"><a href="#source-dialog" data-cite="2018-07-04-psalm-31-10-the-suffering-servant-2" title="Source: The Suffering Servant">15</a></sup>. Asaph moans when he remembers God, and the psalm keeps the moan in the text <sup class="cite"><a href="#source-dialog" data-cite="2014-09-02-psalm-77-3-god-of-sorrow" title="Source: God of Sorrow">16</a></sup>. Lamentations lets the city weep all night <sup class="cite"><a href="#source-dialog" data-cite="2023-03-16-lamentations-1-2-faith-and-failure" title="Source: Faith and Failure">17</a></sup>.</p><p>Grief held in the body is honest grief. The psalmist asks to be searched and tested, and the word for a hurtful way covers physical pain as well as sorrow <sup class="cite"><a href="#source-dialog" data-cite="2022-05-05-psalm-139-23-24-self-destruction" title="Source: Self-destruction">18</a></sup>. Loneliness is its own affliction and deserves to be named <sup class="cite"><a href="#source-dialog" data-cite="2017-11-16-psalm-25-16-im-fine" title="Source: I’m Fine">19</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Where it comes from</h2></div><div class="section-body"><p>Job is the book for people who have lived with loss. He says that the Lord gives and takes, and he blesses the name anyway <sup class="cite"><a href="#source-dialog" data-cite="2017-11-02-job-1-21-sackcloth-and-ashes-travels-with-job-1" title="Source: Sackcloth and Ashes: Travels with Job (1)">20</a></sup>. His comforters explain the pain with a rule, and the rule is that suffering proves sin. Eliphaz says that man is born for trouble, and the line is a proverb long before it is Scripture <sup class="cite"><a href="#source-dialog" data-cite="2020-05-10-job-5-7-perspective-2" title="Source: Perspective">21</a></sup>.</p><p>The rule does not hold. Asaph says that he kept his heart pure and was still afflicted all day <sup class="cite"><a href="#source-dialog" data-cite="2012-04-23-psalm-73-13-14-contagious" title="Source: Contagious">22</a></sup>. The curse on the woman brings pain in childbirth, and that pain is a condition of life and not a verdict on a person <sup class="cite"><a href="#source-dialog" data-cite="2021-03-15-genesis-3-16-once-more-with-feeling-2" title="Source: Once More, with Feeling!">23</a></sup>. A longing drawn out too long sickens the heart, and even a saint can live in that sickness for decades <sup class="cite"><a href="#source-dialog" data-cite="2023-05-18-proverbs-13-12-mother-teresa" title="Source: Mother Teresa">24</a></sup>.</p><p>Some pain comes from the hand of God and some from the hand of people. Nahum pictures a city that God has marked for judgment, and the anguish runs through every body <sup class="cite"><a href="#source-dialog" data-cite="2004-06-12-nahum-2-10-anguish" title="Source: Anguish">25</a></sup>. The servant of Isaiah is despised and acquainted with grief, so God himself enters the sorrow <sup class="cite"><a href="#source-dialog" data-cite="2004-05-02-isaiah-53-3-despised" title="Source: Despised">26</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Nobody suffers alone</h2></div><div class="section-body"><p>The high priest sympathizes with weakness. The Greek word sumpatheo means to feel with another person, not to look down from a safe distance <sup class="cite"><a href="#source-dialog" data-cite="2009-11-08-hebrews-4-15-in-this-together" title="Source: In This Together">27</a></sup>. Compassion in Hebrew, racham, is a feeling that moves a person to act, the way a mother acts for a child <sup class="cite"><a href="#source-dialog" data-cite="2017-04-28-exodus-34-6-funeral-feelings-3" title="Source: Funeral Feelings">28</a></sup>.</p><p>God finds people in the desert and cares for them there <sup class="cite"><a href="#source-dialog" data-cite="2005-06-23-deuteronomy-32-10-cared" title="Source: The Actions of Understanding">29</a></sup>. Hagar runs from her mistress and meets God in the weeds, and he asks her where she has come from <sup class="cite"><a href="#source-dialog" data-cite="2021-11-24-genesis-16-8-god-in-the-weeds" title="Source: God in the Weeds">30</a></sup>. Jeremiah sobs in secret for the pride of his people <sup class="cite"><a href="#source-dialog" data-cite="2007-07-14-jeremiah-13-17-a-cultural-anomaly" title="Source: A Cultural Anomaly">31</a></sup>, and the prophet pictures the tears of God falling night and day <sup class="cite"><a href="#source-dialog" data-cite="2011-08-22-jeremiah-14-17-tears-from-heaven" title="Source: Tears From Heaven">32</a></sup>.</p><p>Judah can only feel the grief of his father after he faces the loss of his own children <sup class="cite"><a href="#source-dialog" data-cite="2018-11-08-genesis-44-34-tamar-comes-first" title="Source: Tamar Comes First">33</a></sup>. Reuben looks for the boy and asks where he can go, and the question is grief with no place to put it <sup class="cite"><a href="#source-dialog" data-cite="2021-03-01-genesis-37-30-not-there-nowhere" title="Source: Not There Nowhere">34</a></sup>. Paul counts the fellowship of Christ&#x27;s sufferings as a gain, because it joins him to the one who suffered first <sup class="cite"><a href="#source-dialog" data-cite="2017-11-29-philippians-3-10-11-pauls-apologetics-3" title="Source: Paul’s Apologetics (3)">35</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to carry it</h2></div><div class="section-body"><p>James tells his readers to count trials as joy, and the counting is a decision made before the feeling arrives <sup class="cite"><a href="#source-dialog" data-cite="2009-02-08-james-1-2-counting" title="Source: COUNTING">36</a></sup>. Discipline feels like grief at the time and yields a peaceful fruit later, but only to those who let it train them <sup class="cite"><a href="#source-dialog" data-cite="2007-09-18-hebrews-12-11-thrown-for-a-loop" title="Source: Thrown for a Loop">37</a></sup>. Jesus endured the cross for the joy set before him, so joy can be the reason for pain and not its opposite <sup class="cite"><a href="#source-dialog" data-cite="2005-03-23-hebrews-12-2-joy" title="Source: Joy is God’s Graciousness">38</a></sup>.</p><p>The resurrection is the ground under all of this. Paul waits for it and calls it the moment when the darkness is brought into the light <sup class="cite"><a href="#source-dialog" data-cite="2019-08-20-philippians-3-10-11-waiting-2" title="Source: Waiting">39</a></sup>. The psalmist says that delight in the instruction of God kept him alive in affliction <sup class="cite"><a href="#source-dialog" data-cite="2016-01-26-psalm-119-92-93-the-law-of-grace" title="Source: The Law of Grace">40</a></sup>. Even a great longing that sickens the heart can end in a tree of life <sup class="cite"><a href="#source-dialog" data-cite="2023-05-18-proverbs-13-12-mother-teresa" title="Source: Mother Teresa">24</a></sup>.</p><p>Practical mercy belongs here too. The community makes its pain known and asks for prayer, and the request is not a failure of faith <sup class="cite"><a href="#source-dialog" data-cite="2010-09-10-tara-thorman" title="Source: Tara Thorman">41</a></sup>. A gentle answer to an enemy is a form of resistance that costs the one who gives it <sup class="cite"><a href="#source-dialog" data-cite="2015-05-12-matthew-5-39-the-way-5" title="Source: The Way">42</a></sup>. The one who is humble in pain will inherit the earth <sup class="cite"><a href="#source-dialog" data-cite="2014-03-14-matthew-5-5-messianic-expansion" title="Source: Messianic Expansion">43</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

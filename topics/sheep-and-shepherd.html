@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheep and Shepherd</title>
+<meta name="description" content="The Bible calls God a shepherd, and the word describes work: feeding, guarding and guiding a flock. The sheep learn the shepherd&#x27;s voice and follow it by name. Leaders carry the same duty, and a leader who does not feed the flock is judged. The sheep also stray, and the shepherd comes looking for th">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Sheep and Shepherd</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Sheep and Shepherd</h1>
+    <p class="lead">The Bible calls God a shepherd, and the word describes work: feeding, guarding and guiding a flock. The sheep learn the shepherd&#x27;s voice and follow it by name. Leaders carry the same duty, and a leader who does not feed the flock is judged. The sheep also stray, and the shepherd comes looking for them until they are home. The story ends with a Lamb who rules and a flock that waits in silence for him.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>The picture inside the word</h2></div><div class="section-body"><p>The Bible calls God a shepherd, and the Hebrew word behind the title is ro&#x27;eh. It names the work of feeding a flock, not the ease of owning one. A shepherd leads animals to pasture and stays with them there <sup class="cite"><a href="#source-dialog" data-cite="2005-08-01-psalm-23-1-the-obligation-of-a-leader" title="Source: The Obligation of a Leader">1</a></sup>. David takes that title in Psalm 23 and adds a second claim: I shall not want. The Hebrew phrase lo&#x27; ekaw-sere speaks of a life without lack, and almost every person longs for it, whether they pray or not <sup class="cite"><a href="#source-dialog" data-cite="2006-01-01-psalm-23-1-the-first-declaration-of-emotional-theology-2" title="Source: The First Declaration of Emotional Theology">2</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2009-07-06-psalm-23-1-the-first-declaration-of-emotional-theology" title="Source: The First Declaration of Emotional Theology">3</a></sup>.</p><figure class="pullquote"><blockquote>It is the principal role of the shepherd to bring his flock to pasture, to nourish them.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-08-01-psalm-23-1-the-obligation-of-a-leader">The Obligation of a Leader</a> <span class="refnum">[1]</span></figcaption></figure><p>One article reads the same line in Paleo-Hebrew, the older script. The word for shepherding is built from resh, ayin and yod, and the picture is a person who sees deeds. God shepherds by watching what we do <sup class="cite"><a href="#source-dialog" data-cite="2014-07-22-psalm-23-1-every-word-my-story-2" title="Source: Every Word My Story (2)">4</a></sup>. That is close to the word shamar, to watch over, which appears more than 400 times in the Old Testament. Angels guard, and the charge they keep is as serious as the command to guard the Law <sup class="cite"><a href="#source-dialog" data-cite="2003-02-23-psalm-91-11-guard" title="Source: Guard">5</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2012-02-24-psalm-91-11-not-alone" title="Source: Not Alone">6</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The sheep hears the voice</h2></div><div class="section-body"><p>A flock follows a voice, not a fence. Jesus says the shepherd calls his own sheep by name and leads them out <sup class="cite"><a href="#source-dialog" data-cite="2007-03-19-john-10-3-divine-audiology" title="Source: Divine Audiology">7</a></sup>. He also says that anyone who climbs into the fold another way is a thief, so the door matters <sup class="cite"><a href="#source-dialog" data-cite="2017-11-26-john-10-1-pick-and-choose" title="Source: Pick and Choose">8</a></sup>. The wolf has no such claim; when he comes he snatches and scatters <sup class="cite"><a href="#source-dialog" data-cite="2004-09-28-john-10-12-scatters" title="Source: Scatters">9</a></sup>.</p><p>On the first resurrection morning Jesus met the women with the word chairete, a greeting that means rejoice. The article treats that greeting as the fulfillment of his own teaching about sheep who know the shepherd&#x27;s voice <sup class="cite"><a href="#source-dialog" data-cite="2004-04-13-matthew-28-9-greetings-2" title="Source: Greetings">10</a></sup>. A sheep that trusts the shepherd can play; the picture is a young animal sure of protection, not a nervous one.</p><p>Trust grows by habit. An animal will eat from an open hand only when it has learned that the hand is safe <sup class="cite"><a href="#source-dialog" data-cite="2008-11-29-psalm-14-2-open-hand" title="Source: Open Hand">11</a></sup>. The proverb makes the same link: one Hebrew root, kasal, gives both the word for fool and the word for confidence <sup class="cite"><a href="#source-dialog" data-cite="2013-11-05-proverbs-3-26-the-fools-god" title="Source: The Fool’s God">12</a></sup>.</p><figure class="pullquote"><blockquote>When an animal is willing to eat the food that you hold out in your hand, that animal trusts you.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2008-11-29-psalm-14-2-open-hand">Open Hand</a> <span class="refnum">[11]</span></figcaption></figure></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Leaders who feed the flock</h2></div><div class="section-body"><p>God measures leaders by the state of the flock. Jeremiah promises shepherds after God&#x27;s own heart, men who feed the people with knowledge and understanding <sup class="cite"><a href="#source-dialog" data-cite="2008-02-11-jeremiah-3-15-gods-leaders" title="Source: God’s Leaders">13</a></sup>. Moses asks for a man to lead the congregation rather than for a display of power, and his request shows what leadership is for <sup class="cite"><a href="#source-dialog" data-cite="2008-12-14-numbers-27-15-16-a-man-of-the-people" title="Source: A Man Of the People">14</a></sup>.</p><p>Peter tells elders to shepherd the flock of God, to oversee it freely and not for money, and to be examples rather than lords <sup class="cite"><a href="#source-dialog" data-cite="2014-11-25-1-peter-5-2-advice-to-pastors" title="Source: Advice to Pastors">15</a></sup>. Ezekiel gives the reason: God himself will seek out his scattered sheep and rescue them <sup class="cite"><a href="#source-dialog" data-cite="2014-01-23-ezekiel-34-12-the-good-shepherd" title="Source: The Good Shepherd">16</a></sup>. When leaders fail, the owner of the sheep takes the work back.</p><p>The same duty reaches every neighbor. Leviticus commands love of neighbor, and one article reads the command as a call to nourish the person next to you, because shepherding is the work of a leader <sup class="cite"><a href="#source-dialog" data-cite="2005-08-02-leviticus-19-18-how-do-i-love-my-neighbor" title="Source: How do I love my neighbor?">17</a></sup>. Correction belongs to that care as well; the proverb says a parent who withholds the rod hates the child <sup class="cite"><a href="#source-dialog" data-cite="2014-07-04-proverbs-13-24-let-the-courts-decide" title="Source: Let the Courts Decide">18</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Sheep that go astray</h2></div><div class="section-body"><p>Isaiah says that all of us, like sheep, have gone astray, each one turning to his own way <sup class="cite"><a href="#source-dialog" data-cite="2004-09-13-isaiah-53-6-all" title="Source: All">19</a></sup>. The confession is hard because the ego prefers to think it is not part of the flock. The psalmist makes the same admission and asks the shepherd to come looking: I have gone astray like a lost sheep, so seek your servant <sup class="cite"><a href="#source-dialog" data-cite="2018-11-02-psalm-119-176-finding-the-lost-sheep" title="Source: Finding the Lost Sheep">20</a></sup>.</p><p>The search begins with a question. Isaac asks his father where the sheep is for the offering, and the Hebrew word &#x27;ayyeh carries the weight of something hidden <sup class="cite"><a href="#source-dialog" data-cite="2009-05-26-genesis-22-7-where-are-you" title="Source: Where Are You?">21</a></sup>. In Egypt the answer took four days: the lamb was chosen on the tenth of the month and kept until the fourteenth, so the family lived with it before it died <sup class="cite"><a href="#source-dialog" data-cite="2008-06-03-exodus-12-3-four-days-too-many" title="Source: Four Days Too Many">22</a></sup>.</p><p>The first keepers of sheep show the same pattern. Abel kept flocks while Cain worked the ground, and the story turns on what each brother brought <sup class="cite"><a href="#source-dialog" data-cite="2009-10-10-genesis-4-2-genesis-in-technicolor" title="Source: Genesis In Technicolor">23</a></sup>. Shepherds were also the first to hear the birth announcement, and they were in the fields at night, a detail that argues against a winter date <sup class="cite"><a href="#source-dialog" data-cite="2009-12-23-luke-2-8-the-reason-for-the-season" title="Source: The Reason for the Season">24</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>The Lamb who leads</h2></div><div class="section-body"><p>The flock belongs to a Lamb who was slain. Revelation speaks of the Lamb slain from the foundation of the world, and the article argues that every offering in the Torah shows one part of that single sacrifice <sup class="cite"><a href="#source-dialog" data-cite="2008-06-06-revelation-13-8-fundamental-shift" title="Source: Fundamental Shift">25</a></sup>. The same Lamb receives worship, and an angel refuses worship for himself and points to God <sup class="cite"><a href="#source-dialog" data-cite="2014-07-13-revelation-22-9-who-is-he" title="Source: Who is He?">26</a></sup>.</p><p>Paul calls the believers blameless, amomos, the word used for an animal without blemish <sup class="cite"><a href="#source-dialog" data-cite="2015-03-13-philippians-2-15-lambs-to-the-slaughter" title="Source: Lambs to the Slaughter">27</a></sup>. The image is not flattering; it means the flock is ready to be given away. Leviticus begins with an offering taken from the herd or the flock, and one article reads the sacrifices as a way back to the path after a wrong turn <sup class="cite"><a href="#source-dialog" data-cite="2018-01-14-leviticus-1-2-backtracking-2" title="Source: Backtracking">28</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Guided to the end</h2></div><div class="section-body"><p>The shepherd does not stop at the pasture. The psalm says God will guide his people even to death, and the verb nahag describes a shepherd driving the flock along the road <sup class="cite"><a href="#source-dialog" data-cite="2011-07-25-psalm-48-14-this-side-of-the-grave" title="Source: This Side of the Grave">29</a></sup>. Guidance includes the hard days, not only the green ones.</p><p>The book of Lamentations teaches the flock to sit still. The man sits alone and keeps silence because God laid the burden on him <sup class="cite"><a href="#source-dialog" data-cite="2019-11-04-lamentations-3-28-silence-of-the-lambs-1" title="Source: Silence of the Lambs (1)">30</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2019-11-05-lamentations-3-28-silence-of-the-lambs-2" title="Source: Silence of the Lambs (2)">31</a></sup>. The silence is not empty; it waits for the salvation of the Lord <sup class="cite"><a href="#source-dialog" data-cite="2019-11-07-lamentations-3-26-silence-of-the-lambs-4" title="Source: Silence of the Lambs (4)">32</a></sup> and seeks him while it waits <sup class="cite"><a href="#source-dialog" data-cite="2019-11-08-lamentations-3-25-silence-of-the-lambs-5" title="Source: Silence of the Lambs (5)">33</a></sup>. The poem ends where it began, with mercies that are new every morning <sup class="cite"><a href="#source-dialog" data-cite="2019-11-11-lamentations-3-22-23-silence-of-the-lambs-7" title="Source: Silence of the Lambs (7)">34</a></sup>.</p><p>The yoke is part of the training, and the poet says it is good to bear it early <sup class="cite"><a href="#source-dialog" data-cite="2019-11-06-lamentations-3-27-silence-of-the-lambs-3" title="Source: Silence of the Lambs (3)">35</a></sup>. When the land is lost, the soul still says that the Lord is its portion <sup class="cite"><a href="#source-dialog" data-cite="2019-11-10-lamentations-3-24-silence-of-the-lambs-6" title="Source: Silence of the Lambs (6)">36</a></sup>. A flock can lose the field and keep the shepherd.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>How to live as flock</h2></div><div class="section-body"><p>Start with the voice. Give the shepherd room to speak your name before the day fills with noise, and let silence do its work <sup class="cite"><a href="#source-dialog" data-cite="2007-03-19-john-10-3-divine-audiology" title="Source: Divine Audiology">7</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2019-11-04-lamentations-3-28-silence-of-the-lambs-1" title="Source: Silence of the Lambs (1)">30</a></sup>. Then feed someone. The command to love your neighbor becomes a shepherd&#x27;s task when you bring food, time or truth to a person who cannot repay you <sup class="cite"><a href="#source-dialog" data-cite="2005-08-02-leviticus-19-18-how-do-i-love-my-neighbor" title="Source: How do I love my neighbor?">17</a></sup>. Enter the fold through the door, the way the owner does, and not over the wall <sup class="cite"><a href="#source-dialog" data-cite="2017-11-26-john-10-1-pick-and-choose" title="Source: Pick and Choose">8</a></sup>.</p><p>Expect the world to press on the flock. Amos saw the pastures of the shepherds mourn, because God&#x27;s judgment reaches the ground and the animals too <sup class="cite"><a href="#source-dialog" data-cite="2008-11-02-amos-1-2-the-sky-is-crying" title="Source: The Sky Is Crying">37</a></sup>. Factions will appear even among the sheep, and the article on hairesis shows that a party spirit is old <sup class="cite"><a href="#source-dialog" data-cite="2012-03-14-1-corinthians-11-19-sheeps-clothing" title="Source: Sheep’s Clothing">38</a></sup>. The righteous still live by faith, and faith is measured by conformity to the teaching God gave <sup class="cite"><a href="#source-dialog" data-cite="2012-05-14-habakkuk-2-4-pauls-summation-3" title="Source: Paul’s Summation (3)">39</a></sup>.</p><p>The last word belongs to mercy. The shepherd separates people by what they did for the least, so the flock is known by its care and not by its claims <sup class="cite"><a href="#source-dialog" data-cite="2011-11-28-matthew-25-31-32-outsiders" title="Source: Outsiders">40</a></sup>. A sheep may heal on the Sabbath, because the day was made for the good of the creature <sup class="cite"><a href="#source-dialog" data-cite="2011-01-20-matthew-12-10-dont-fence-me-in" title="Source: Don’t Fence Me In">41</a></sup>. Hear the rod and the voice that holds it <sup class="cite"><a href="#source-dialog" data-cite="2015-04-01-micah-6-9-whos-the-audience" title="Source: Who’s the Audience?">42</a></sup>. Rachel, whose name means ewe, and the marriage feast of the Lamb both remind the flock where it is going <sup class="cite"><a href="#source-dialog" data-cite="2004-06-11-genesis-29-18-rachel" title="Source: Rachel">43</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2011-06-11-genesis-29-17-the-second-marriage" title="Source: The Second Marriage">44</a></sup>.</p><p>Troubled hearts and doubts still arise, and the shepherd answers them with his presence more than with a lecture <sup class="cite"><a href="#source-dialog" data-cite="2007-03-04-spiritual-grammar" title="Source: SPIRITUAL GRAMMAR">45</a></sup>. Keep walking, and keep listening, and the flock will find pasture.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

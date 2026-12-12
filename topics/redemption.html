@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redemption</title>
+<meta name="description" content="Redemption is a payment that brings a person back. In Israel the nearest relative paid the price, and the whole family shared the result. God is the redeemer who buys back his people, and he does it by his own power and for the sake of his loyal love. The cost falls on a substitute, and the purpose ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Redemption</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Redemption</h1>
+    <p class="lead">Redemption is a payment that brings a person back. In Israel the nearest relative paid the price, and the whole family shared the result. God is the redeemer who buys back his people, and he does it by his own power and for the sake of his loyal love. The cost falls on a substitute, and the purpose is a life that serves God. This study follows the word from the market to the cross and then to daily conduct.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A price paid to bring back</h2></div><div class="section-body"><p>The English word ransom suggests a demand from criminals. The biblical word does not. The study of Mark 10:45 says the payment is not made to an evil power or a tyrant <sup class="cite"><a href="#source-dialog" data-cite="2004-08-19-mark-10-45-ransom" title="Source: Ransom">1</a></sup>. The Greek lytron behind it belongs with the Hebrew words kippur, g&#x27;l and pada, all of them tied to a price that releases a person <sup class="cite"><a href="#source-dialog" data-cite="2014-04-24-mark-10-45-makes-you-free" title="Source: Makes You Free">2</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2014-04-25-mark-10-45-the-passover-sacrifice" title="Source: The Passover Sacrifice">3</a></sup>.</p><figure class="pullquote"><blockquote>For us, ransom is a demand made by evil men to return something taken from us.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2004-08-19-mark-10-45-ransom">Ransom</a> <span class="refnum">[1]</span></figcaption></figure><p>In Isaiah 50:2 God asks whether his hand is too short to buy back his firstborn, and the answer is that he is ready to pay <sup class="cite"><a href="#source-dialog" data-cite="2006-09-18-isaiah-50-2-the-buy-back-clause" title="Source: The Buy-Back Clause">4</a></sup>. Paul uses the same market picture when he tells the church to buy back the time, since the days are evil <sup class="cite"><a href="#source-dialog" data-cite="2006-12-03-ephesians-5-16-the-buy-back-price" title="Source: The Buy Back Price">5</a></sup>. The law set limits. Numbers 35 allows no ransom for a murderer, because some acts cannot be bought off <sup class="cite"><a href="#source-dialog" data-cite="2008-02-04-numbers-35-31-paying-the-cost" title="Source: Paying the Cost">6</a></sup>, yet the same law leaves room for a ransom in almost every other case <sup class="cite"><a href="#source-dialog" data-cite="2008-02-05-ransom-applied" title="Source: Ransom Applied">7</a></sup>. A hasty vow could cost about four years of wages to redeem <sup class="cite"><a href="#source-dialog" data-cite="2008-04-17-leviticus-27-2-how-much-is-it-worth" title="Source: How Much Is It Worth?">8</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The relative who pays</h2></div><div class="section-body"><p>The go&#x27;el is the kinsman who buys back. Boaz fills that role for Ruth, and the women of the town call the child a restorer of life <sup class="cite"><a href="#source-dialog" data-cite="2006-05-17-ruth-4-14-redemption-in-action" title="Source: Redemption in Action">9</a></sup>. Their words look forward, because the true go&#x27;el is God himself given as a child <sup class="cite"><a href="#source-dialog" data-cite="2009-10-23-ruth-4-15-social-security" title="Source: Social Security">10</a></sup>. The book of Ruth also shows how far the rescue reaches, since a foreign woman enters the family of promise <sup class="cite"><a href="#source-dialog" data-cite="2012-09-30-ruth-4-15-who-redeems-whom" title="Source: Who Redeems Whom?">11</a></sup>.</p><p>Redemption in Israel runs on family ties. God redeems those joined to him as members of his household, and adopted sons and daughters count as family even when their story does not start with Abraham <sup class="cite"><a href="#source-dialog" data-cite="2013-09-19-exodus-6-6-the-four-spiritual-stages-3" title="Source: The Four Spiritual Stages (3)">12</a></sup>. Job expects his redeemer to take a stand for those who come from dust and face the grave <sup class="cite"><a href="#source-dialog" data-cite="2014-09-04-job-19-25-row-boat-theology" title="Source: Row Boat Theology">13</a></sup>. Psalm 77 says God redeems his people by his power, and the pattern for that power is the rescue of a man from death <sup class="cite"><a href="#source-dialog" data-cite="2006-05-19-psalm-77-15-god-as-redeemer" title="Source: God as Redeemer">14</a></sup>. The priest who serves in that order carries a name that means my God is king and is righteous <sup class="cite"><a href="#source-dialog" data-cite="2004-11-22-hebrews-7-17-melchizedek" title="Source: Melchizedek">15</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Why God pays</h2></div><div class="section-body"><p>Exodus 6:6 sets the rescue in stages: bring out, deliver, redeem, and take as a people <sup class="cite"><a href="#source-dialog" data-cite="2013-09-16-exodus-6-6-the-four-spiritual-stages-1" title="Source: The Four Spiritual Stages (1)">16</a></sup>. The ground of it is God&#x27;s own character. Psalm 44 asks him to redeem for the sake of his hesed, and the study reads that as a claim on his loyalty, not on the worth of the people <sup class="cite"><a href="#source-dialog" data-cite="2011-12-28-psalm-44-26-why-does-god-save" title="Source: Why Does God Save?">17</a></sup>. Psalm 130 puts the rescue at the level of the nation, since God redeems Israel from all its iniquities <sup class="cite"><a href="#source-dialog" data-cite="2013-05-04-psalm-130-8-the-god-of-one" title="Source: The God of One">18</a></sup>.</p><p>Isaiah 43:1 joins redemption to the end of fear. The word gealtika, I have redeemed you, is the reason a person can stop living in a frightened world <sup class="cite"><a href="#source-dialog" data-cite="2005-05-14-isaiah-43-1-redeemed" title="Source: The Reason Why (1)">19</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2005-05-15-isaiah-43-1-redeemed-2" title="Source: The Reason Why (2)">20</a></sup>. The same verse returns in the archive years later with the same force, and the writer treats it as the most life-changing word in Scripture <sup class="cite"><a href="#source-dialog" data-cite="2014-08-26-isaiah-43-1-the-reason-why-1" title="Source: The Reason Why (1)">21</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2014-08-27-isaiah-43-1-the-reason-why-2" title="Source: The Reason Why (2)">22</a></sup>. Even the cry from the cross borrows a psalm that ends in redemption <sup class="cite"><a href="#source-dialog" data-cite="2010-02-22-luke-23-46-words-from-the-cross" title="Source: Words From The Cross">23</a></sup>. Wrath and love meet in that rescue, and love wins without giving the rescued any claim of worth <sup class="cite"><a href="#source-dialog" data-cite="2005-10-09-psalm-38-1-the-other-side-of-redemption" title="Source: The Other Side of Redemption">24</a></sup>.</p><figure class="pullquote"><blockquote>There is only one reason why we do not have to live in fear: God has redeemed us.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-05-14-isaiah-43-1-redeemed">The Reason Why (1)</a> <span class="refnum">[19]</span></figcaption></figure></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The cost and the substitute</h2></div><div class="section-body"><p>Paul says God sent his Son, born under the law, to redeem those under the law <sup class="cite"><a href="#source-dialog" data-cite="2013-05-26-galatians-4-4-5-paradigm-shift-3" title="Source: Paradigm Shift">25</a></sup>. The study of the same verses calls the act a buy-back, the way a temple purchased a slave for service <sup class="cite"><a href="#source-dialog" data-cite="2013-12-01-galatians-4-4-5-buy-back" title="Source: Buy Back">26</a></sup>. Moses offers himself for the sin of the people, and the verb for atonement describes a substitute who stands in the middle <sup class="cite"><a href="#source-dialog" data-cite="2011-03-25-exodus-32-30-who-will-pay" title="Source: Who Will Pay?">27</a></sup>.</p><p>Ephesians ties the redemption to blood and to the forgiveness of trespasses <sup class="cite"><a href="#source-dialog" data-cite="2013-08-22-ephesians-1-7-timing-not-substance" title="Source: Timing, Not Substance">28</a></sup>. Colossians says the rescue moves a person from the domain of darkness into the kingdom of the Son <sup class="cite"><a href="#source-dialog" data-cite="2013-11-06-colossians-1-13-14-problem-pronouns" title="Source: Problem Pronouns">29</a></sup>. The old law of the blood avenger shows why blood matters so much, since it asks the question Cain avoided: am I my brother&#x27;s keeper <sup class="cite"><a href="#source-dialog" data-cite="2004-08-10-numbers-35-19-blood-avenger" title="Source: Blood avenger">30</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>What the rescue is for</h2></div><div class="section-body"><p>Redemption is not the end of the story. Paul says God saves in order to show the riches of his grace in the ages to come <sup class="cite"><a href="#source-dialog" data-cite="2007-10-03-ephesians-2-7-trophy-room" title="Source: Trophy Room">31</a></sup>. The mystery once hidden is now open, and its content is how God brought about redemption for a fallen world <sup class="cite"><a href="#source-dialog" data-cite="2006-12-25-ephesians-1-9-let-me-tell-you-a-secret" title="Source: Let Me Tell You A Secret">32</a></sup>. The purpose is a life that obeys, since obedience without redemption is impossible <sup class="cite"><a href="#source-dialog" data-cite="2007-10-03-ephesians-2-7-trophy-room" title="Source: Trophy Room">31</a></sup>.</p><p>The exodus gives a picture of that purpose. When Israel is saved from Egypt, a rabbinic reading says God himself was delivered with them, so the rescue touches the rescuer too <sup class="cite"><a href="#source-dialog" data-cite="2011-07-03-exodus-14-30-only-in-hebrew-2" title="Source: Only in Hebrew">33</a></sup>. Jude ends with a God able to keep a person from stumbling and to set them before his glory without blemish <sup class="cite"><a href="#source-dialog" data-cite="2009-08-30-source-criticism" title="Source: Source Criticism">34</a></sup>. The law works as a tutor that leads to Christ, and the tutor is not the goal <sup class="cite"><a href="#source-dialog" data-cite="2015-05-13-galatians-3-24-living-the-dream" title="Source: Living the Dream">35</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to live as the redeemed</h2></div><div class="section-body"><p>Redeemed time is the first practice. Paul does not speak of clock time but of the opportune moment, and he tells the reader to buy it back for God&#x27;s purposes <sup class="cite"><a href="#source-dialog" data-cite="2006-12-02-ephesians-5-16-asset-management" title="Source: Asset Management">36</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2011-10-03-ephesians-5-16-gods-clock" title="Source: God’s Clock">37</a></sup>. The same verb describes what Christ did for sinners, so the daily choice shares in the same kind of purchase <sup class="cite"><a href="#source-dialog" data-cite="2011-10-03-ephesians-5-16-gods-clock" title="Source: God’s Clock">37</a></sup>.</p><p>Then let go of the life you are holding. Jesus says that whoever wants to save his life will lose it, and the verb carries the sense of ruin <sup class="cite"><a href="#source-dialog" data-cite="2003-01-11-matthew-16-25-loses" title="Source: Loses">38</a></sup>. Return is the other side of redemption, since God wipes out the record and then calls his people back <sup class="cite"><a href="#source-dialog" data-cite="2003-01-19-isaiah-44-22-return" title="Source: Return">39</a></sup>. Ask to be pulled out of the net, because a trap is anything that takes possession of a person <sup class="cite"><a href="#source-dialog" data-cite="2010-03-02-psalm-31-5-nothing-but-net" title="Source: Nothing But Net">40</a></sup>. Restore the one who fell, and do it gently <sup class="cite"><a href="#source-dialog" data-cite="2004-12-05-galatians-6-1-if-2" title="Source: If">41</a></sup>.</p><p>Let the rescue reach the ordinary rooms of life. A marriage can be redeemed where sin twisted the design <sup class="cite"><a href="#source-dialog" data-cite="2008-03-04-genesis-3-16-redeemed-marriage" title="Source: Redeemed Marriage">42</a></sup>, and the helper God made is a picture of the rescue that comes through another person <sup class="cite"><a href="#source-dialog" data-cite="2009-01-26-genesis-2-18-the-capstone-2" title="Source: The Capstone (2)">43</a></sup>. Sin in this frame breaks a relationship and damages the whole community, which is why atonement matters to neighbours and not only to the sinner <sup class="cite"><a href="#source-dialog" data-cite="2008-12-08-exodus-30-10-backwards-redemption" title="Source: Backwards Redemption">44</a></sup>. Even a note about study materials points the reader to the letters of the text, since the redeemed are meant to look closely at the words that freed them <sup class="cite"><a href="#source-dialog" data-cite="2014-12-15-did-you-purchase-the-psalm-23-lectures" title="Source: Did you purchase the Psalm 23 lectures">45</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

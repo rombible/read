@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sin and Repentance</title>
+<meta name="description" content="Sin in these articles is a missed target before it is a list of bad acts. It waits at the door as a desire to be mastered, and it hardens a person who ignores it. Repentance is not regret but a turn: the Hebrew shuv means to go back, and metanoia means to reverse direction. Confession names the act,">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Sin and Repentance</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Sin and Repentance</h1>
+    <p class="lead">Sin in these articles is a missed target before it is a list of bad acts. It waits at the door as a desire to be mastered, and it hardens a person who ignores it. Repentance is not regret but a turn: the Hebrew shuv means to go back, and metanoia means to reverse direction. Confession names the act, atonement removes what blocks fellowship, and the forgiven person then walks another way for the rest of life.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Missing the mark</h2></div><div class="section-body"><p>The Hebrew verb hata means to miss the mark, like an arrow that fails the target, and it is the common word for sin in the Bible <sup class="cite"><a href="#source-dialog" data-cite="2009-06-17-genesis-4-7-giving-up-and-giving-in" title="Source: Giving Up and Giving In">1</a></sup>. The word first appears in the story of Cain, which is strange, because Adam and Eve had already eaten from the tree. The text suggests that the idea of sin was known long before Moses gave the law <sup class="cite"><a href="#source-dialog" data-cite="2016-08-28-genesis-3-11-wheres-waldo-2" title="Source: Where’s Waldo?">2</a></sup>.</p><p>Sin also has a direction. Genesis describes a desire that crouches at the door, and a person who can rule over it <sup class="cite"><a href="#source-dialog" data-cite="2009-06-17-genesis-4-7-giving-up-and-giving-in" title="Source: Giving Up and Giving In">1</a></sup>. The impulse is not outside a person but inside, and it is treated as a habit that grows <sup class="cite"><a href="#source-dialog" data-cite="2019-03-22-ecclesiastes-7-20-infected" title="Source: Infected">3</a></sup>. The Hebrew word awon carries guilt, sin and even fate, and the writers of that period used it more than two hundred times <sup class="cite"><a href="#source-dialog" data-cite="2015-03-08-genesis-19-15-the-problem-3" title="Source: The Problem (3)">4</a></sup>.</p><p>The story of Eden adds a root cause. The serpent promised that the man and the woman would decide for themselves what is good and what is evil, and that promise made each person a small judge <sup class="cite"><a href="#source-dialog" data-cite="2019-08-01-genesis-3-5-sinfully-correct" title="Source: Sinfully Correct">5</a></sup>. Hebrew has no word for doubt, only expressions of wonder, so the first sin grew from a question rather than from a settled denial <sup class="cite"><a href="#source-dialog" data-cite="2009-08-05-genesis-3-4-unholy-rollers" title="Source: Unholy Rollers">6</a></sup>. Adam, left alone with himself, could only obey himself <sup class="cite"><a href="#source-dialog" data-cite="2013-01-15-genesis-3-1-involuntary-sin" title="Source: Involuntary Sin">7</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>How sin grows</h2></div><div class="section-body"><p>James describes the mechanics in a single line. A person is dragged away by his own desire, and the desire conceives and gives birth to sin <sup class="cite"><a href="#source-dialog" data-cite="2016-04-24-james-1-14-15-did-you-pass" title="Source: Did You Pass?">8</a></sup>. The Greek words picture bait on a hook: the lure works because the appetite wants it. Paul tells the Corinthians to become sober and stop sinning, because some of them had no knowledge of God <sup class="cite"><a href="#source-dialog" data-cite="2005-11-30-1-corinthians-15-34-the-size-of-the-bulls-eye" title="Source: The Size of the Bull’s Eye">9</a></sup>.</p><p>Some sin is planned. The letter of James names the person who knows the good and does not do it, and calls that sin as well <sup class="cite"><a href="#source-dialog" data-cite="2015-06-18-james-4-17-sin-with-purpose" title="Source: Sin With Purpose">10</a></sup>. Peter offers a strange remedy: a change of mind about suffering can stop the habit, because a person who has decided to accept pain no longer needs the sin that avoids it <sup class="cite"><a href="#source-dialog" data-cite="2014-01-24-1-peter-4-1-how-to-stop-sinning" title="Source: How to Stop Sinning">11</a></sup>. False education makes this worse, since the West assumes that learning is only the collection of data <sup class="cite"><a href="#source-dialog" data-cite="2025-07-20-proverbs-5-23-educational-collapse" title="Source: Educational Collapse">12</a></sup>.</p><p>Sin also hardens. Hebrews warns that a person can be hardened by its deceit, and the cure is daily encouragement from other believers <sup class="cite"><a href="#source-dialog" data-cite="2007-06-07-hebrews-3-13-brittle-bones" title="Source: Brittle Bones">13</a></sup>. Anger is one of its first fruits: the Hebrew describes Cain&#x27;s face as burning, because the language of emotion uses pictures from the body <sup class="cite"><a href="#source-dialog" data-cite="2008-11-16-genesis-4-5-sunburned-sin" title="Source: Sunburned Sin">14</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Repentance is a turn</h2></div><div class="section-body"><p>Jesus began to preach with one word, and the Greek metanoia means to reverse direction. It is not a new opinion but an about-face that stops an action and starts another <sup class="cite"><a href="#source-dialog" data-cite="2007-02-19-matthew-4-17-the-first-of-ninety-five" title="Source: The First of Ninety-Five">15</a></sup>. Luther opened his ninety-five points with the claim that the whole life of a believer is one of repentance, and the article notes that repentance never ends <sup class="cite"><a href="#source-dialog" data-cite="2007-02-19-matthew-4-17-the-first-of-ninety-five" title="Source: The First of Ninety-Five">15</a></sup>.</p><p>Peter uses Hebrew ideas when he calls his hearers to repent and return. The Greek word for repent concerns the mind, but the Hebrew shuv means to turn back, and the prophets used the common word for return instead of inventing a special one <sup class="cite"><a href="#source-dialog" data-cite="2014-05-03-acts-3-19-hebrew-conversion" title="Source: Hebrew “Conversion”">16</a></sup>. The word for wipe away pictures smearing something off, so atonement removes the defilement rather than hiding it <sup class="cite"><a href="#source-dialog" data-cite="2014-05-03-acts-3-19-hebrew-conversion" title="Source: Hebrew “Conversion”">16</a></sup>.</p><p>The change is practical. Serious repentance turns away from sin and toward righteousness, and it shows in the body and the habits <sup class="cite"><a href="#source-dialog" data-cite="2006-02-10-2-corinthians-12-21-removing-the-makeup" title="Source: Removing the Makeup">17</a></sup>. The cross carried sin in the body so that the believer could die to it and live for what is right <sup class="cite"><a href="#source-dialog" data-cite="2013-03-17-1-peter-2-24-wooden-exegesis-1" title="Source: Wooden Exegesis (1)">18</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Naming what was done</h2></div><div class="section-body"><p>Confession is the door of repentance. The Greek homologeo means to say the same thing, to admit the act without excuse <sup class="cite"><a href="#source-dialog" data-cite="2009-11-23-1-john-1-9-half-way-there" title="Source: Half Way There">19</a></sup>. Numbers speaks of confessing guilt in the plural, and the translators who smoothed it into a private act missed that the text addresses a community <sup class="cite"><a href="#source-dialog" data-cite="2021-04-16-numbers-5-7-with-footnotes" title="Source: With Footnotes">20</a></sup>. Justice in Israel needed two witnesses, because guilt was a public matter and not only a feeling <sup class="cite"><a href="#source-dialog" data-cite="2011-06-19-who-accuses-you" title="Source: Who Accuses You?">21</a></sup>.</p><p>The psalms show a person bringing the whole case to God. Psalm 26 asks for judgment, and the Hebrew shaphat means to govern and set right, while the Latin judicare narrowed it to passing a sentence <sup class="cite"><a href="#source-dialog" data-cite="2010-02-11-psalm-26-1-facing-forward" title="Source: Facing Forward">22</a></sup>. Psalm 32 goes further and speaks of repentance before the sin occurs, a readiness of heart that never needs the fall <sup class="cite"><a href="#source-dialog" data-cite="2012-10-08-psalm-32-1-repenting-in-advance" title="Source: Repenting in Advance">23</a></sup>. Forgiveness often comes hard to us, and we push through the emotions of the offense before we let it go <sup class="cite"><a href="#source-dialog" data-cite="2021-11-28-psalm-130-3-4-what-only-god-can-do-1" title="Source: What Only God Can Do (1)">24</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>What atonement does</h2></div><div class="section-body"><p>Psalm 103 says that God has not dealt with us according to our sins, and the Hebrew phrase is a single word. The point is that God refuses to use the balance scale <sup class="cite"><a href="#source-dialog" data-cite="2011-02-09-psalm-103-10-all-mixed-up" title="Source: All Mixed Up">25</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2020-08-04-psalm-103-10-justice-out-of-balance" title="Source: Justice Out of Balance">26</a></sup>. The verb nasa can mean to lift, to carry and to take away, and it covers guilt in all three senses <sup class="cite"><a href="#source-dialog" data-cite="2005-07-03-psalm-25-1-lift-up" title="Source: The Context of Prayer">27</a></sup>. The Greek aphiemi means to dismiss or send away, which is what forgiveness does with a debt <sup class="cite"><a href="#source-dialog" data-cite="2010-10-12-matthew-9-2-letting-go" title="Source: Letting Go">28</a></sup>.</p><p>The sacrificial system repaired a broken relationship. Leviticus provides for guilt that was not intended, and even the anointed priest could bring blame on the whole people <sup class="cite"><a href="#source-dialog" data-cite="2015-12-06-luke-7-47-48-sacrifice-and-forgiveness" title="Source: Sacrifice and Forgiveness">29</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2010-04-06-leviticus-4-3-reluctant-leaders" title="Source: Reluctant Leaders">30</a></sup>. The claim that the law covers only accidental sin does not hold, because the text says the offender becomes guilty <sup class="cite"><a href="#source-dialog" data-cite="2022-10-31-leviticus-6-4-unintentional" title="Source: Unintentional">31</a></sup>. The blood on the doorpost is the picture: the angel passed over the house that was marked <sup class="cite"><a href="#source-dialog" data-cite="2015-09-21-psalm-51-7-passed-over" title="Source: Passed Over">32</a></sup>.</p><p>Atonement in Hebrew thought cleans the house so that God can enter and stay <sup class="cite"><a href="#source-dialog" data-cite="2015-01-15-psalm-51-10-two-week-restart" title="Source: Two Week Restart">33</a></sup>. Hebrews uses the word for sanctify rather than the word for propitiation, which shifts the focus from appeasing anger to setting a people apart <sup class="cite"><a href="#source-dialog" data-cite="2017-04-27-hebrews-13-12-distinctive-difference" title="Source: Distinctive Difference">34</a></sup>. The law itself was weak, and Paul treats that weakness as part of God&#x27;s plan rather than a failure <sup class="cite"><a href="#source-dialog" data-cite="2020-04-14-romans-8-3-gods-weakness" title="Source: God’s Weakness">35</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>The life after turning</h2></div><div class="section-body"><p>Repentance is not a single transaction, and the Bible keeps warning about a later turn in the wrong direction. Ezekiel asks whether a righteous man who turns to iniquity will live, and the question is left to the reader <sup class="cite"><a href="#source-dialog" data-cite="2018-04-15-ezekiel-18-24-hopeless-struggle" title="Source: Hopeless Struggle?">36</a></sup>. A nation can also suffer for the sins of other people, and Joshua prays from that hard place <sup class="cite"><a href="#source-dialog" data-cite="2024-04-03-joshua-7-9-a-reasonable-conclusion-2" title="Source: A Reasonable Conclusion">37</a></sup>. The first family learned that leaving Eden was a consequence and not a plan <sup class="cite"><a href="#source-dialog" data-cite="2004-08-15-genesis-3-24-drove-out" title="Source: Drove out">38</a></sup>.</p><p>Forgiveness produces love. The woman at the table was a known sinner, and Jesus tied the size of her love to the size of what she had been forgiven <sup class="cite"><a href="#source-dialog" data-cite="2004-05-06-luke-7-43-suppose" title="Source: Suppose">39</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2015-12-06-luke-7-47-48-sacrifice-and-forgiveness" title="Source: Sacrifice and Forgiveness">29</a></sup>. Gratitude then carries an obedience that fear could never sustain <sup class="cite"><a href="#source-dialog" data-cite="2006-02-10-2-corinthians-12-21-removing-the-makeup" title="Source: Removing the Makeup">17</a></sup>. Paul counted his past as rubbish and pressed on, because confession ends in forgetting what lies behind <sup class="cite"><a href="#source-dialog" data-cite="2006-09-22-philippians-3-13-six-feet-under" title="Source: Six Feet Under">40</a></sup>.</p><p>The prophets call this return a matter of the heart, not a formula. Hosea calls Israel faithless, and the word pictures a marriage that broke its promise <sup class="cite"><a href="#source-dialog" data-cite="2011-04-11-hosea-10-2-river-crossing" title="Source: River Crossing">41</a></sup>. The rabbis described sin with the image of a stain that spreads <sup class="cite"><a href="#source-dialog" data-cite="2012-04-07-jeremiah-49-7-sins-of-the-flesh" title="Source: Sins of the Flesh">42</a></sup>. Guilt is also corporate: Psalm 130 asks God to redeem Israel from all its iniquities, not only from private ones <sup class="cite"><a href="#source-dialog" data-cite="2013-05-04-psalm-130-8-the-god-of-one" title="Source: The God of One">43</a></sup>. Repentance, then, is a road a person walks every day, and it ends in a changed life rather than a cleared record <sup class="cite"><a href="#source-dialog" data-cite="2003-01-19-isaiah-44-22-return" title="Source: Return">44</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

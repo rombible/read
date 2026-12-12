@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money and Possessions</title>
+<meta name="description" content="The Bible starts with ownership: God owns the treasure, and the believer is part of it. Money then shows where the heart has gone, because a person trades the soul for what he values most. Greed hides in ordinary spending, and it ends in loss. Wealth cannot buy the gift of God, so the disciple holds">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Money and Possessions</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Money and Possessions</h1>
+    <p class="lead">The Bible starts with ownership: God owns the treasure, and the believer is part of it. Money then shows where the heart has gone, because a person trades the soul for what he values most. Greed hides in ordinary spending, and it ends in loss. Wealth cannot buy the gift of God, so the disciple holds goods as a steward and not as an owner. Trust, giving and honest work keep the heart free.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>The treasure God owns</h2></div><div class="section-body"><p>The first fact about possessions is that you are one. Peter calls the church a people for the possession of God, and the word behind it pictures the treasure of a king <sup class="cite"><a href="#source-dialog" data-cite="2003-02-09-i-peter-2-9-possession" title="Source: Possession">1</a></sup>. Paul uses the same image for the believer: a treasure kept in a clay jar, so the power is plainly God&#x27;s and not ours <sup class="cite"><a href="#source-dialog" data-cite="2006-06-23-2-corinthians-4-7-what-makes-me-valuable" title="Source: What Makes Me Valuable">2</a></sup>. The jar is not the point. The treasure serves the giver, not the container <sup class="cite"><a href="#source-dialog" data-cite="2006-12-27-2-corinthians-4-7-the-bag-man" title="Source: The Bag Man">3</a></sup>.</p><figure class="pullquote"><blockquote>Behind the New Testament usage is the Old Testament idea that God&#x27;s chosen people are not merely His possession but are His rich treasure.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2003-02-09-i-peter-2-9-possession">Possession</a> <span class="refnum">[1]</span></figcaption></figure><p>Israel learned the same lesson with a nation&#x27;s wealth. Amos says the real national treasure of Israel was the instruction of God, and the loss of it was the charge against her <sup class="cite"><a href="#source-dialog" data-cite="2010-01-20-amos-2-4-national-treasure" title="Source: National Treasure">4</a></sup>. A storehouse holds old and new alike, and both belong to the kingdom <sup class="cite"><a href="#source-dialog" data-cite="2011-03-30-matthew-13-52-equal-treasures" title="Source: Equal Treasures">5</a></sup>. The first command settles the order, because no other god stands beside him <sup class="cite"><a href="#source-dialog" data-cite="2008-01-05-deuteronomy-5-7-absolute-fidelity" title="Source: Absolute Fidelity">6</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The heart follows the treasure</h2></div><div class="section-body"><p>Jesus makes the link plain. The heart travels to where the treasure sits, so the wallet shows the heart <sup class="cite"><a href="#source-dialog" data-cite="2004-03-09-matthew-6-21-treasure" title="Source: Treasure">7</a></sup>. He tells the rich to stop storing goods on earth, and the verb he uses shares its root with the word for treasure <sup class="cite"><a href="#source-dialog" data-cite="2004-11-04-matthew-6-19-lay-up" title="Source: Lay up">8</a></sup>. The counter-move is to seek the kingdom first and let the rest follow <sup class="cite"><a href="#source-dialog" data-cite="2009-01-04-matthew-6-33-seek-first-part-1" title="Source: SEEK FIRST (Part 1)">9</a></sup>.</p><p>The cost shows up in the language of trade. Jesus asks what a person will give in exchange for the soul, the way a shop swaps one currency for another <sup class="cite"><a href="#source-dialog" data-cite="2006-01-29-matthew-16-26-exchange-rate" title="Source: Exchange Rate">10</a></sup>. Esau made that trade for a bowl of food <sup class="cite"><a href="#source-dialog" data-cite="2005-09-08-genesis-25-31-exchange-rates" title="Source: Exchange Rates">11</a></sup>. Discipleship asks for the whole inventory, not a tax on part of it <sup class="cite"><a href="#source-dialog" data-cite="2006-05-22-luke-14-33-the-correct-order" title="Source: The Correct Order">12</a></sup>. Denial of self is how money loses its grip on a life <sup class="cite"><a href="#source-dialog" data-cite="2010-10-19-matthew-16-24-spiritual-gains" title="Source: Spiritual Gains">13</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The pull of more</h2></div><div class="section-body"><p>Greed rarely announces itself. Proverbs warns that the person with an evil eye runs after wealth and does not see the want coming <sup class="cite"><a href="#source-dialog" data-cite="2006-01-04-what-the-fool-lacks" title="Source: What the Fool Lacks">14</a></sup>. Jesus tells his hearers to guard against every form of greed, because life is not made of goods <sup class="cite"><a href="#source-dialog" data-cite="2007-04-25-luke-12-15-double-protection" title="Source: Double Protection">15</a></sup>. Self-indulgence hides inside a polished cup <sup class="cite"><a href="#source-dialog" data-cite="2004-10-04-matthew-23-25-self-indulgence" title="Source: Self-indulgence">16</a></sup>. A desire that only wants to possess digs a grave <sup class="cite"><a href="#source-dialog" data-cite="2008-10-11-ephesians-2-3-graves-of-greed" title="Source: Graves of Greed">17</a></sup>. Selfish ambition has both a political and a practical edge <sup class="cite"><a href="#source-dialog" data-cite="2009-07-07-philippians-2-3-politics-as-usual" title="Source: Politics As Usual">18</a></sup>.</p><p>Sodom stands as the warning. Her sin was not violence alone; she had abundance, ease and food, and she did not help the poor <sup class="cite"><a href="#source-dialog" data-cite="2006-11-30-ezekiel-16-49-7146-2" title="Source: did not help">19</a></sup>. The simple person loves his toys and never asks what they cost <sup class="cite"><a href="#source-dialog" data-cite="2007-04-19-proverbs-1-22-three-for-the-money" title="Source: Three For The Money">20</a></sup>. Envy of the prosperous is the same disease seen from below <sup class="cite"><a href="#source-dialog" data-cite="2006-04-20-psalm-73-3-the-contentment-psalm" title="Source: The Contentment Psalm">21</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2012-03-31-psalm-73-3-whats-yours-is-mine" title="Source: What’s Yours Is Mine">22</a></sup>. The psalm paints their fat as sickness, not health <sup class="cite"><a href="#source-dialog" data-cite="2012-04-03-psalm-73-7-counting-calories" title="Source: Counting Calories">23</a></sup>. Honey is good until it becomes too much <sup class="cite"><a href="#source-dialog" data-cite="2007-07-13-proverbs-25-16-too-much" title="Source: Too Much">24</a></sup>.</p><p>The shortcut to riches ends in poverty. Proverbs sets the farmer against the dreamer and gives plenty to the one who works <sup class="cite"><a href="#source-dialog" data-cite="2007-08-24-proverbs-28-19-lotto" title="Source: Lotto">25</a></sup>. The easy button ignores the order of creation <sup class="cite"><a href="#source-dialog" data-cite="2007-10-15-proverbs-28-19-the-easy-button-2" title="Source: The Easy Button">26</a></sup>. Mocking the poor insults the one who made them both <sup class="cite"><a href="#source-dialog" data-cite="2012-01-17-proverbs-17-5-redistribution" title="Source: Redistribution">27</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Money cannot buy the gift</h2></div><div class="section-body"><p>Simon tried to purchase the Spirit and heard that his silver could perish with him <sup class="cite"><a href="#source-dialog" data-cite="2005-06-26-acts-8-20-obtain" title="Source: You cannot serve two methods">28</a></sup>. Paul tells the rich not to rest hope on wealth, the least solid of assets <sup class="cite"><a href="#source-dialog" data-cite="2004-04-21-1-timothy-6-17-uncertainty" title="Source: Uncertainty">29</a></sup>. The rule of the kingdom is the opposite of a price list: what you received for nothing, give for nothing <sup class="cite"><a href="#source-dialog" data-cite="2005-11-11-matthew-10-8-the-tax-man" title="Source: The Tax Man">30</a></sup>.</p><p>Peter and John had no silver, and they gave what they had <sup class="cite"><a href="#source-dialog" data-cite="2006-06-18-acts-3-6-priority-order" title="Source: Priority Order">31</a></sup>. Hannah sings that God makes poor and rich, so the purse is not the measure of favour <sup class="cite"><a href="#source-dialog" data-cite="2004-12-03-1-samuel-2-7-makes-poor" title="Source: Makes poor">32</a></sup>. The rich man in the story still treats Lazarus as hired help, even after death <sup class="cite"><a href="#source-dialog" data-cite="2006-06-14-luke-16-24-the-presence-of-need" title="Source: The Presence of Need">33</a></sup>. A business in Philippi lost its profit, and its owners lost their peace with it <sup class="cite"><a href="#source-dialog" data-cite="2005-03-17-acts-16-19-gone" title="Source: Economic Impact">34</a></sup>. A prayer for prosperity can be honest, as long as the humble receive the answer <sup class="cite"><a href="#source-dialog" data-cite="2005-05-13-psalm-118-25-beseech" title="Source: An Urgent Request">35</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Stewards, not owners</h2></div><div class="section-body"><p>Jesus calls wealth unrighteous mammon and makes it a test: use it to make friends who will welcome you <sup class="cite"><a href="#source-dialog" data-cite="2008-09-25-luke-16-9-test-of-stewardship" title="Source: Test of Stewardship">36</a></sup>. Job is told to treat gold as dust, because that is what it is beside God <sup class="cite"><a href="#source-dialog" data-cite="2010-07-31-job-22-25-the-remedy" title="Source: The Remedy">37</a></sup>. A tithe puts a fence around riches so that prosperity does not become the goal <sup class="cite"><a href="#source-dialog" data-cite="2007-05-01-exodus-30-13-a-question-of-the-tithe" title="Source: A Question of the Tithe">38</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2011-05-30-pirke-avot-3-17b-guarding-gods-word" title="Source: Guarding God’s Word">39</a></sup>.</p><figure class="pullquote"><blockquote>The purpose behind possessions is the test of stewardship, not a plan of accumulation.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2008-09-25-luke-16-9-test-of-stewardship">Test of Stewardship</a> <span class="refnum">[36]</span></figcaption></figure><p>The habit that protects the heart is trust. David says he will trust when he is afraid, and that is a choice about the day, not about the bank <sup class="cite"><a href="#source-dialog" data-cite="2011-03-04-psalm-56-3-the-secret-treasure" title="Source: The Secret Treasure">40</a></sup>. Willingness to give measures the value we place on what we receive <sup class="cite"><a href="#source-dialog" data-cite="2009-02-03-willingness" title="Source: Willingness (It’s NOT about money.)">41</a></sup>. A long battle dulls a person, and money is one of its fronts <sup class="cite"><a href="#source-dialog" data-cite="2009-02-10-1-peter-1-1-combat-zones" title="Source: Combat Zones">42</a></sup>.</p><p>Leaders are tested here first. David&#x27;s strength and his fall both grew from the same heart <sup class="cite"><a href="#source-dialog" data-cite="2008-03-02-numbers" title="Source: Numbers">43</a></sup>. Joy needs no money to overflow <sup class="cite"><a href="#source-dialog" data-cite="2009-03-24-psalm-21-1-two-for-the-money" title="Source: Two For The Money">44</a></sup>. An old Greek translation of Proverbs adds a prayer for neither poverty nor wealth, which shows how early readers feared both ends <sup class="cite"><a href="#source-dialog" data-cite="2010-09-23-exodus-5-2-lxx-alterations" title="Source: LXX Alterations">45</a></sup>. Hold the goods of this life open-handed. They are tools for the King, and he keeps the title.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

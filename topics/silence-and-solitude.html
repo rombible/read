@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silence and Solitude</title>
+<meta name="description" content="The Bible treats being alone in two ways. Isolation is a danger, because God says it is not good for a person to be alone. Solitude is a school, because God meets people in the wilderness and speaks there. Jesus slips away to lonely places to pray, and the Spirit even takes him there to be tested. T">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Silence and Solitude</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Silence and Solitude</h1>
+    <p class="lead">The Bible treats being alone in two ways. Isolation is a danger, because God says it is not good for a person to be alone. Solitude is a school, because God meets people in the wilderness and speaks there. Jesus slips away to lonely places to pray, and the Spirit even takes him there to be tested. The quiet God gives is not emptiness but rest, and it comes with his presence. The study ends with a practice: seek solitude, refuse isolation, and let other people into the desert with you.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Alone is not good</h2></div><div class="section-body"><p>Genesis 2:18 is the first negative judgment in the Bible: it is not good for the man to be alone. The article reads the line as a statement about design, not mood. A person needs another person to bring about the community and harmony God intended from the start <sup class="cite"><a href="#source-dialog" data-cite="2007-01-01-genesis-2-18-affliction-the-gospel-at-work" title="Source: Dangerous Isolation">1</a></sup>.</p><figure class="pullquote"><blockquote>Isolation, from God and from others, was a terrifying, dangerous and ultimate fatal existence.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2007-01-01-genesis-2-18-affliction-the-gospel-at-work">Dangerous Isolation</a> <span class="refnum">[1]</span></figcaption></figure><p>Adam shows the pattern in action. He hears God in the garden, is afraid, and hides, and the Hebrew allows a bitter irony: the one who was not alone chooses to be alone <sup class="cite"><a href="#source-dialog" data-cite="2015-01-28-genesis-3-10-choosing-alone" title="Source: Choosing Alone">2</a></sup>. The same verse drives a study of loneliness and addiction, which finds that people reach for fixes when connection is missing <sup class="cite"><a href="#source-dialog" data-cite="2016-03-24-genesis-2-18-connection" title="Source: Connection">3</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The wilderness school</h2></div><div class="section-body"><p>Jesus goes to a lonely place, and the word is also translated wilderness <sup class="cite"><a href="#source-dialog" data-cite="2004-08-16-luke-4-42-lonely" title="Source: Lonely">4</a></sup>. Luke keeps the habit: Jesus often slips away to the lonely places to pray <sup class="cite"><a href="#source-dialog" data-cite="2007-03-28-luke-5-16-the-heart-of-darkness" title="Source: The Heart of Darkness">5</a></sup>. Matthew makes the purpose explicit. The Spirit takes him up, anago, into the wilderness to be tested <sup class="cite"><a href="#source-dialog" data-cite="2010-03-24-matthew-4-1-god-in-charge" title="Source: God In Charge">6</a></sup>. Solitude can be a place God sends a person, not only a place a person escapes to.</p><p>The wilderness in Hebrew is midbar, and the psalm asks whether God can prepare a table there <sup class="cite"><a href="#source-dialog" data-cite="2005-05-27-psalm-78-19-wilderness" title="Source: He Prepares A Table Before Me">7</a></sup>. The answer the psalmist gives is that nothing else satisfies hunger unless God sets that table <sup class="cite"><a href="#source-dialog" data-cite="2005-05-27-psalm-78-19-wilderness" title="Source: He Prepares A Table Before Me">7</a></sup>. The same verse speaks of waste places where no one can live, and the point stands <sup class="cite"><a href="#source-dialog" data-cite="2014-08-29-psalm-78-19-at-gods-table-2" title="Source: At God’s Table">8</a></sup>.</p><p>Moses describes the desert as a howling waste, and God found his people there, encircled them and guarded them like the pupil of his eye <sup class="cite"><a href="#source-dialog" data-cite="2005-06-16-deuteronomy-32-10-howling-waste" title="Source: Where We Cry">9</a></sup>. A photograph of that verse carries the same words <sup class="cite"><a href="#source-dialog" data-cite="2016-09-16-deuteronomy-32-10-the-song-of-moses" title="Source: The Song of Moses">10</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Grace in the wasteland</h2></div><div class="section-body"><p>Jeremiah says the people who survived the sword found grace in the wilderness. They were not looking for grace; they were looking for a way out <sup class="cite"><a href="#source-dialog" data-cite="2005-05-30-jeremiah-31-2-found" title="Source: What Was I Looking For?">11</a></sup>. Sand that moves like a living thing at the edge of the Sahara makes a fitting picture of a grace that acts first <sup class="cite"><a href="#source-dialog" data-cite="2019-04-08-jeremiah-31-2-who-is-stirring-the-sand" title="Source: Who Is Stirring the Sand?">12</a></sup>.</p><p>Psalm 63 sets its thirst in a dry land, ʾereṣ ṣāyôn, a parched wilderness <sup class="cite"><a href="#source-dialog" data-cite="2019-04-15-psalm-63-1-the-kingdom-attitude-1-2" title="Source: The Kingdom Attitude (1)">13</a></sup>. The earlier study of the same verse reads the desert as a picture of the soul <sup class="cite"><a href="#source-dialog" data-cite="2005-08-22-psalm-63-1-the-kingdom-attitude-1" title="Source: The Kingdom Attitude (1)">14</a></sup>. The wilderness is not only a punishment; it is also a place where the need becomes visible.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Quiet that is not empty</h2></div><div class="section-body"><p>Zephaniah says God is quiet in his love, and the Hebrew word harash means to be deliberately silent <sup class="cite"><a href="#source-dialog" data-cite="2004-02-04-zephaniah-3-17-quiet" title="Source: Quiet">15</a></sup>. Silence here is not absence. It is the calm of a person who loves and does not need to announce it.</p><p>Psalm 39 describes a silence that hurts: the psalmist holds his peace, and his sorrow grows worse <sup class="cite"><a href="#source-dialog" data-cite="2018-12-14-psalm-39-2-poetic-aspects" title="Source: Poetic Aspects">16</a></sup>. That is the silence of a man who has no words for the evil in front of him, not the silence of trust. Psalm 131 offers the other kind: a weaned child resting against its mother, stilled and quieted <sup class="cite"><a href="#source-dialog" data-cite="2005-09-12-psalm-131-2-nasb-shalom-on-display" title="Source: Shalom on display">17</a></sup>. Psalm 23 uses the word menuhah for still waters, from the root that also gives the name Noah <sup class="cite"><a href="#source-dialog" data-cite="2010-07-26-psalm-23-2-davids-ark" title="Source: David’s Ark">18</a></sup>.</p><p>Prayer itself is not always quiet. Luke says Jesus prayed very fervently, with sweat like drops of blood, and one writer insists that prayer is a time of wrestling and passion <sup class="cite"><a href="#source-dialog" data-cite="2009-09-04-luke-22-44-quiet-time" title="Source: Quiet Time">19</a></sup>. The disciples watch Jesus in that place and ask him to teach them to pray <sup class="cite"><a href="#source-dialog" data-cite="2018-05-07-luke-11-1-the-sublime-wilderness" title="Source: The Sublime Wilderness">20</a></sup>. Solitude gives the room for that struggle.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>The danger of isolation</h2></div><div class="section-body"><p>Psalm 18 pictures death as cords and ungodliness as a flash flood in a desert ravine, which comes fast and leaves no escape <sup class="cite"><a href="#source-dialog" data-cite="2015-12-19-psalm-18-4-death-in-the-desert" title="Source: Death in the Desert">21</a></sup>. Psalm 142 names the feeling underneath: to be overwhelmed is to sense that God is absent and that one is alone <sup class="cite"><a href="#source-dialog" data-cite="2016-02-29-psalm-142-3-heart-attack" title="Source: Heart Attack">22</a></sup>. That is the isolation Genesis warned about.</p><p>The answer is not self-reliance. Psalm 91 promises angels who guard, shamar, in all your ways <sup class="cite"><a href="#source-dialog" data-cite="2012-02-24-psalm-91-11-not-alone" title="Source: Not Alone">23</a></sup>. Psalm 28 says the Lord is a shield and that he helped, azar, when the psalmist called <sup class="cite"><a href="#source-dialog" data-cite="2017-06-23-psalm-28-7-a-call-to-arms" title="Source: A Call to Arms">24</a></sup>. The article adds a hard observation: God may leave a person to fight alone until that person knows the battle cannot be won by control <sup class="cite"><a href="#source-dialog" data-cite="2017-06-23-psalm-28-7-a-call-to-arms" title="Source: A Call to Arms">24</a></sup>.</p><p>Isolation also hardens direction. Revelation says let the one who does wrong still do wrong, because a person keeps walking the way he faces <sup class="cite"><a href="#source-dialog" data-cite="2014-07-12-revelation-22-11-end-of-the-line-3" title="Source: End of the Line">25</a></sup>. Psalm 119 tells the evildoers to leave, because company shapes the ability to keep God&#x27;s commands <sup class="cite"><a href="#source-dialog" data-cite="2013-11-20-psalm-119-115-necessary-retreat" title="Source: Necessary Retreat?">26</a></sup>. Grumbling and arguing do the same damage from inside <sup class="cite"><a href="#source-dialog" data-cite="2019-07-21-philippians-2-14-15-keeping-it-quiet" title="Source: Keeping It Quiet">27</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to be alone well</h2></div><div class="section-body"><p>Solitude has a purpose: to meet God, not to escape people. Jesus goes out to a lonely place and the crowds follow him there <sup class="cite"><a href="#source-dialog" data-cite="2004-08-16-luke-4-42-lonely" title="Source: Lonely">4</a></sup>. Jacob is left alone and wrestles until daybreak, and the encounter changes his name <sup class="cite"><a href="#source-dialog" data-cite="2019-09-10-genesis-32-24-the-un-me-verb" title="Source: The “Un-me” Verb">28</a></sup>. Moses is set in a cleft of rock and sees the back of God&#x27;s glory, a view from behind <sup class="cite"><a href="#source-dialog" data-cite="2020-09-08-exodus-33-21-23-the-view-from-behind" title="Source: The View from Behind">29</a></sup>.</p><p>Grace can find a person in the desert, as it found Hagar. The angel asks where she came from and where she is going, using the Hebrew word of surprise <sup class="cite"><a href="#source-dialog" data-cite="2009-06-04-genesis-16-8-whats-happening-here" title="Source: What’s Happening Here?">30</a></sup>. The lamb of God carries the sin of the world into the wilderness, which makes the desert a place of removal and not only of loss <sup class="cite"><a href="#source-dialog" data-cite="2006-05-04-john-1-29-a-goat-in-the-wilderness" title="Source: A Goat in the Wilderness">31</a></sup>. The bronze serpent is lifted up there, and the same lifting points to the cross <sup class="cite"><a href="#source-dialog" data-cite="2012-12-22-john-3-14-threads-2" title="Source: Threads (2)">32</a></sup>. To be cast from God&#x27;s presence is to be thrown into the desert, and David begs not to be sent there <sup class="cite"><a href="#source-dialog" data-cite="2015-09-25-ezekiel-3-1-egyptian-allusion" title="Source: Egyptian Allusion">33</a></sup>.</p><p>Solitude is not withdrawal from the world. Jesus prays that his followers stay in the world and be kept from the evil one <sup class="cite"><a href="#source-dialog" data-cite="2019-12-29-john-17-15-left-behind-3" title="Source: Left Behind">34</a></sup>. Baptism itself enters the water of Exodus, where a person trusts the Provider or meets judgment <sup class="cite"><a href="#source-dialog" data-cite="2004-10-25-mark-10-38-baptism-2" title="Source: Baptism">35</a></sup>. Peace with God does not remove trouble, so the desert is a place to be honest about it <sup class="cite"><a href="#source-dialog" data-cite="2009-03-01-peace" title="Source: Peace">36</a></sup>.</p><p>The psalms give words for the lonely night. Lamentations weeps with no comforter, and the article calls presence a ministry <sup class="cite"><a href="#source-dialog" data-cite="2020-10-12-lamentations-1-2-responsive-reading-with-emotion-please" title="Source: Responsive Reading (with Emotion, Please)">37</a></sup>. The psalmist compares himself to a pelican and an owl, both unclean birds of ruin <sup class="cite"><a href="#source-dialog" data-cite="2021-01-29-psalm-102-6-ornithology" title="Source: Ornithology">38</a></sup>. Abraham is led outside to count stars and asked whether one person counts in so much space <sup class="cite"><a href="#source-dialog" data-cite="2019-02-24-genesis-15-5-one-among-the-many" title="Source: One Among the Many">39</a></sup>. Esther&#x27;s king cannot sleep, and the writer sees the hand of God in that wakefulness <sup class="cite"><a href="#source-dialog" data-cite="2014-01-27-esther-6-1-the-god-of-sleep" title="Source: The God of Sleep">40</a></sup>. Paul writes that the Spirit knows the mind of God, and the little word but carries the whole hope <sup class="cite"><a href="#source-dialog" data-cite="2009-04-04-romans-8-27-wild-at-heart" title="Source: Wild At Heart">41</a></sup>. Even a market in Ashdod, where the desert grows strawberries, can be a place to notice grace <sup class="cite"><a href="#source-dialog" data-cite="2017-12-01-israel-turning-the-desert-into-milk-and-honey-and-strawberries" title="Source: Israel: Turning the Desert into Milk and Honey and Strawberries">42</a></sup>.</p><p>So take the lonely place on purpose, and take it as a place to pray. Keep the phone off and the door open to God. Then come back, because solitude that never returns becomes the isolation Genesis calls not good.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

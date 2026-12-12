@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kingdom of God</title>
+<meta name="description" content="The kingdom of God is the rule of a king over a people who belong to him. The articles trace that rule from the Old Testament picture of a king and his treasure to the prayer that asks the kingdom to come. They describe citizens whose conduct shows where their loyalty lies, servants who trade with w">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Kingdom of God</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Kingdom of God</h1>
+    <p class="lead">The kingdom of God is the rule of a king over a people who belong to him. The articles trace that rule from the Old Testament picture of a king and his treasure to the prayer that asks the kingdom to come. They describe citizens whose conduct shows where their loyalty lies, servants who trade with what the king gave them, and a throne won at the cross. The practice is to seek the kingdom first and to live as people who answer to its king.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A king and his treasure</h2></div><div class="section-body"><p>The Old Testament background of the kingdom is a king with a treasure. Peter calls the people of God a possession, and the word carries the sense of a king&#x27;s valued treasure rather than a piece of property <sup class="cite"><a href="#source-dialog" data-cite="2003-02-09-i-peter-2-9-possession" title="Source: Possession">1</a></sup>. Deuteronomy 17:15 puts the choice of a king in God&#x27;s hands, not in the hands of the people who want one <sup class="cite"><a href="#source-dialog" data-cite="2004-09-17-deuteronomy-17-15-11666-2" title="Source: Chooses">2</a></sup>. David, the greatest of Israel&#x27;s kings, still rejoiced in the strength God gave rather than in his own arm <sup class="cite"><a href="#source-dialog" data-cite="2011-01-26-psalm-21-1-ruling-power" title="Source: Ruling Power">3</a></sup>.</p><p>Daniel shows what happens when a king forgets that order. Nebuchadnezzar hears from heaven that sovereignty has been removed from him <sup class="cite"><a href="#source-dialog" data-cite="2005-04-09-daniel-4-31-sovereignty-2" title="Source: Recognizing and Honoring Authority">4</a></sup>. The lesson of the book is that the greater God gives and takes rule as he pleases <sup class="cite"><a href="#source-dialog" data-cite="2005-04-09-daniel-4-31-sovereignty-2" title="Source: Recognizing and Honoring Authority">4</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Your kingdom come</h2></div><div class="section-body"><p>The prayer Jesus taught contains the only request in the New Testament for the kingdom to come <sup class="cite"><a href="#source-dialog" data-cite="2009-02-24-matthew-6-10-age-to-age" title="Source: Age To Age">5</a></sup>. That raises the question the article asks: if the kingdom is already here whenever a person keeps Torah, why pray for it to come <sup class="cite"><a href="#source-dialog" data-cite="2009-02-24-matthew-6-10-age-to-age" title="Source: Age To Age">5</a></sup>? The answer must include a future arrival that the present obedience does not exhaust <sup class="cite"><a href="#source-dialog" data-cite="2010-03-05-thy-kingdom-come-the-war-of-values" title="Source: Thy Kingdom Come: The War of Values">6</a></sup>.</p><p>Jesus began his preaching with the same announcement: repent, because the kingdom of heaven is near <sup class="cite"><a href="#source-dialog" data-cite="2018-04-02-matthew-4-17-circumlocutions" title="Source: Circumlocutions">7</a></sup>. The nearness is the reason to turn, not a detail to pass over <sup class="cite"><a href="#source-dialog" data-cite="2018-04-02-matthew-4-17-circumlocutions" title="Source: Circumlocutions">7</a></sup>. The Sermon on the Mount adds the order of search: seek first the kingdom and his righteousness, and the other things follow <sup class="cite"><a href="#source-dialog" data-cite="2007-09-15-matthew-6-33-where-to-look" title="Source: Where to Look">8</a></sup>. The psalmist knew the same pull when he heard the call to seek the face of God <sup class="cite"><a href="#source-dialog" data-cite="2006-12-19-psalm-27-8-the-call-to-worship" title="Source: The Call to Worship">9</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Citizens under a rule</h2></div><div class="section-body"><p>Paul describes two kinds of people in political terms. Those in the kingdom submit freely to God&#x27;s rule over every part of life and enjoy the promises of the covenant <sup class="cite"><a href="#source-dialog" data-cite="2008-04-03-ephesians-2-12-the-politics-of-paul" title="Source: The Politics of Paul">10</a></sup>. Those outside are still ruled, but by powers that leave them without hope <sup class="cite"><a href="#source-dialog" data-cite="2008-04-03-ephesians-2-12-the-politics-of-paul" title="Source: The Politics of Paul">10</a></sup>.</p><figure class="pullquote"><blockquote>Worship is our prostrated declaration that God will prevail, that His justice will come, that His kingdom will reign and that His Son will return.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2007-01-20-hebrews-11-21-the-greek-equivalent">The Greek Equivalent</a> <span class="refnum">[11]</span></figcaption></figure><p>Citizenship in heaven changes how a person waits on earth <sup class="cite"><a href="#source-dialog" data-cite="2011-04-22-philippians-3-20-heaven-on-earth-2" title="Source: Heaven on Earth">12</a></sup>. Psalm 39:13 draws the line at sin: people who belong to the kingdom grow sick when sin is present in their lives <sup class="cite"><a href="#source-dialog" data-cite="2008-11-14-psalm-39-13-searing-stares" title="Source: Searing Stares">13</a></sup>. Israel was called a kingdom of priests and a holy nation, a vocation that shaped the whole idea <sup class="cite"><a href="#source-dialog" data-cite="2009-10-13-exodus-19-6-the-big-picture-2" title="Source: The Big Picture">14</a></sup>. The same verse gives women and men a share in that priestly service <sup class="cite"><a href="#source-dialog" data-cite="2010-01-08-exodus-19-6-the-gender-eraser" title="Source: The Gender Eraser">15</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Servants of the King</h2></div><div class="section-body"><p>The parable of the nobleman turns the kingdom into a job. The Greek verb pragmateuomai means to be busy in trade, so the servants are told to take care of business with what the king left them <sup class="cite"><a href="#source-dialog" data-cite="2006-08-31-luke-19-13-taking-care-of-business" title="Source: Taking Care of Business">16</a></sup>. The servant who risks nothing loses what he had, and it goes to the one who risked the most <sup class="cite"><a href="#source-dialog" data-cite="2006-08-31-luke-19-13-taking-care-of-business" title="Source: Taking Care of Business">16</a></sup>.</p><p>A servant of the King must keep the ego small. Every image of success that does not lead to the cross points the wrong way <sup class="cite"><a href="#source-dialog" data-cite="2005-12-05-1-timothy-6-11-which-direction-to-run" title="Source: Which Direction To Run?">17</a></sup>. Micah 6:8 makes humility a requirement that reaches heart, soul, mind, strength and relationships <sup class="cite"><a href="#source-dialog" data-cite="2007-05-16-micah-6-8-before-a-fall" title="Source: Before A Fall">18</a></sup>. Naaman put his pride aside because he needed the touch of God, and the story keeps that order <sup class="cite"><a href="#source-dialog" data-cite="2011-07-31-2-kings-5-13-the-simple-life" title="Source: The Simple Life">19</a></sup>.</p><p>Jesus also set a condition on fitness for the kingdom. A person who puts a hand to the plow and looks back is not fit for it <sup class="cite"><a href="#source-dialog" data-cite="2014-04-02-luke-9-62-face-forward" title="Source: Face Forward?">20</a></sup>. The plow does not care about the field behind it <sup class="cite"><a href="#source-dialog" data-cite="2014-04-02-luke-9-62-face-forward" title="Source: Face Forward?">20</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Power, cross and throne</h2></div><div class="section-body"><p>The kingdom does not display power in the way kings usually do. The cross, an instrument of death, became the sign that death no longer rules <sup class="cite"><a href="#source-dialog" data-cite="2013-01-27-2-kings-21-4-midrash-and-remez-2" title="Source: Midrash and Remez">21</a></sup>. Genesis 49:10 points to Shiloh, the one whose rule does not end, and Paul says the Messiah must reign until every enemy is under his feet <sup class="cite"><a href="#source-dialog" data-cite="2013-03-22-genesis-49-10-and-he-shall-reign-for-ever-and-ever" title="Source: And He Shall Reign For Ever and Ever">22</a></sup>. In the end the Messiah hands the kingdom to the Father, and the rule of God is complete <sup class="cite"><a href="#source-dialog" data-cite="2015-05-10-1-corinthians-15-20-28-whose-kingdom" title="Source: Whose Kingdom?">23</a></sup>.</p><p>The promise to the one who overcomes is a seat on the throne <sup class="cite"><a href="#source-dialog" data-cite="2013-12-25-revelation-3-21-and-the-winner-is" title="Source: And the Winner Is . . .">24</a></sup>. Jacob worshipped while he leaned on his staff, which is a prostrate declaration that God will prevail <sup class="cite"><a href="#source-dialog" data-cite="2007-01-20-hebrews-11-21-the-greek-equivalent" title="Source: The Greek Equivalent">11</a></sup>. Worship and rule belong together, because the one who bows is the one who is finally safe <sup class="cite"><a href="#source-dialog" data-cite="2007-01-20-hebrews-11-21-the-greek-equivalent" title="Source: The Greek Equivalent">11</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to live under the King</h2></div><div class="section-body"><p>Amos calls the reader to prepare to meet God, and the call has not gone out of date <sup class="cite"><a href="#source-dialog" data-cite="2010-10-05-amos-4-12-the-royal-invitation" title="Source: The Royal Invitation">25</a></sup>. Isaiah warns that hands full of blood make prayer useless, so conduct comes before words <sup class="cite"><a href="#source-dialog" data-cite="2013-10-24-isaiah-1-15-ineffective-prayer" title="Source: Ineffective Prayer">26</a></sup>. Love of neighbor cannot be left out of confession, because a private apology to God does not settle a public wrong <sup class="cite"><a href="#source-dialog" data-cite="2015-09-18-leviticus-19-18-ignoring-leviticus-1918" title="Source: Ignoring Leviticus 19:18">27</a></sup>.</p><p>Elijah learned that God is not only in the display of power. He is also the sound of thin silence <sup class="cite"><a href="#source-dialog" data-cite="2015-10-30-1-kings-19-12-the-sixth-sense" title="Source: The Sixth Sense">28</a></sup>. Paul says that faithlessness is about behaviour and not only about belief, so the kingdom measures conduct <sup class="cite"><a href="#source-dialog" data-cite="2018-08-06-2-timothy-2-13-the-fall-2" title="Source: The Fall">29</a></sup>. Jesus ties love to obedience: if you love me, keep my commandments <sup class="cite"><a href="#source-dialog" data-cite="2018-08-29-john-14-15-bates-and-switch" title="Source: Bates and Switch">30</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>The archive around the theme</h2></div><div class="section-body"><p>The topic also holds texts that shaped the language of the kingdom. Ruth&#x27;s story shows a plan that reaches past the people in it <sup class="cite"><a href="#source-dialog" data-cite="2006-05-15-ruth-2-3-random-accidents" title="Source: Random Accidents?">31</a></sup>. Genesis 4:7 uses mashal for the rule that sin wanted over Cain <sup class="cite"><a href="#source-dialog" data-cite="2009-06-22-genesis-4-7-the-will-to-power" title="Source: The Will To Power">32</a></sup>. Wisdom invites a person to hear secrets fit for a king <sup class="cite"><a href="#source-dialog" data-cite="2007-07-05-proverbs-8-6-fit-for-a-king-2" title="Source: Fit For A King">33</a></sup>. Psalm 1:1 pictures the standing that a subject takes before a ruler <sup class="cite"><a href="#source-dialog" data-cite="2006-11-17-psalm-1-1-pauls-psalm" title="Source: Paul’s Psalm">34</a></sup>, and Isaiah 12:6 calls Zion to shout because the Holy One is in her midst <sup class="cite"><a href="#source-dialog" data-cite="2005-07-15-isaiah-12-6-a-word-like-no-other" title="Source: A Word Like No Other">35</a></sup>.</p><p>Other pieces apply the rule to money and daily work <sup class="cite"><a href="#source-dialog" data-cite="2009-07-27-kingdom-economics-by-john-thorman" title="Source: Kingdom Economics by John Thorman">36</a></sup>, to the parable of the nobleman <sup class="cite"><a href="#source-dialog" data-cite="2010-05-12-a-parable" title="Source: A Parable">37</a></sup>, and to the way the good news reveals God&#x27;s righteousness <sup class="cite"><a href="#source-dialog" data-cite="2014-09-23-romans-1-17-small-additions-1" title="Source: Small Additions (1)">38</a></sup>. A few are studies of kings who failed, from Saul and David to Solomon and Hezekiah <sup class="cite"><a href="#source-dialog" data-cite="2016-03-27-2-kings-20-6-the-hezekiah-syndrome" title="Source: The Hezekiah Syndrome">39</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2016-11-29-1-kings-2-8-9-death-wish" title="Source: Death Wish">40</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2017-02-05-1-kings-3-1-spiritualizing-solomon" title="Source: Spiritualizing Solomon">41</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2017-02-24-1-kings-5-4-rebuking-the-devil" title="Source: Rebuking the Devil">42</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2017-04-26-2-samuel-11-8-really" title="Source: Really?">43</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2017-06-01-2-kings-2-9-the-true-parent" title="Source: The True Parent">44</a></sup>. Their failures show what a true king must be.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seed and Harvest</title>
+<meta name="description" content="Sowing and reaping is the Bible&#x27;s picture of cause and effect. A field, a seed and a harvest carry the whole moral order: what you plant grows, and what you leave undone shows at the end. The archive uses the picture for blessing, for judgment, for patience and for the seed promised to Abraham. The ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Seed and Harvest</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Seed and Harvest</h1>
+    <p class="lead">Sowing and reaping is the Bible&#x27;s picture of cause and effect. A field, a seed and a harvest carry the whole moral order: what you plant grows, and what you leave undone shows at the end. The archive uses the picture for blessing, for judgment, for patience and for the seed promised to Abraham. The last promise is not about grain at all.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>The first law</h2></div><div class="section-body"><p>Hosea gives the rule in one line: sow righteousness and reap kindness, or plow wickedness and reap injustice <sup class="cite"><a href="#source-dialog" data-cite="2011-04-09-hosea-10-12-13-the-first-law-of-production" title="Source: The First Law of Production">1</a></sup>. Paul says the same to Galatia and adds that God is not mocked <sup class="cite"><a href="#source-dialog" data-cite="2012-01-16-galatians-6-7-the-nose-knows" title="Source: The Nose Knows">2</a></sup>. The order of the field is fixed, and no one escapes it.</p><figure class="pullquote"><blockquote>The first law of production: you reap what you sow.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2011-04-09-hosea-10-12-13-the-first-law-of-production">The First Law of Production</a> <span class="refnum">[1]</span></figcaption></figure><p>Eliphaz applies the rule too neatly. He tells Job that the innocent never perish and the wicked always lose, and the article calls his ethical theory insufficient <sup class="cite"><a href="#source-dialog" data-cite="2025-05-05-job-4-7-8-insufficient-evidence" title="Source: Insufficient Evidence">3</a></sup>. The harvest is real, but the timing and the measure belong to God, not to the observer.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The field you walk in</h2></div><div class="section-body"><p>The field also names the company a person keeps. Solomon says the companion of fools will suffer harm, and the wise walk where the wise feed <sup class="cite"><a href="#source-dialog" data-cite="2006-12-12-proverbs-13-20-in-the-field" title="Source: In the Field">4</a></sup>. Seed clings to cloth. David asks that no worthless thing fasten its grip on him, and the article uses the sticky seeds of a weedy field to show how attachment works <sup class="cite"><a href="#source-dialog" data-cite="2004-03-05-psalm-101-3-fasten" title="Source: Fasten">5</a></sup>.</p><p>Places shape people. Esau becomes a man of the field while Jacob lives in tents, and the article reads the difference as a choice about identity <sup class="cite"><a href="#source-dialog" data-cite="2018-10-14-genesis-25-27-identity-crisis" title="Source: Identity Crisis">6</a></sup>. The field is where character is grown.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Planted by God</h2></div><div class="section-body"><p>The first garden is God&#x27;s planting. He plants in Eden and places the man there, and the verb for planting means to fix and establish <sup class="cite"><a href="#source-dialog" data-cite="2009-05-23-genesis-2-8-what-does-it-say" title="Source: What Does It Say?">7</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2016-02-21-genesis-2-8-elephant-questions" title="Source: Elephant Questions">8</a></sup>. The same word carries delight: a garden made for pleasure as well as for food <sup class="cite"><a href="#source-dialog" data-cite="2009-11-12-genesis-2-8-double-your-pleasure" title="Source: Double Your Pleasure">9</a></sup>.</p><p>Two trees grew in that soil, and the article asks why God planted both of them <sup class="cite"><a href="#source-dialog" data-cite="2020-09-03-genesis-2-8-9-roots" title="Source: Roots">10</a></sup>. The question stays open. What the story shows is that soil supports what is placed in it, and that a garden is a decision before it is a place.</p><p>Jeremiah tells the exiles to build houses and plant gardens in Babylon, because life continues in a foreign field <sup class="cite"><a href="#source-dialog" data-cite="2017-09-03-jeremiah-29-5-7-hitchhikers-guide-to-babylon-2" title="Source: Hitchhiker’s Guide to Babylon (2)">11</a></sup>. God himself promises to sow Israel and Judah with the seed of man and beast, and to watch over the planting <sup class="cite"><a href="#source-dialog" data-cite="2016-11-22-jeremiah-31-27-28-the-father-is-alert" title="Source: The Father Is Alert">12</a></sup>. The covenant with Abraham runs through the same word, because the promise is to his seed <sup class="cite"><a href="#source-dialog" data-cite="2019-07-31-genesis-17-7-the-covenant" title="Source: The Covenant">13</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Roots and fruit</h2></div><div class="section-body"><p>A plant that God did not plant will be pulled up <sup class="cite"><a href="#source-dialog" data-cite="2004-04-24-matthew-15-13-rooted-up" title="Source: Rooted up">14</a></sup>. Jesus says the same of hearers with no root: affliction comes, and they fall away <sup class="cite"><a href="#source-dialog" data-cite="2007-10-28-mark-4-17-roots-and-riddles" title="Source: Roots and Riddles">15</a></sup>. The gardener in Luke asks for one more year, which makes patience part of the harvest <sup class="cite"><a href="#source-dialog" data-cite="2011-03-09-luke-13-9-the-patient-gardener" title="Source: The Patient Gardener">16</a></sup>.</p><p>Weeds need no planting. The worry of the world and the deceit of riches choke the word until it becomes unfruitful <sup class="cite"><a href="#source-dialog" data-cite="2011-03-17-matthew-13-22-in-the-long-run" title="Source: In The Long Run">17</a></sup>. Birth language joins the picture: to be born from above is to begin a life that a seed begins, not a decision that a person makes once <sup class="cite"><a href="#source-dialog" data-cite="2013-02-06-john-3-3-the-evangelical-mantra" title="Source: The Evangelical Mantra">18</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Harvest, blessing and loss</h2></div><div class="section-body"><p>Birds neither sow nor reap, and the Father still feeds them <sup class="cite"><a href="#source-dialog" data-cite="2007-04-15-matthew-6-26-bird-brained" title="Source: Bird-brained">19</a></sup>. Grass is dressed today and thrown into the oven tomorrow <sup class="cite"><a href="#source-dialog" data-cite="2004-04-19-matthew-6-30-grass" title="Source: Grass">20</a></sup>. Rain in harvest ruins the crop, and Solomon uses the image for honor given to a fool <sup class="cite"><a href="#source-dialog" data-cite="2007-05-31-proverbs-26-1-the-academy-awards" title="Source: The Academy Awards">21</a></sup>.</p><p>Blessing overtakes the one who listens, as a harvest overtakes the reaper <sup class="cite"><a href="#source-dialog" data-cite="2008-05-14-deuteronomy-28-2-capital-gains" title="Source: Capital Gains">22</a></sup>. Disaster also grows from the inside: Israel is destroyed because it perverts itself, not because a foreign army is stronger <sup class="cite"><a href="#source-dialog" data-cite="2010-09-02-hosea-13-9-fallen-fences" title="Source: Fallen Fences">23</a></sup>. The gleanings of a vineyard were never free, and grace has a cost that the proud forget <sup class="cite"><a href="#source-dialog" data-cite="2014-07-08-mysterious-left-overs" title="Source: Mysterious Left-overs">24</a></sup>.</p><p>The psalms hold sorrow and harvest together. Those who sow in tears will reap with a song, and the promise rests on the history of a nation that has suffered for centuries <sup class="cite"><a href="#source-dialog" data-cite="2023-06-29-psalm-126-5-a-history-of-hope" title="Source: A History of Hope">25</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2025-08-13-psalm-126-5-a-history-of-hope-rewind" title="Source: A History of Hope Rewind">26</a></sup>. Isaiah asks why a people already beaten would want another blow <sup class="cite"><a href="#source-dialog" data-cite="2023-07-09-isaiah-1-5-location-affliction" title="Source: Location Affliction">27</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Measure for measure</h2></div><div class="section-body"><p>The rabbis called the rule middah k&#x27;neged middah, measure for measure, and used it to read the events of a year <sup class="cite"><a href="#source-dialog" data-cite="2011-12-30-measure-for-measure-4" title="Source: Measure for Measure">28</a></sup>. Money follows the same logic. The tithe had several portions and several purposes, and the article refuses to reduce it to one percentage <sup class="cite"><a href="#source-dialog" data-cite="2010-04-06-more-on-tithing" title="Source: More on Tithing">29</a></sup>.</p><p>Testing is not the same as sin. Paul&#x27;s word for temptation comes from a root that means to puncture for the sake of testing quality <sup class="cite"><a href="#source-dialog" data-cite="2007-03-08-corinthians-10-13-puncture-wounds" title="Source: Puncture Wounds">30</a></sup>. The field of the mind is planted too: whatever is true and honorable is the seed to sow there <sup class="cite"><a href="#source-dialog" data-cite="2006-07-02-philippians-4-8-practicing-hesed-1-no-limits" title="Source: Practicing Hesed (1): No Limits">31</a></sup>.</p><p>Time belongs to the same order. Ecclesiastes says there is a season for every event, and the article warns against reading the verse as a calendar of fate <sup class="cite"><a href="#source-dialog" data-cite="2015-07-15-ecclesiastes-3-1-8-now-or-never" title="Source: Now or Never">32</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2020-02-11-ecclesiastes-3-1-8-now-or-never-rewind" title="Source: Now or Never – Rewind">33</a></sup>. Shepherds kept watch in the fields by night, which places the birth of the Messiah inside the feasts of God rather than the solar year <sup class="cite"><a href="#source-dialog" data-cite="2009-12-23-luke-2-8-the-reason-for-the-season" title="Source: The Reason for the Season">34</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>The seed that is a person</h2></div><div class="section-body"><p>The word zera can mean grain or a descendant, and translations that flatten it lose the link between the two <sup class="cite"><a href="#source-dialog" data-cite="2020-11-10-genesis-22-17-alter-ations" title="Source: Alter-ations">35</a></sup>. Psalm 102 keeps the noun singular: not descendants but a descendant, one line and one heir <sup class="cite"><a href="#source-dialog" data-cite="2021-02-25-psalm-102-28-the-end-5" title="Source: The End">36</a></sup>. Paul reads the promise to Abraham the same way and calls God the one who gives life to the dead <sup class="cite"><a href="#source-dialog" data-cite="2010-02-08-romans-4-17-a-rabbi-in-the-writing" title="Source: A Rabbi In The Writing">37</a></sup>.</p><p>Blood in a field marks the other side of the story. Cain kills Abel in a field, and the first harvest of violence grows from a place meant for food <sup class="cite"><a href="#source-dialog" data-cite="2010-01-03-genesis-4-8-the-story-in-the-story" title="Source: The Story in the Story">38</a></sup>. A photo of friends in a field closes the range of the word, from murder to company <sup class="cite"><a href="#source-dialog" data-cite="2012-02-27-friends-in-the-field" title="Source: Friends in the Field">39</a></sup>.</p></div></section>
+<section class="section" id="s8"><div class="section-head"><span class="num">8</span><h2>How to farm</h2></div><div class="section-body"><p>Choose the field before you choose the seed. Walk where wisdom feeds, and keep worthless things from fastening on you <sup class="cite"><a href="#source-dialog" data-cite="2006-12-12-proverbs-13-20-in-the-field" title="Source: In the Field">4</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2004-03-05-psalm-101-3-fasten" title="Source: Fasten">5</a></sup>. Plant what belongs to God&#x27;s character in your mind <sup class="cite"><a href="#source-dialog" data-cite="2006-07-02-philippians-4-8-practicing-hesed-1-no-limits" title="Source: Practicing Hesed (1): No Limits">31</a></sup>.</p><p>Then wait for the year the gardener asks for. Pruning and feeding are not waste; they are the patience that makes fruit possible <sup class="cite"><a href="#source-dialog" data-cite="2011-03-09-luke-13-9-the-patient-gardener" title="Source: The Patient Gardener">16</a></sup>. Take hyssop, the small bitter plant used to put blood on the door, as the picture of a clean start <sup class="cite"><a href="#source-dialog" data-cite="2026-01-23-exodus-12-22-plant-life" title="Source: Plant Life">40</a></sup>.</p><p>Keep the Sabbath as a boundary on work, because a field can become a master <sup class="cite"><a href="#source-dialog" data-cite="2015-07-11-exodus-20-8-the-creative-sabbath-1" title="Source: The Creative Sabbath (1)">41</a></sup>. Do not add to the word or take from it, and the harvest will not be a crop of your own invention <sup class="cite"><a href="#source-dialog" data-cite="2020-05-03-deuteronomy-4-2-absolute-relativity" title="Source: Absolute Relativity">42</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

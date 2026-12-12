@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freedom and Slavery</title>
+<meta name="description" content="The Bible does not treat freedom as doing what you like. Greek thought made freedom a private self-determination, while Scripture calls it a gift held under God&#x27;s authority. The Son sets a person free, and that freedom is a path inside the law rather than a release from all limits. Sin, appetite, mo">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Freedom and Slavery</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Freedom and Slavery</h1>
+    <p class="lead">The Bible does not treat freedom as doing what you like. Greek thought made freedom a private self-determination, while Scripture calls it a gift held under God&#x27;s authority. The Son sets a person free, and that freedom is a path inside the law rather than a release from all limits. Sin, appetite, money and idolatry are the real masters, and they are served by a culture that sells control. The free person chooses the good, serves others, and lives as a guest in a world that is not home.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Two kinds of freedom</h2></div><div class="section-body"><p>In Greek culture, and in ours, freedom means independent self-determination <sup class="cite"><a href="#source-dialog" data-cite="2004-07-10-john-8-32-free-3" title="Source: Free">1</a></sup>. Freedom becomes a synonym for the absence of restraint <sup class="cite"><a href="#source-dialog" data-cite="2011-10-30-john-8-36-a-reasonable-conclusion" title="Source: A Reasonable Conclusion">2</a></sup>. The Bible starts somewhere else. Liberty is a gift that a person holds under the authority of God, so a free person is still answerable <sup class="cite"><a href="#source-dialog" data-cite="2005-03-09-1-corinthians-6-12-mastered" title="Source: Mastered">3</a></sup>.</p><p>Paul called himself a slave, owned by another and given a task <sup class="cite"><a href="#source-dialog" data-cite="2020-03-10-romans-1-1-pauls-business-card" title="Source: Paul’s Business Card">4</a></sup>. Even the pagan world knew the difference: Aristotle held that slaves had no part in the state <sup class="cite"><a href="#source-dialog" data-cite="2015-08-20-2-peter-1-1-kingdom-status" title="Source: Kingdom Status">5</a></sup>. The question is never whether a person serves a master, but which one.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The sentence lifted</h2></div><div class="section-body"><p>The freedom Jesus offers is not a mood of independence. The words are conditional: if the Son makes you free, then you are free indeed <sup class="cite"><a href="#source-dialog" data-cite="2004-09-29-john-8-36-if" title="Source: If">6</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2004-12-10-john-8-36-indeed" title="Source: Indeed">7</a></sup>. A person who did not choose the release still receives it, and that is the point <sup class="cite"><a href="#source-dialog" data-cite="2016-11-11-john-8-32-getting-it-right" title="Source: Getting It Right">8</a></sup>.</p><p>This freedom lives inside the law, which establishes and secures it <sup class="cite"><a href="#source-dialog" data-cite="2023-05-19-john-8-36-freedom-by-choice" title="Source: Freedom By Choice">9</a></sup>. The old debate about freedom as pure choice misses the mark, because choice for its own sake is not liberty <sup class="cite"><a href="#source-dialog" data-cite="2026-01-20-john-8-36-choosing" title="Source: Choosing">10</a></sup>. Romans 8 opens with the verdict that there is now no condemnation, and a lifted sentence is the ground of a free walk <sup class="cite"><a href="#source-dialog" data-cite="2009-07-11-romans-8-1-conclusions" title="Source: Conclusions">11</a></sup>. The believer is released from the law in order to serve in newness of spirit <sup class="cite"><a href="#source-dialog" data-cite="2018-04-20-romans-7-5-6-this-one-is-not-for-you-3" title="Source: This One Is Not For You (3)">12</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Freedom is a path</h2></div><div class="section-body"><p>The rabbis read the tablets as a wordplay: do not read engraved, but freedom, because only the person who labours in the Torah is free <sup class="cite"><a href="#source-dialog" data-cite="2009-04-28-exodus-32-16-changing-vowels" title="Source: Changing Vowels">13</a></sup>. James calls the law a law of liberty, and he expects it to end in feet on the ground <sup class="cite"><a href="#source-dialog" data-cite="2005-10-12-james-1-25-minimal-maxims" title="Source: Minimal Maxims">14</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2012-10-06-free-to-do" title="Source: Free to Do">15</a></sup>. Paul joins the two ideas when he tells the Galatians that they were called to freedom in order to serve one another <sup class="cite"><a href="#source-dialog" data-cite="2008-04-01-galatians-5-13-the-hebrew-connection" title="Source: The Hebrew Connection">16</a></sup>.</p><p>The Sabbath is a weekly school of that freedom. Israel is told to remember the day in Exodus and to guard it in Deuteronomy, and both verbs matter <sup class="cite"><a href="#source-dialog" data-cite="2011-04-24-deuteronomy-5-12-two-for-one" title="Source: Two for One">17</a></sup>. The command interrupts the endless desire to work, shop, travel and be entertained <sup class="cite"><a href="#source-dialog" data-cite="2010-01-09-exodus-20-8-how-to-forget" title="Source: How to Forget">18</a></sup>. Keeping it is what the people of God do, and it builds a week around rest instead of production <sup class="cite"><a href="#source-dialog" data-cite="2013-09-27-exodus-20-8-what-to-do-during-what-not-to-do" title="Source: What to Do During What Not to Do">19</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>What actually enslaves</h2></div><div class="section-body"><p>The New Testament names the masters plainly. Fleshly desires war against the soul <sup class="cite"><a href="#source-dialog" data-cite="2006-02-23-1-peter-2-11-what-boils-over" title="Source: What Boils Over">20</a></sup>, and a mind set on them ends in death <sup class="cite"><a href="#source-dialog" data-cite="2009-02-07-romans-12-2-combat-questions" title="Source: COMBAT QUESTIONS">21</a></sup>. Money is a threat that promises safety and keeps nothing after death <sup class="cite"><a href="#source-dialog" data-cite="2021-05-05-psalm-49-16-17-the-threat-of-money" title="Source: The Threat of Money">22</a></sup>. Idolatry turns a people into a commodity to be traded, as Israel learned in the days of the judges <sup class="cite"><a href="#source-dialog" data-cite="2008-11-25-judges-10-7-commodity-exchange" title="Source: Commodity Exchange">23</a></sup>.</p><p>Politics can do the same. A people who lose their bearings will ask for a new Pharaoh, even one appointed by God <sup class="cite"><a href="#source-dialog" data-cite="2020-10-06-a-readers-request" title="Source: A Reader’s Request Back to the Golden Calf">24</a></sup>. Exile is the long form of that lesson, and Jeremiah tells the exiles to seek the peace of the city where they live <sup class="cite"><a href="#source-dialog" data-cite="2017-09-08-jeremiah-29-5-7-hitchhikers-guide-to-babylon-6" title="Source: Hitchhiker’s Guide to Babylon (6)">25</a></sup>. A heart that turns back twice is not free, whatever it claims <sup class="cite"><a href="#source-dialog" data-cite="2021-06-25-psalm-78-57-twice-turning" title="Source: Twice Turning">26</a></sup>. The pleasure principle promises ease and leaves a nation in continual crisis <sup class="cite"><a href="#source-dialog" data-cite="2025-09-01-exodus-5-22-23-the-pleasure-principle-2" title="Source: The Pleasure Principle">27</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Slaves in the house</h2></div><div class="section-body"><p>The letter to Philemon treats a runaway slave as a brother, and Paul refuses to command what love should ask <sup class="cite"><a href="#source-dialog" data-cite="2019-04-18-philemon-1-8-9a-authority-and-commitment" title="Source: Authority and Commitment">28</a></sup>. The world of that letter saw a slave as valuable only while the master controlled him <sup class="cite"><a href="#source-dialog" data-cite="2022-01-19-philemon-1-11-the-annual-review" title="Source: The Annual Review">29</a></sup>. Jesus reverses the measure: the servant who has done his duty is still an unworthy servant, and that is freedom from pride <sup class="cite"><a href="#source-dialog" data-cite="2005-11-18-luke-17-10-debts-and-debtors" title="Source: Debts and Debtors">30</a></sup>.</p><p>The law question runs through the topic. Some asked whether the old law still binds a believer after the cross <sup class="cite"><a href="#source-dialog" data-cite="2007-11-24-deuteronomy-28-58-the-law" title="Source: The Law">31</a></sup>. Paul answers with a change of ownership rather than a change of master: the person who died to the law now belongs to another <sup class="cite"><a href="#source-dialog" data-cite="2018-04-20-romans-7-5-6-this-one-is-not-for-you-3" title="Source: This One Is Not For You (3)">12</a></sup>. Romans 7 describes the struggle from inside, and the cry for rescue comes before the thanks <sup class="cite"><a href="#source-dialog" data-cite="2016-06-22-romans-7-24-the-rational-man" title="Source: The Rational Man">32</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2017-06-18-romans-7-24-disconnection" title="Source: Disconnection">33</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Living free</h2></div><div class="section-body"><p>The free person speaks to God without a mediator of fear, because access is the first freedom granted <sup class="cite"><a href="#source-dialog" data-cite="2006-08-13-hebrews-4-16-the-believers-first-amendment" title="Source: The Believer’s First Amendment">34</a></sup>. The Hebrew verb for choosing means to take a keen look and then decide, so choice is an act of attention <sup class="cite"><a href="#source-dialog" data-cite="2010-10-31-deuteronomy-30-19-8049-2" title="Source: Picking A Winner">35</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2021-11-02-deuteronomy-30-19-pick-one" title="Source: Pick One">36</a></sup>. Not everything permitted is useful, and that distinction keeps liberty from becoming licence <sup class="cite"><a href="#source-dialog" data-cite="2003-01-08-i-cor-10-23-expedient" title="Source: Expedient">37</a></sup>.</p><p>Freedom also has a shape. Conformity to God&#x27;s order is not a dirty word, because the alternative is conformity to the age <sup class="cite"><a href="#source-dialog" data-cite="2022-08-01-psalm-71-2-biblical-conformity" title="Source: Biblical Conformity">38</a></sup>. The prophets measured a society by how it treated the weak, and a free people is judged by the same rule <sup class="cite"><a href="#source-dialog" data-cite="2015-12-17-proverbs-19-20-fifty-years-too-late-again" title="Source: Fifty Years Too Late – Again">39</a></sup>. God&#x27;s power over life and death is the reason a person can let go of control <sup class="cite"><a href="#source-dialog" data-cite="2007-01-30-deuteronomy-32-39-palm-or-fist" title="Source: Palm or Fist?">40</a></sup>. Freedom, in the end, is a place to stand and a master worth serving <sup class="cite"><a href="#source-dialog" data-cite="2022-12-02-exodus-1-1-left-behind-4" title="Source: Left Behind">41</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

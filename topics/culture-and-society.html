@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Culture and Society</title>
+<meta name="description" content="Culture is the water a reader swims in, and it shapes what a person sees before any argument starts. These articles compare the Greek mind with the Hebrew mind, and they show how a society trains its people to trust machines, buy health and treat relationships as goods. They also show how culture be">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Culture and Society</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Culture and Society</h1>
+    <p class="lead">Culture is the water a reader swims in, and it shapes what a person sees before any argument starts. These articles compare the Greek mind with the Hebrew mind, and they show how a society trains its people to trust machines, buy health and treat relationships as goods. They also show how culture bends the reading of Scripture, from translation choices to the names people carry. The prophets judge a society by how it treats the weak, and the believer is called to live in it without copying it.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Two minds, one text</h2></div><div class="section-body"><p>The word mind does not carry the same weight in Jerusalem as in Athens <sup class="cite"><a href="#source-dialog" data-cite="2004-11-06-mark-8-33-setting-your-mind" title="Source: Setting your mind">1</a></sup>. Modern psychology has begun to confirm the gap: studies of thought compare whole worldviews, not only ideas <sup class="cite"><a href="#source-dialog" data-cite="2015-11-01-psalm-115-3-a-different-wordview" title="Source: A Different Wordview">2</a></sup>. The difference shows in ordinary words, and the biblical idea of freedom is not the cultural one <sup class="cite"><a href="#source-dialog" data-cite="2017-06-15-john-8-36-defining-terms" title="Source: Defining Terms">3</a></sup>. A believer who never notices the difference will read the text through the wrong lens <sup class="cite"><a href="#source-dialog" data-cite="2023-03-13-romans-6-14-luthers-law-2" title="Source: Luther’s Law (2)">4</a></sup>.</p><p>Peter writes that his readers are faithful into God, and the Greek keeps that direction in a preposition rather than a noun <sup class="cite"><a href="#source-dialog" data-cite="2014-08-19-1-peter-1-21-u-haul" title="Source: U-Haul">5</a></sup>. A culture can flatten such a phrase into a feeling, and the quarrel then is not with learning but with the assumptions that come with it.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The machine and the market</h2></div><div class="section-body"><p>A culture teaches its people what to trust. One article describes the machine as a modern god, because people believe it will let them control the world <sup class="cite"><a href="#source-dialog" data-cite="2006-12-21-ecclesiastes-7-29-the-technology-god" title="Source: The Technology God">6</a></sup>. Another shows the same logic in health: a society that serves the god of price comes to believe that health can be bought <sup class="cite"><a href="#source-dialog" data-cite="2005-10-17-psalm-38-3-sin-makes-you-sick" title="Source: Sin Makes You Sick">7</a></sup>.</p><p>Relationships suffer the same treatment. People expect other people to deliver benefits, and that expectation turns a neighbour into a supplier <sup class="cite"><a href="#source-dialog" data-cite="2012-09-20-matthew-10-39-relationship-consumer" title="Source: Relationship Consumer">8</a></sup>. A culture of approval adds its own pressure, and praise becomes the reward a person works for <sup class="cite"><a href="#source-dialog" data-cite="2013-03-10-philippians-4-8-an-audience-of-one" title="Source: An Audience of One">9</a></sup>. A divided life is the old idolatry in modern dress, and addiction is its clearest sign <sup class="cite"><a href="#source-dialog" data-cite="2017-12-08-matthew-6-24-a-divided-life" title="Source: A Divided Life">10</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Reading in a culture</h2></div><div class="section-body"><p>The first rule of reading is not to import your own morals into the text <sup class="cite"><a href="#source-dialog" data-cite="2016-10-26-genesis-38-15-moral-integrity" title="Source: Moral Integrity">11</a></sup>. Translators face the same pressure. English versions vary, and the differences are worth a closer look <sup class="cite"><a href="#source-dialog" data-cite="2011-03-10-which-bible" title="Source: Which Bible?">12</a></sup>. The Hebrew word for seed became descendants in three modern versions, which changes what the promise says <sup class="cite"><a href="#source-dialog" data-cite="2020-11-10-genesis-22-17-alter-ations" title="Source: Alter-ations">13</a></sup>. The waters of the flood were modernized in translation, so the picture of the ancient world disappeared <sup class="cite"><a href="#source-dialog" data-cite="2015-04-23-genesis-7-11-an-egyptian-flood" title="Source: An Egyptian Flood">14</a></sup>.</p><p>Meaning itself is a function of culture, education, social expectation and personal experience <sup class="cite"><a href="#source-dialog" data-cite="2020-04-07-acts-2-12-obviously" title="Source: Obviously">15</a></sup>. Paul wrote inside the culture of his readers, and his letters assume that setting <sup class="cite"><a href="#source-dialog" data-cite="2009-04-23-colosenses-2-16-dia-9-leyendo-al-reves" title="Source: Día 9 – Leyendo al Revés">16</a></sup>. A Spanish study makes the same point: when a story is lifted out of its setting and language, the reader adds a modern perspective without noticing <sup class="cite"><a href="#source-dialog" data-cite="2009-07-10-numeros-21-9-sin-habla" title="Source: Sin Habla">17</a></sup>. Art had a function for the community before it became a personal statement <sup class="cite"><a href="#source-dialog" data-cite="2018-09-28-acts-16-30-the-text-in-cultural-context" title="Source: The Text in Cultural Context">18</a></sup>.</p><p>Some scholars argue that the biblical text rests on ideas from Egypt and Mesopotamia <sup class="cite"><a href="#source-dialog" data-cite="2022-05-13-genesis-3-1-apopis" title="Source: Apopis">19</a></sup>. The claim is worth testing, because a text can share a world with its neighbours and still speak against them.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Order and its rivals</h2></div><div class="section-body"><p>The great battle in these articles is between God&#x27;s order and human reorder <sup class="cite"><a href="#source-dialog" data-cite="2010-09-17-job-24-2-the-reorder" title="Source: The Reorder">20</a></sup>. A darkened heart is not a private flaw, because it threatens everyone nearby <sup class="cite"><a href="#source-dialog" data-cite="2016-05-11-romans-1-21-the-end-game-4" title="Source: The End Game">21</a></sup>. Modern man refuses any appeal to what is above him and treats himself as the only agent of history <sup class="cite"><a href="#source-dialog" data-cite="2025-12-09-i-corinthians-2-14-15-whos-who-2" title="Source: Whos Who">22</a></sup>. Ritual looks foreign to modern thought, which is a sign of how far the culture has moved <sup class="cite"><a href="#source-dialog" data-cite="2025-07-03-exodus-15-11-a-lesson-from-the-pagans-2" title="Source: A Lesson from the Pagans">23</a></sup>.</p><p>Empires show the pattern at scale. When authority is claimed by many groups at once, a society breaks into factions that call each other heretics <sup class="cite"><a href="#source-dialog" data-cite="2024-01-02-daniel-4-30-the-end-of-the-empire-1" title="Source: The End of the Empire (1)">24</a></sup>. Rome kept an internal peace for two centuries, and the church grew inside that order <sup class="cite"><a href="#source-dialog" data-cite="2019-10-31-pax-romana" title="Source: Pax Romana">25</a></sup>. The prophets read the same order and saw a coming collapse, with only a hint of rescue <sup class="cite"><a href="#source-dialog" data-cite="2026-08-14-joel-1-15-mental-defect" title="Source: Mental Defect">26</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>A society judged</h2></div><div class="section-body"><p>The measure of a society is the blood it allows to flow. Jeremiah asks how the flow of innocent blood can be stopped at all <sup class="cite"><a href="#source-dialog" data-cite="2017-08-17-jeremiah-22-3-one-day-at-the-spa" title="Source: One Day at the Spa">27</a></sup>. Isaiah names the powerful who pray with hands full of blood, and the answer is to seek justice <sup class="cite"><a href="#source-dialog" data-cite="2023-07-11-isaiah-1-15-the-politics-of-power" title="Source: The Politics of Power">28</a></sup>. Achan&#x27;s story makes guilt a family and national matter, not a private one <sup class="cite"><a href="#source-dialog" data-cite="2023-09-17-joshua-7-1-social-responsibility" title="Source: Social Responsibility">29</a></sup>.</p><p>Speech is part of that judgment. Slander on social media is the old evil tongue with a new speed <sup class="cite"><a href="#source-dialog" data-cite="2023-01-17-leviticus-19-16-on-the-values-of-silicon-valley" title="Source: On the Values of Silicon Valley">30</a></sup>. Abraham&#x27;s question about the innocent in Sodom still stands, and Rabbi Sacks treated it as a turning point for justice <sup class="cite"><a href="#source-dialog" data-cite="2026-07-08-genesis-18-25-tipping-point" title="Source: Tipping Point">31</a></sup>. Peace has enemies, and good wishes do not defeat them <sup class="cite"><a href="#source-dialog" data-cite="2025-10-30-psalm-4-8-societys-essentials-1" title="Source: Societys Essentials">32</a></sup>. A conscience can also fall asleep, so a person may sin without any pang <sup class="cite"><a href="#source-dialog" data-cite="2022-10-30-leviticus-6-4-a-matter-of-conscience" title="Source: A Matter of Conscience">33</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Resident aliens</h2></div><div class="section-body"><p>The believer lives in a society without belonging to its aims. Prayer without action is faith without works, and that is a cultural failure as much as a spiritual one <sup class="cite"><a href="#source-dialog" data-cite="2009-11-15-cultural-imperatives" title="Source: Cultural Imperatives">34</a></sup>. Obedience of the heart is the Hebrew measure, so a faith that never acts is a contradiction <sup class="cite"><a href="#source-dialog" data-cite="2010-04-27-romans-14-23-playing-opposites" title="Source: Playing Opposites">35</a></sup>.</p><p>One article warns against reading the failures of others as no concern of mine <sup class="cite"><a href="#source-dialog" data-cite="2018-03-28-romans-3-23-not-my-problem-1" title="Source: Not My Problem (1)">36</a></sup>. Leaders are known by what they protect, and David&#x27;s question about coming in peace still tests a claim to lead <sup class="cite"><a href="#source-dialog" data-cite="2013-06-15-1-chronicles-12-17-leadership-quality" title="Source: Leadership Quality">37</a></sup>. Names carry the culture too, and most Western names now say little about God <sup class="cite"><a href="#source-dialog" data-cite="2015-02-11-daniel-3-19-servant-of-god" title="Source: Servant of God">38</a></sup>. The church has been tempted to become a chameleon, changing with each decade <sup class="cite"><a href="#source-dialog" data-cite="2009-06-27-hebrews-13-8-the-chameleon-christ" title="Source: The Chameleon Christ">39</a></sup>. Replacement thinking, which sets Israel aside for the church, is one result of that drift <sup class="cite"><a href="#source-dialog" data-cite="2009-01-11-acts-7-38-justification-theology" title="Source: Justification Theology">40</a></sup>. The better way is to keep the text in its own setting and let it judge the culture instead <sup class="cite"><a href="#source-dialog" data-cite="2021-10-11-psalm-137-1-4-adding-a-few" title="Source: Adding a Few">41</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

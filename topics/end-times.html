@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>End Times</title>
+<meta name="description" content="The end times are described in Scripture as an unveiling, not as a timetable. The prophets say the day of the Lord brings darkness before it brings light. Paul ties the hope of believers to the resurrection of the dead, and he answers grief rather than curiosity. The articles also show how easily th">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">End Times</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>End Times</h1>
+    <p class="lead">The end times are described in Scripture as an unveiling, not as a timetable. The prophets say the day of the Lord brings darkness before it brings light. Paul ties the hope of believers to the resurrection of the dead, and he answers grief rather than curiosity. The articles also show how easily the topic is traded for charts, secret knowledge and private visions. The closing part sets out a steady way to wait.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>What the last days mean</h2></div><div class="section-body"><p>The words are plain once the fear is set aside. Revelation opens with apokalupsis, an unveiling, and the book shows what must soon take place <sup class="cite"><a href="#source-dialog" data-cite="2011-06-25-revelation-1-1-event-horizon-3" title="Source: Event Horizon">1</a></sup>. Hebrews says God has spoken in his Son in these last days, which places the last days around the Son and not only at the close of history <sup class="cite"><a href="#source-dialog" data-cite="2007-06-25-hebrews-1-2-jesus-unplugged" title="Source: Jesus Unplugged">2</a></sup>.</p><p>Paul tells Timothy that hard times will come in the last days, and then asks a sharper question: why do we think we need to know the date? The wish for secret knowledge can lead to pride <sup class="cite"><a href="#source-dialog" data-cite="2014-10-27-2-timothy-3-1-signs-of-the-times" title="Source: Signs of the Times">3</a></sup>. The topic is meant to shape conduct, not to satisfy a craving for the future.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The day of the Lord is dark</h2></div><div class="section-body"><p>Amos shocks the people who long for the day of YHWH. They expect rescue, and the prophet says the day is darkness and not light <sup class="cite"><a href="#source-dialog" data-cite="2010-10-02-amos-5-18-escape" title="Source: Escape?">4</a></sup>. Wanting the end as an escape from the world is an old mistake, and the prophet names it plainly.</p><p>Jesus refuses to feed curiosity. The saying about two men in a field is read as judgment on the careless, and the article says the context gives the clue <sup class="cite"><a href="#source-dialog" data-cite="2008-07-25-matthew-24-40-reversed-rapture" title="Source: Reversed Rapture">5</a></sup>. The fig tree saying is harder still, because the signs are not as clear as new shoots on a branch <sup class="cite"><a href="#source-dialog" data-cite="2008-07-28-matthew-24-34-the-future-fig-tree" title="Source: The Future Fig Tree">6</a></sup>.</p><p>Luke compares the days to the time of Noah. A man with cancer told the writer that his body was too tainted to fight, and the article uses that surrender to show how the days of the Son of Man will find people unprepared <sup class="cite"><a href="#source-dialog" data-cite="2009-06-26-luke-17-26-surgical-strike" title="Source: Surgical Strike">7</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The rapture question</h2></div><div class="section-body"><p>Paul says the living will be caught up with the dead to meet the Lord, and the article asks where he got the idea <sup class="cite"><a href="#source-dialog" data-cite="2017-08-21-1-thessalonians-4-17-the-rapture-monkey-wrench" title="Source: The “Rapture” Monkey Wrench">8</a></sup>. The answer is Jewish apocalyptic thought, which spoke of such a gathering long before he wrote <sup class="cite"><a href="#source-dialog" data-cite="2017-08-21-1-thessalonians-4-17-the-rapture-monkey-wrench" title="Source: The “Rapture” Monkey Wrench">8</a></sup>.</p><p>The letter was written to people who feared their dead would miss the kingdom, and Paul answers that grief with the promise of resurrection <sup class="cite"><a href="#source-dialog" data-cite="2019-08-13-1-thessalonians-4-13-17-rapture" title="Source: Rapture?">9</a></sup>. Every generation since has believed it stood at the end, and that belief has caused real stress <sup class="cite"><a href="#source-dialog" data-cite="2022-06-05-1-thessalonians-4-17-the-long-haul-2" title="Source: The Long Haul">10</a></sup>.</p><figure class="pullquote"><blockquote>Just don’t forget that every generation since Paul’s letter writing has believed that they were in the end times.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2022-06-05-1-thessalonians-4-17-the-long-haul-2">The Long Haul</a> <span class="refnum">[10]</span></figcaption></figure><p>The kingdom was near when Jesus preached, so the timetable is not one point at the close of the age <sup class="cite"><a href="#source-dialog" data-cite="2018-04-02-matthew-4-17-circumlocutions" title="Source: Circumlocutions">11</a></sup>. Creation itself waits for the revealing of the sons of God, and Paul says the whole creation longs for it <sup class="cite"><a href="#source-dialog" data-cite="2020-05-11-romans-8-19-end-of-the-age" title="Source: End of the Age">12</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The end and the Torah</h2></div><div class="section-body"><p>Isaiah says the law will go out from Zion and the nations will come to it <sup class="cite"><a href="#source-dialog" data-cite="2013-07-28-isaiah-2-3b-6-beating-the-dead-horse" title="Source: Beating the Dead Horse">13</a></sup>. If the millennial kingdom is governed by Torah, the article asks where a church that replaced Torah would stand <sup class="cite"><a href="#source-dialog" data-cite="2013-07-28-isaiah-2-3b-6-beating-the-dead-horse" title="Source: Beating the Dead Horse">13</a></sup>.</p><p>The prophets also describe sacrifices in a future temple, while Revelation 21:22 says the city has no temple because God and the Lamb are its temple <sup class="cite"><a href="#source-dialog" data-cite="2020-05-24-revelation-21-22-the-millennial-temple" title="Source: The Millennial Temple">14</a></sup>. The tension is left open rather than resolved, and the article says so.</p><p>Ezekiel promises a new heart and a new spirit when God gathers his people, and the article asks when the then of that promise arrives <sup class="cite"><a href="#source-dialog" data-cite="2016-11-01-ezekiel-36-24-28-when-is-then" title="Source: When Is Then?">15</a></sup>. Isaiah 46:10 says God declares the end from the beginning, and the article calls that standard eschatological, because the measure lies in the future <sup class="cite"><a href="#source-dialog" data-cite="2006-02-26-isaiah-46-10-backwards" title="Source: Backwards">16</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Revelation and its rivals</h2></div><div class="section-body"><p>Not every claim to a message from God is the same. The Essenes taught that a person must receive divine revelation before they can understand Scripture, and that habit entered Christian practice <sup class="cite"><a href="#source-dialog" data-cite="2011-12-18-joel-1-1-essene-epistemology" title="Source: Essene Epistemology">17</a></sup>. Proverbs says a people without vision run wild, and the article reads vision as Torah, not as private insight <sup class="cite"><a href="#source-dialog" data-cite="2009-06-21-proverbs-29-18-doubtful-vision-casting" title="Source: Doubtful Vision-Casting">18</a></sup>.</p><p>Paul warns that a practice without Torah denies the revelation of the God of Israel <sup class="cite"><a href="#source-dialog" data-cite="2012-05-28-1-corinthians-13-2-the-denial-of-revelation" title="Source: The Denial of Revelation">19</a></sup>. A different gospel is not a small matter, and one article weighs the word Paul uses for contrary <sup class="cite"><a href="#source-dialog" data-cite="2012-06-23-deuteronomy-12-32-the-truth-from-the-inside" title="Source: The Truth from the Inside">20</a></sup>. Tradition can also crowd out the command of God, as Mark 7:8 says <sup class="cite"><a href="#source-dialog" data-cite="2012-12-04-mark-7-8-a-gift-from-the-past" title="Source: A Gift from the Past">21</a></sup>.</p><p>Philosophy offers its own promise of knowledge, and Paul warns against being taken captive by it <sup class="cite"><a href="#source-dialog" data-cite="2012-05-27-colossians-2-8-the-end-of-theology" title="Source: The End of Theology">22</a></sup>. Allegory can make a text mean almost anything, as the article on the Song of Songs admits <sup class="cite"><a href="#source-dialog" data-cite="2022-02-14-song-of-songs-7-7-a-personal-ideal" title="Source: A Personal Ideal">23</a></sup>. Even a collection of wise sayings needs one shepherd to hold it together <sup class="cite"><a href="#source-dialog" data-cite="2022-03-18-ecclesiastes-12-11-a-useful-fiction" title="Source: A Useful Fiction">24</a></sup>.</p><p>Hosea opens with a report of revelation, and one article calls the Bible itself a midrash on that report <sup class="cite"><a href="#source-dialog" data-cite="2019-12-08-hosea-1-1-the-impossibility-of-theology" title="Source: The Impossibility of Theology">25</a></sup>. John answers from the other side: the life was manifested, and the church that claims revelation has ended is the one in danger <sup class="cite"><a href="#source-dialog" data-cite="2011-03-15-1-john-1-2-incarnation-vocabulary" title="Source: Incarnation Vocabulary">26</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Signs, suffering and pride</h2></div><div class="section-body"><p>Jesus told Ananias that Saul would be shown how much he must suffer for the name, and the article says the most aware saints are often the most conscious of their own failings <sup class="cite"><a href="#source-dialog" data-cite="2004-08-31-acts-9-16-will-show" title="Source: Will show">27</a></sup>. Paul&#x27;s thorn came with revelations, and its purpose was to prevent arrogance <sup class="cite"><a href="#source-dialog" data-cite="2006-08-06-2-corinthians-12-7-unexpected-rewards" title="Source: Unexpected Rewards">28</a></sup>.</p><p>David says he never saw the righteous forsaken, and the article asks whether the old man had gone blind to the cases around him <sup class="cite"><a href="#source-dialog" data-cite="2009-04-13-psalm-37-25-a-blind-old-man" title="Source: A Blind Old Man">29</a></sup>. The mind of the hasty is promised that it will discern the truth, which is a slow hope for a fast age <sup class="cite"><a href="#source-dialog" data-cite="2015-03-03-isaiah-32-4-hurry-up-and-wait" title="Source: Hurry Up and Wait">30</a></sup>.</p><p>God made his ways known to Moses and his acts to Israel, and the article says the church cannot replace either <sup class="cite"><a href="#source-dialog" data-cite="2015-08-01-psalm-103-7-the-road-less-traveled-2" title="Source: The Road Less Traveled">31</a></sup>. Names written from the foundation of the world belong in the book of life, not in a chart of the beast <sup class="cite"><a href="#source-dialog" data-cite="2013-01-07-revelation-13-8-naming-the-beast" title="Source: Naming the Beast">32</a></sup>. A name given by God is an identity, as the psalm says <sup class="cite"><a href="#source-dialog" data-cite="2014-07-24-psalm-48-10-my-name-is" title="Source: My Name Is">33</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>Watchfulness, not prediction</h2></div><div class="section-body"><p>The wish to know the future has an old shape. Joseph&#x27;s cup was used for divination, and the article notes how hard that practice was to remove <sup class="cite"><a href="#source-dialog" data-cite="2020-10-23-genesis-44-5-snake-charmer" title="Source: Snake Charmer">34</a></sup>. Ecclesiastes says nobody knows whether love or hatred waits, so a crystal ball is not on offer <sup class="cite"><a href="#source-dialog" data-cite="2020-04-24-ecclesiastes-9-1-no-crystal-ball-for-us" title="Source: No Crystal Ball for Us">35</a></sup>.</p><p>Paul&#x27;s advice to the Corinthians sounds almost careless about the world, and the article traces that tone to Gnostic ideas about the body <sup class="cite"><a href="#source-dialog" data-cite="2018-03-16-1-corinthians-7-29-31-paul-the-gnostic" title="Source: Paul, the Gnostic">36</a></sup>. The end does not cancel daily work; it changes the way a person holds it.</p><p>Revelation ends with the promise that Jesus is coming quickly, and the writer admits that two thousand years do not feel quick. His answer is that the delay is a chance to learn rest <sup class="cite"><a href="#source-dialog" data-cite="2014-05-16-revelation-22-20-not-a-moment-too-soon" title="Source: Not a Moment Too Soon">37</a></sup>. The same book praises the few in Sardis who kept their garments clean <sup class="cite"><a href="#source-dialog" data-cite="2011-12-15-revelation-3-4-mud-wrestling" title="Source: Mud Wrestling">38</a></sup>.</p><p>Worship is the older test of a generation. The Hebrew verb shachah means to bow down, and the article says a person must know what worship is before they can avoid idolatry <sup class="cite"><a href="#source-dialog" data-cite="2010-08-06-exodus-34-14-a-revelation-of-worship" title="Source: A Revelation of Worship">39</a></sup>. John&#x27;s picture of the rich city shows disobedience dressed as worship <sup class="cite"><a href="#source-dialog" data-cite="2010-07-30-exodus-28-5-greed-in-disguise" title="Source: Greed In Disguise">40</a></sup>, and a weary eye and ear are the ground of that trade <sup class="cite"><a href="#source-dialog" data-cite="2013-04-09-ecclesiastes-1-8-rationality-fatigue" title="Source: Rationality Fatigue">41</a></sup>.</p></div></section>
+<section class="section" id="s8"><div class="section-head"><span class="num">8</span><h2>How to wait for the end</h2></div><div class="section-body"><p>Hold the future with open hands. God declares the end, and the creature does not <sup class="cite"><a href="#source-dialog" data-cite="2006-02-26-isaiah-46-10-backwards" title="Source: Backwards">16</a></sup>. The wise answer to a hidden date is a steady life, not a chart <sup class="cite"><a href="#source-dialog" data-cite="2014-10-27-2-timothy-3-1-signs-of-the-times" title="Source: Signs of the Times">3</a></sup>.</p><p>Watch your speech and your desires, since the last days are described by ordinary sins: gossip, arrogance and love of pleasure <sup class="cite"><a href="#source-dialog" data-cite="2014-11-08-2-timothy-3-3-satanic-utterances" title="Source: Satanic Utterances">42</a></sup> <sup class="cite"><a href="#source-dialog" data-cite="2019-08-23-2-timothy-3-3-the-satanic-utterances" title="Source: The Satanic Utterances">43</a></sup>. The accuser trains his victims to use his own methods, and the article names that pattern plainly.</p><p>Keep the word close. Scripture is given for teaching and correction, and that work does not stop because the end is near <sup class="cite"><a href="#source-dialog" data-cite="2018-02-27-2-timothy-3-16-erasing-the-bible" title="Source: Erasing the Bible">44</a></sup>. Dwell on what is true and pure, and let that practice fill the waiting <sup class="cite"><a href="#source-dialog" data-cite="2018-09-14-philippians-4-8-first-this-then-that" title="Source: First This, Then That">45</a></sup>.</p><p>Live as people who may be found at any hour, doing the work in front of them <sup class="cite"><a href="#source-dialog" data-cite="2010-10-02-amos-5-18-escape" title="Source: Escape?">4</a></sup>. The end is God&#x27;s to bring, and the day is yours to fill.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

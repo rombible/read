@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gratitude</title>
+<meta name="description" content="Gratitude in Scripture is not a mood but an answer to grace. The same Greek root that gives grace also gives thanks, so a thankful person is someone who has understood the gift. The psalms teach a grammar of thanks: a blessing on waking, a blessing after eating, a song that names what God has done. ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Gratitude</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Gratitude</h1>
+    <p class="lead">Gratitude in Scripture is not a mood but an answer to grace. The same Greek root that gives grace also gives thanks, so a thankful person is someone who has understood the gift. The psalms teach a grammar of thanks: a blessing on waking, a blessing after eating, a song that names what God has done. Thanks survives loss, because it rests on character rather than comfort. The archive also shows a community that says thank you in plain, practical ways.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Grace is the root of thanks</h2></div><div class="section-body"><p>Paul says that salvation is by grace through faith, and the Greek root behind grace also carries the sense of giving freely and giving thanks <sup class="cite"><a href="#source-dialog" data-cite="2004-02-20-ephesians-2-8-grace-3" title="Source: Grace">1</a></sup>. Thanks is therefore not a separate duty. It is what grace sounds like when a person hears it. Paul even describes the unthankful mind as the disobedient mind, because refusing to acknowledge God and refusing to be thankful are the same refusal <sup class="cite"><a href="#source-dialog" data-cite="2004-05-13-titus-3-3-disobedient" title="Source: Disobedient">2</a></sup>. A mind that starts with thanksgiving and humility would find it hard to keep behaving as it did <sup class="cite"><a href="#source-dialog" data-cite="2004-05-13-titus-3-3-disobedient" title="Source: Disobedient">2</a></sup>.</p><p>Freedom needs the same guard. Paul warns that freedom can become an opportunity for the flesh, and the study adds a simple test: thank God for your freedom, or you are on the way to claiming it for yourself <sup class="cite"><a href="#source-dialog" data-cite="2004-08-21-galatians-5-13-opportunity" title="Source: Opportunity">3</a></sup>. Gratitude also survives hard ground. The churches of Macedonia gave with abundance of joy out of deep poverty and great affliction, which is a combination most of us cannot imagine <sup class="cite"><a href="#source-dialog" data-cite="2006-12-14-2-corinthians-8-2-for-everything-else-theres-mastercard" title="Source: For Everything Else, There’s Mastercard">4</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Thanks has a grammar</h2></div><div class="section-body"><p>The Hebrew prayer book begins the day with a line that is not in the Bible: modeh ani lefaneka, I gratefully thank you, said as the eyes open <sup class="cite"><a href="#source-dialog" data-cite="2011-10-27-spiritual-grammar-2" title="Source: Spiritual Grammar">5</a></sup>. Deuteronomy commands a blessing after a full meal, and Maimonides counts it among the commandments <sup class="cite"><a href="#source-dialog" data-cite="2009-11-01-deuteronomy-8-10-saying-the-blessing" title="Source: Saying the Blessing">6</a></sup>. Psalm 100 is labelled a todah, a thanksgiving song, and it calls the whole land to shout <sup class="cite"><a href="#source-dialog" data-cite="2008-07-18-psalm-100-1-the-shorter-theology" title="Source: The Shorter Theology">7</a></sup>. The psalter treats thanksgiving as a sub-category of shalom, because a thankful heart is a settled heart <sup class="cite"><a href="#source-dialog" data-cite="2007-01-22-psalm-26-7-sub-categorical-prayer" title="Source: Sub-Categorical Prayer">8</a></sup>.</p><figure class="pullquote"><blockquote>In other words, thanksgiving is a sub-category of shalom (peace).</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2007-01-22-psalm-26-7-sub-categorical-prayer">Sub-Categorical Prayer</a> <span class="refnum">[8]</span></figcaption></figure><p>Psalm 103 adds a detail that English often drops. The Hebrew says bless my nephesh, my whole self, not just my soul as a religious part of me <sup class="cite"><a href="#source-dialog" data-cite="2015-07-24-psalm-103-1-missing-in-action" title="Source: Missing in Action">9</a></sup>. Thanksgiving is aimed at God and it uses the whole person, which is why the psalm can speak of a voice of thanksgiving and of declaring wonders in the same line <sup class="cite"><a href="#source-dialog" data-cite="2007-01-22-psalm-26-7-sub-categorical-prayer" title="Source: Sub-Categorical Prayer">8</a></sup>. In the New Testament the word for the Supper is eucharisteo, thanks, so the table itself is a act of gratitude <sup class="cite"><a href="#source-dialog" data-cite="2012-03-27-colossians-1-3-do-this-in-remembrance" title="Source: Do This in Remembrance">10</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Thanks when the ground moves</h2></div><div class="section-body"><p>Job says blessed be the name of the Lord after he loses everything, and the study notes that righteousness is not proved by peace and prosperity <sup class="cite"><a href="#source-dialog" data-cite="2011-03-16-job-1-21-the-righteous-man" title="Source: The Righteous Man">11</a></sup>. The psalmist in the cave asks God to bring his soul out of prison so that he may give thanks, which means thanks can be the reason for rescue and not only the result of it <sup class="cite"><a href="#source-dialog" data-cite="2016-03-04-psalm-142-7-a-personal-dungeon" title="Source: A Personal Dungeon">12</a></sup>. Qohelet takes a plainer route: enjoy your portion today, because what comes afterward is behind you and you cannot see it <sup class="cite"><a href="#source-dialog" data-cite="2017-02-08-ecclesiastes-3-22-today-is-the-day" title="Source: Today Is the Day">13</a></sup>.</p><p>The Bible also keeps room for grief inside thanks. Miriam dies at Kadesh and the text records it in two words, ta mot sham, she died there, and the study asks that such a person not be erased <sup class="cite"><a href="#source-dialog" data-cite="2017-07-07-numbers-20-1-swallowed-up" title="Source: Swallowed Up">14</a></sup>. The psalmist asks God to remove the false way, and he calls the correction painful even while he asks for it <sup class="cite"><a href="#source-dialog" data-cite="2019-05-29-psalm-119-29-no-thank-you" title="Source: No Thank You">15</a></sup>. Praise in Psalm 139 is a confession of who God is and what he does, which is why thanks can stand next to honesty about sin <sup class="cite"><a href="#source-dialog" data-cite="2019-01-20-psalm-139-14-eye-of-the-beholder" title="Source: Eye of the Beholder">16</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Worship and the thankful mind</h2></div><div class="section-body"><p>Worship has an order. It moves a person from humility to gratitude and from bowing to exultation, and when that order breaks the service feels wrong <sup class="cite"><a href="#source-dialog" data-cite="2007-03-23-the-equation-of-worship" title="Source: THE EQUATION OF WORSHIP">17</a></sup>. Deuteronomy ties joy to the gift: Israel must rejoice in all the good that God has given, and the verb natan marks it as given rather than earned <sup class="cite"><a href="#source-dialog" data-cite="2016-08-25-deuteronomy-26-11-the-happiness-addict" title="Source: The Happiness Addict">18</a></sup>. The same book says the command is not too difficult, lo niphlet, so gratitude is possible on ordinary days <sup class="cite"><a href="#source-dialog" data-cite="2009-12-19-deuteronomy-30-11-wonderful-obligations" title="Source: Wonderful Obligations">19</a></sup>.</p><p>A wrong goal can spoil thanks. One article argues that salvation is not a ticket to heaven, because heaven is the reward of obedience rather than the gift of being born again <sup class="cite"><a href="#source-dialog" data-cite="2009-02-02-blue-heaven" title="Source: Blue Heaven">20</a></sup>. A wrong reading can spoil it too. The Geneva Bible&#x27;s translation of Romans 5:12 shaped centuries of teaching about sin and death, and the study traces that debt <sup class="cite"><a href="#source-dialog" data-cite="2013-09-25-romans-5-12-thank-geneva" title="Source: Thank Geneva">21</a></sup>. Thanks keeps the mind on the giver, not on the system built around the gift.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>A community that says thank you</h2></div><div class="section-body"><p>The archive keeps the ordinary receipts of gratitude. There are notes about a writing schedule and a request for help with a web site <sup class="cite"><a href="#source-dialog" data-cite="2010-01-01-january-schedule" title="Source: January Schedule">22</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2010-04-28-help-i-need-a-wordpress-guru" title="Source: HELP – I need a WORDPRESS guru">23</a></sup>, about books shipped and orders delayed <sup class="cite"><a href="#source-dialog" data-cite="2010-12-31-delivery-of-books" title="Source: Delivery of Books">24</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2012-01-21-book-orders-and-delivery" title="Source: Book Orders and Delivery">25</a></sup>, and about a leap day bonus for readers <sup class="cite"><a href="#source-dialog" data-cite="2012-02-29-once-in-four" title="Source: Once in Four">26</a></sup>. A reader&#x27;s Amazon purchases are asked to support the work <sup class="cite"><a href="#source-dialog" data-cite="2016-11-23-please-dont-forget-to-smile" title="Source: Please Don’t Forget to SMILE">27</a></sup>, and a warning explains why some readers dropped off the mail list without meaning to <sup class="cite"><a href="#source-dialog" data-cite="2014-03-13-unsubscribe-warning" title="Source: Unsubscribe Warning">28</a></sup>. Two short notes explain a file library and a list of nearby readers <sup class="cite"><a href="#source-dialog" data-cite="2009-06-14-the-file-library" title="Source: The File Library">29</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2009-07-24-connections-database" title="Source: CONNECTIONS Database">30</a></sup>.</p><p>Other notes name people and places. A daughter turns eighteen, is baptized and graduates in the same week <sup class="cite"><a href="#source-dialog" data-cite="2010-06-14-a-small-request" title="Source: A Small Request">31</a></sup>. A family in South Africa is helped and then filmed <sup class="cite"><a href="#source-dialog" data-cite="2012-11-11-update-on-irene-in-south-africa" title="Source: UPDATE ON IRENE in South Africa">32</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2012-09-23-south-africa-documentary" title="Source: South Africa Documentary">33</a></sup>, and the story reaches newspapers <sup class="cite"><a href="#source-dialog" data-cite="2013-05-02-the-irene-explosion" title="Source: THE IRENE EXPLOSION">34</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2013-03-14-south-african-summary" title="Source: South African Summary">35</a></sup>. A teaching project reaches twelve hundred girls in El Salvador <sup class="cite"><a href="#source-dialog" data-cite="2014-09-29-the-project-begins" title="Source: The Project Begins">36</a></sup>, a translation reaches sixty thousand readers in Chinese <sup class="cite"><a href="#source-dialog" data-cite="2014-07-29-todays-word-in-mandarin" title="Source: Today’s Word in Mandarin">37</a></sup>, and a photo wins a contest <sup class="cite"><a href="#source-dialog" data-cite="2015-04-13-and-the-winner-is-2" title="Source: AND THE WINNER IS">38</a></sup>. A birthday, a travel request and a note on short comments sit in the same file <sup class="cite"><a href="#source-dialog" data-cite="2018-05-09-birthday-day-off" title="Source: Birthday Day Off">39</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2014-11-22-travel-buddy" title="Source: Travel Buddy?">40</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2015-11-14-a-brief-comment-on-blogs" title="Source: A Brief Comment on Blogs">41</a></sup>.</p><p>Two letters make the pattern plain. One thanks readers for money that becomes time to write, because in that world money is time <sup class="cite"><a href="#source-dialog" data-cite="2013-01-02-a-community-thank-you" title="Source: A COMMUNITY “THANK YOU”">42</a></sup>. The other counts the year&#x27;s growth, from thirty-five children to about two hundred, and says thank you for it <sup class="cite"><a href="#source-dialog" data-cite="2018-12-31-a-summary-2018" title="Source: A SUMMARY 2018">43</a></sup>. A webinar note and a general thank-you letter show the same tone in smaller ways <sup class="cite"><a href="#source-dialog" data-cite="2010-07-09-webinar-comments" title="Source: Webinar Comments">44</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2012-10-20-thank-you-2" title="Source: Thank You">45</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to practice thanks</h2></div><div class="section-body"><p>Start the day with one sentence of thanks before any request, the way the old prayer does <sup class="cite"><a href="#source-dialog" data-cite="2011-10-27-spiritual-grammar-2" title="Source: Spiritual Grammar">5</a></sup>. Say a blessing after you eat, not only before, because the command in Deuteronomy comes after the meal <sup class="cite"><a href="#source-dialog" data-cite="2009-11-01-deuteronomy-8-10-saying-the-blessing" title="Source: Saying the Blessing">6</a></sup>. Name one act of God out loud each day, since the psalm links thanksgiving to declaring his wonders <sup class="cite"><a href="#source-dialog" data-cite="2007-01-22-psalm-26-7-sub-categorical-prayer" title="Source: Sub-Categorical Prayer">8</a></sup>.</p><p>Then test your thanks on a hard day. If it only works when the fig tree is full, it is thanks for comfort, not thanks for God <sup class="cite"><a href="#source-dialog" data-cite="2006-12-14-2-corinthians-8-2-for-everything-else-theres-mastercard" title="Source: For Everything Else, There’s Mastercard">4</a></sup>. The men and women in these pages thank God in prison, at a graveside and after a loss, and their words still read as worship <sup class="cite"><a href="#source-dialog" data-cite="2016-03-04-psalm-142-7-a-personal-dungeon" title="Source: A Personal Dungeon">12</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2017-07-07-numbers-20-1-swallowed-up" title="Source: Swallowed Up">14</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2011-03-16-job-1-21-the-righteous-man" title="Source: The Righteous Man">11</a></sup>. That is the pattern to copy.</p><figure class="pullquote"><blockquote>The Hebrew phrase Mo-deh ani le-fa-ne-ka is translated “I gratefully thank You.”</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2011-10-27-spiritual-grammar-2">Spiritual Grammar</a> <span class="refnum">[5]</span></figcaption></figure></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eternal Life</title>
+<meta name="description" content="Eternal life in the Bible is not only a length of time. The words behind it carry the sense of wholeness, and Jesus ties the life to knowing the Father. It comes as a gift, wrapped in a relationship, not as a wage. The body and the soul belong together, so the hope is not escape from the world. This">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Eternal Life</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Eternal Life</h1>
+    <p class="lead">Eternal life in the Bible is not only a length of time. The words behind it carry the sense of wholeness, and Jesus ties the life to knowing the Father. It comes as a gift, wrapped in a relationship, not as a wage. The body and the soul belong together, so the hope is not escape from the world. This study follows the words, the gift and the practice.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>What the words carry</h2></div><div class="section-body"><p>The Greek word translated forever in Hebrews 7:25 is panteles, and it means complete or whole before it means endless. The study says it can speak of a period of time, yet its root is wholeness <sup class="cite"><a href="#source-dialog" data-cite="2003-01-30-hebrews-7-25-forever-2" title="Source: Forever">1</a></sup>. The Hebrew olam works by context. It can point to a long time past, as with the elders of Israel, or a long time ahead, as with Daniel&#x27;s vision <sup class="cite"><a href="#source-dialog" data-cite="2005-05-09-psalm-119-89-forever" title="Source: The Context of Time">2</a></sup>.</p><p>The word l&#x27;olam rarely means a limitless past, and that matters for how the psalms speak of God&#x27;s rule <sup class="cite"><a href="#source-dialog" data-cite="2019-11-24-psalm-111-9-a-space-for-time" title="Source: A Space for Time">3</a></sup>. Greek has separate words for measured time and for an age, and Paul chooses carefully when he speaks of glory <sup class="cite"><a href="#source-dialog" data-cite="2005-09-21-2-corinthians-4-17-the-weight-of-glory-5-times-three" title="Source: The Weight of Glory (5) Times Three">4</a></sup>. The gift in Romans 6:23 is life of the age, aionios, which the study describes as time with God spread over every moment <sup class="cite"><a href="#source-dialog" data-cite="2006-03-24-romans-6-23-distributed-living" title="Source: Distributed Living">5</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Life that starts now</h2></div><div class="section-body"><p>Jesus defines the life in a way that surprises the reader. Eternal life, he says, is knowing the true God and the one he sent <sup class="cite"><a href="#source-dialog" data-cite="2007-03-15-john-17-3-life-now" title="Source: Life Now">6</a></sup>. The study compares that knowledge to a marriage, because the question is whether a person is satisfied with what they already have <sup class="cite"><a href="#source-dialog" data-cite="2007-03-15-john-17-3-life-now" title="Source: Life Now">6</a></sup>. Peter stays with Jesus at the moment others leave because Jesus has the words of that life <sup class="cite"><a href="#source-dialog" data-cite="2007-07-19-john-6-68-spiritual-oxygen" title="Source: Spiritual Oxygen">7</a></sup>.</p><figure class="pullquote"><blockquote>Eternal life begins the moment we take up the task of co-creation, the second we follow in His footsteps and accept the challenge of our responsibility.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2016-05-04-john-17-3-the-difference-2">The Difference</a> <span class="refnum">[8]</span></figcaption></figure><p>The Greek phrase in John and the Hebrew phrase olam ha-ba stand close together, since John wrote as a Jew and not as a Greek philosopher <sup class="cite"><a href="#source-dialog" data-cite="2011-05-04-1-john-5-11-life-to-come" title="Source: Life to Come">9</a></sup>. John also writes so that readers may know they have this life, which makes assurance part of the gift rather than a later hope <sup class="cite"><a href="#source-dialog" data-cite="2011-07-02-knock-knock-knocking-on-heavens-door" title="Source: Knock, Knock, Knocking on Heaven’s Door">10</a></sup>. The study of John 17:3 goes further and calls the knowing a task of co-creation, taken up in the footsteps of Jesus <sup class="cite"><a href="#source-dialog" data-cite="2016-05-04-john-17-3-the-difference-2" title="Source: The Difference">8</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>A gift, not a wage</h2></div><div class="section-body"><p>Paul sets death and life side by side and calls the second a free gift. The study presses the point: a gift cannot be accumulated, and it arrives inside a relationship with the Lord <sup class="cite"><a href="#source-dialog" data-cite="2019-12-11-romans-6-23-wrapping-paper-once-more" title="Source: Wrapping Paper (Once More)">11</a></sup>. The lawyer who asked how to inherit eternal life asked the wrong question, because an inheritance comes to a person already in the right relation <sup class="cite"><a href="#source-dialog" data-cite="2010-06-05-luke-10-25-the-wrong-question-2" title="Source: The Wrong Question">12</a></sup>. Jesus told a rich man to sell what he owned, and the word he used for the goal means complete <sup class="cite"><a href="#source-dialog" data-cite="2014-09-15-matthew-19-21-investment-advice" title="Source: Investment Advice">13</a></sup>.</p><p>Hope stands on the promise, not on the mood of the hour. Paul writes of the hope of eternal life that God, who cannot lie, promised long ages ago <sup class="cite"><a href="#source-dialog" data-cite="2021-12-17-titus-1-1-2-a-little-letter-does-it" title="Source: A Little Letter Does It">14</a></sup>. A debt forgiven works the same way. The prayer for forgiveness asks God to release a debt that the debtor could never repay <sup class="cite"><a href="#source-dialog" data-cite="2005-02-12-matthew-6-12-debts" title="Source: Debts">15</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2009-03-02-matthew-6-12-the-price-to-pay" title="Source: The Price To Pay">16</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Death and the whole person</h2></div><div class="section-body"><p>The word for soul in Ezekiel 18:4 is nephesh, and the verse says that the soul who sins will die <sup class="cite"><a href="#source-dialog" data-cite="2014-04-18-ezekiel-18-4-unsettling-questions" title="Source: Unsettling Questions">17</a></sup>. Jesus tells his hearers not to fear those who kill the body, and the study warns against reading a Greek split of body and soul into the sentence . The idea that the soul is naturally immortal came into Greek thought from older cults, not from Moses <sup class="cite"><a href="#source-dialog" data-cite="2014-05-13-revelation-4-8-the-fall" title="Source: The Fall">18</a></sup>.</p><p>Death is still the enemy. Paul taunts it with the words of Hosea and says its sting is gone <sup class="cite"><a href="#source-dialog" data-cite="2010-02-19-1-corinthians-13-55-eternal-consequences" title="Source: Eternal Consequences">19</a></sup>. Jesus speaks of a judge who can destroy both body and soul, and the study refuses to turn that warning into a simple escape plan <sup class="cite"><a href="#source-dialog" data-cite="2019-04-19-luke-12-5-the-eternal-executioner" title="Source: The Eternal Executioner">20</a></sup>. He also promises that the one who keeps his word will never see death, a claim the first hearers found impossible <sup class="cite"><a href="#source-dialog" data-cite="2020-07-16-john-8-51-doa" title="Source: DOA">21</a></sup>. Genesis adds the other side, where eating from the tree of life would have fixed a fallen man in that state forever <sup class="cite"><a href="#source-dialog" data-cite="2012-06-08-genesis-3-22-once-more-into-the-breach" title="Source: Once More into the Breach">22</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>What lasts and what fades</h2></div><div class="section-body"><p>The psalms are honest about decay. A person fades like grass, and without the promise of the Creator nothing of ours stays <sup class="cite"><a href="#source-dialog" data-cite="2015-08-11-psalm-103-16-fade-away" title="Source: Fade Away">23</a></sup>. Houses and lands are not forever, whatever their owners think <sup class="cite"><a href="#source-dialog" data-cite="2021-04-29-psalm-49-11-change-of-address" title="Source: Change of Address">24</a></sup>. To be forgotten like a dead man is the worst fate in that world, because a name lost is a life lost <sup class="cite"><a href="#source-dialog" data-cite="2018-07-08-psalm-31-12-gathered-to-his-kin" title="Source: Gathered to His Kin">25</a></sup>.</p><p>God stands outside that decay. The heavens wear out like clothing, but he endures <sup class="cite"><a href="#source-dialog" data-cite="2021-02-24-psalm-102-26-27-the-eternal-god-2" title="Source: The Eternal God">26</a></sup>. Psalm 148 adds a decree over the heavenly bodies that will not pass away <sup class="cite"><a href="#source-dialog" data-cite="2014-12-26-psalm-148-6-that-which-remains" title="Source: That Which Remains">27</a></sup>. His name remains to every generation, and the study notes that the remembrance of that name depends on the generations who speak it <sup class="cite"><a href="#source-dialog" data-cite="2021-02-09-psalm-102-12-remains-of-the-day" title="Source: Remains of the Day">28</a></sup>. The word of God is settled in heaven <sup class="cite"><a href="#source-dialog" data-cite="2005-05-09-psalm-119-89-forever" title="Source: The Context of Time">2</a></sup>, and the testimonies are founded forever <sup class="cite"><a href="#source-dialog" data-cite="2013-01-14-psalm-119-152-situational-legislation" title="Source: Situational Legislation">29</a></sup>.</p><p>Joy belongs on that list of lasting things. Isaiah promises everlasting joy for the ransomed, and the Hebrew word for joy is not the shallow mood the English suggests <sup class="cite"><a href="#source-dialog" data-cite="2015-04-07-isaiah-35-10-the-gray-life" title="Source: The Gray Life">30</a></sup>. The way of the commandments is called a path to that joy <sup class="cite"><a href="#source-dialog" data-cite="2015-05-31-psalm-119-16-mesillat-yesharim" title="Source: Mesillat Yesharim">31</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to live toward it</h2></div><div class="section-body"><p>Begin with the character of God, because the hope rests there. He does not change, and that is why his people are not consumed <sup class="cite"><a href="#source-dialog" data-cite="2020-06-12-malachi-3-6-the-philosophers-god" title="Source: The Philosopher’s God">32</a></sup>. His name abi-ad joins father with perpetual, so the child given in Isaiah 9 carries permanence in his name <sup class="cite"><a href="#source-dialog" data-cite="2007-12-27-isaiah-9-6-irrevocable" title="Source: Irrevocable">33</a></sup>. The same Lord is the same yesterday, today and forever, which is a comfort only if he is the Lord of the whole story <sup class="cite"><a href="#source-dialog" data-cite="2009-06-27-hebrews-13-8-the-chameleon-christ" title="Source: The Chameleon Christ">34</a></sup>.</p><p>Trust is the daily form of that hope. The one who trusts is like Mount Zion, unmoved and lasting <sup class="cite"><a href="#source-dialog" data-cite="2011-01-11-psalm-125-1-eternal-security" title="Source: Eternal Security">35</a></sup>, and the promise holds even when the sky is dark, like the moon at night <sup class="cite"><a href="#source-dialog" data-cite="2011-07-30-psalm-89-37-god-in-the-dark-2" title="Source: God in the Dark">36</a></sup>. Sight is not given yet. We see in a mirror dimly and will see face to face <sup class="cite"><a href="#source-dialog" data-cite="2010-05-23-1-corinthians-13-12-ripple-effect-2" title="Source: Ripple Effect">37</a></sup>. Meanwhile the light affliction of this life is producing a weight of glory <sup class="cite"><a href="#source-dialog" data-cite="2005-09-21-2-corinthians-4-17-the-weight-of-glory-5-times-three" title="Source: The Weight of Glory (5) Times Three">4</a></sup>.</p><p>Then look outward. The Servant is anointed and sent, and the sending is the pattern for those who wait for the life <sup class="cite"><a href="#source-dialog" data-cite="2012-06-04-isaiah-61-1-out-of-the-garden" title="Source: Out of the Garden">38</a></sup>. Paul asks a church to treat other people as eternal, with the weight that word deserves <sup class="cite"><a href="#source-dialog" data-cite="2015-10-09-philippians-2-3-5-what-matters-most-2" title="Source: What Matters Most">39</a></sup>. The oldest confession of God names compassion first, and the study is glad that the mother face of God shows up before the judge <sup class="cite"><a href="#source-dialog" data-cite="2015-08-02-exodus-34-6-7-no-confusion" title="Source: No Confusion">40</a></sup>. Even a newsletter about Christmas can miss the point, which is a warning to check the sources we trust <sup class="cite"><a href="#source-dialog" data-cite="2017-12-24-randy-alcorn-eternal-perspectives-and-a-biblical-christmas" title="Source: Randy Alcorn, eternal perspectives, and a biblical Christmas">41</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

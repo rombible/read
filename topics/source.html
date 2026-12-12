@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Source article</title>
+<style>
+:root{color-scheme:dark;--bg:#15150f;--surface:#1e1e17;--ink:#ece8df;--ink-soft:#d5d0c4;--muted:#a29c90;--line:#33332a;--accent:#e0ad74;--accent-soft:#2b2419}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{padding:18px 20px 40px;font-family:Verdana,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.62}
+.kicker{margin:0 0 6px;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+h1{margin:0 0 10px;font-size:21px;line-height:1.25;letter-spacing:-.01em}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+.chip{display:inline-block;padding:2px 8px;border:1px solid var(--line);border-radius:999px;background:#232319;font-size:11px;color:var(--ink-soft)}
+h2{margin:20px 0 6px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+p{margin:0 0 10px}
+.verse{margin:0 0 16px;padding:12px 14px;background:var(--accent-soft);border-radius:10px;font-size:17px;line-height:1.5;color:var(--ink)}
+.verse .ref{display:block;margin-top:8px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}
+.body-text{font-size:16px;color:var(--ink-soft)}
+.msg{margin:24px 0;color:var(--muted);font-size:14px}
+code{font-size:.92em;color:var(--accent)}
+</style>
+</head>
+<body>
+<main id="view"><p class="msg">Loading the source article&hellip;</p></main>
+<script>
+(function(){
+  var view=document.getElementById('view');
+  var wanted=readId();
+
+  function readId(){
+    var found=/[?&]id=([^&]*)/.exec(location.search||'');
+    if(!found) return '';
+    try{ return decodeURIComponent(found[1].replace(/\+/g,' ')); }
+    catch(e){ return found[1]; }
+  }
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function render(article,id){
+    var title=article.title||id;
+    document.title=title;
+    var meta=[];
+    if(article.published_date) meta.push(chip(article.published_date));
+    if(article.bible_passage) meta.push(chip(article.bible_passage));
+    if(article.author) meta.push(chip(article.author));
+
+    var out='<p class="kicker">Source article</p><h1>'+esc(title)+'</h1>';
+    if(meta.length) out+='<p class="meta">'+meta.join('')+'</p>';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage) out+='<span class="ref">'+esc(article.bible_passage)+'</span>';
+      out+='</blockquote>';
+    }
+    if(article.summary) out+='<h2>Summary</h2><p>'+esc(article.summary)+'</p>';
+    if(article.keywords&&article.keywords.length){
+      out+='<h2>Keywords</h2><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length) out+='<h2>Topics</h2><div class="chips">'+topics.join('')+'</div>';
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h2>Article</h2><div class="body-text">'+paras+'</div>';
+    }
+    view.innerHTML=out;
+    window.scrollTo(0,0);
+  }
+
+  if(!wanted){
+    view.innerHTML='<p class="msg">No source was chosen. Open this page as '
+      +'<code>source.html?id=ARTICLE_ID</code>.</p>';
+    return;
+  }
+
+  // Each file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    if(id===wanted) render(article,id);
+  };
+
+  var script=document.createElement('script');
+  script.src='sources/'+wanted+'.js';
+  script.onerror=function(){
+    view.innerHTML='<p class="msg">The file <code>sources/'+esc(wanted)+'.js</code> did not load.</p>';
+  };
+  document.body.appendChild(script);
+})();
+</script>
+</body>
+</html>

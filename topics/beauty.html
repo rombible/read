@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beauty</title>
+<meta name="description" content="Beauty is not a decoration added to faith; it is a way of seeing what God made. The Bible calls creation a poem, a craftsman&#x27;s work and an image to be restored. Beauty also draws desire, so it can sit at the centre of a life or at its edge. Scripture holds beauty beside terror, grief and death, and ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Beauty</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Beauty</h1>
+    <p class="lead">Beauty is not a decoration added to faith; it is a way of seeing what God made. The Bible calls creation a poem, a craftsman&#x27;s work and an image to be restored. Beauty also draws desire, so it can sit at the centre of a life or at its edge. Scripture holds beauty beside terror, grief and death, and it promises a day when the last tear is wiped away. The practice is to look, to make, and to love what is worth loving.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A world made as art</h2></div><div class="section-body"><p>The first claim of the Bible is not a machine but a work of art. When Jesus calls the disciples and promises to make them fishers of men, the word behind make carries the sense of shaping and forming <sup class="cite"><a href="#source-dialog" data-cite="2004-05-05-matthew-4-19-make" title="Source: Make">1</a></sup>. Creation itself reads as a poem written across the sky rather than an engine of matter <sup class="cite"><a href="#source-dialog" data-cite="2004-05-05-matthew-4-19-make" title="Source: Make">1</a></sup>.</p><figure class="pullquote"><blockquote>God’s creation is an artistic one, a divine poem written across the universe, not a machine of matter and energy.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2004-05-05-matthew-4-19-make">Make</a> <span class="refnum">[1]</span></figcaption></figure><p>David praises a God who is beautiful as well as powerful, and he joins glory to beauty in one breath <sup class="cite"><a href="#source-dialog" data-cite="2004-10-13-1-chronicles-29-11-glory" title="Source: Glory">2</a></sup>. The first verse of Genesis says God created without any helper, and the Spanish study presses the point that everything exists because God willed it <sup class="cite"><a href="#source-dialog" data-cite="2009-05-04-genesis-1-1-dia-20-aun-mas-profundo" title="Source: Día 20 – Aún Más Profundo">3</a></sup>. Hebrew thought keeps beauty inside action, and the psalm is addressed to a director whose leading is his life <sup class="cite"><a href="#source-dialog" data-cite="2010-06-03-psalm-41-1-the-art-of-hebrew-thinking" title="Source: The Art Of Hebrew Thinking">4</a></sup>. A rainbow shows the same pattern, a volume of scattered light that the eye flattens into a shape on a wall <sup class="cite"><a href="#source-dialog" data-cite="2026-10-15-the-end-of-everything-2-2" title="Source: The End of Everything 2">5</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Beauty and desire</h2></div><div class="section-body"><p>Beauty becomes dangerous when it moves to the centre. Eve sees that the tree is good for food and pleasant to the eyes, and she puts the one forbidden tree where the tree of life should stand <sup class="cite"><a href="#source-dialog" data-cite="2009-06-05-genesis-3-6-the-good-the-true-and-the-beautiful" title="Source: The Good, The True and the Beautiful">6</a></sup>. The same verse names the pull of desire, ta&#x27;ava, and the border that desire crosses <sup class="cite"><a href="#source-dialog" data-cite="2009-06-07-genesis-3-6-border-crossing" title="Source: Border Crossing">7</a></sup>. At court the pull turns political: a lovely young woman is brought to serve a dying king, and she becomes a pawn in the fight for his throne <sup class="cite"><a href="#source-dialog" data-cite="2012-08-23-1-kings-1-3-davids-other-affair" title="Source: David’s Other Affair">8</a></sup>.</p><p>Desire can be trained instead. Jesus says that anyone who wishes to follow him must deny himself, and the wish is a strong word for wanting <sup class="cite"><a href="#source-dialog" data-cite="2014-04-28-luke-9-23-the-art-of-discipline-1" title="Source: The Art of Discipline (1)">9</a></sup>. Denial is a plain no, spoken to one list in favour of another <sup class="cite"><a href="#source-dialog" data-cite="2014-04-29-luke-9-23-the-art-of-discipline-2" title="Source: The Art of Discipline (2)">10</a></sup>. Taking the cross is a lifting, and the same verb pictures lifting a prayer <sup class="cite"><a href="#source-dialog" data-cite="2014-05-01-luke-9-23-the-art-of-discipline-3" title="Source: The Art of Discipline (3)">11</a></sup>.</p><p>Paul gives the test for what may stay. Think on what is lovely, and let the lovely be what draws you toward friendship with God <sup class="cite"><a href="#source-dialog" data-cite="2009-03-18-philippians-4-8-competitive-advantage" title="Source: Competitive Advantage">12</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2013-03-07-philippians-4-8-newtons-laws" title="Source: Newton’s Laws">13</a></sup>. David goes further and calls the steady love of God better than life itself <sup class="cite"><a href="#source-dialog" data-cite="2020-08-09-psalm-63-3-the-good-the-true-and-the-beautiful-2" title="Source: The Good, the True, and the Beautiful">14</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The artist at work</h2></div><div class="section-body"><p>Scripture honours the maker. Huram-abi is sent to the temple because he is skilled in metal, stone, wood and cloth, and his skill is God&#x27;s gift for God&#x27;s house <sup class="cite"><a href="#source-dialog" data-cite="2018-11-22-2-chronicles-2-13-14-the-wise-craftsman-2" title="Source: The Wise Craftsman">15</a></sup>. The craftsmen who built the old churches left the same offering, and their work still stirs reverence <sup class="cite"><a href="#source-dialog" data-cite="2012-08-16-florence-and-pisa" title="Source: Florence and Pisa">16</a></sup>. Ravenna records the shift from Byzantine to Renaissance art in its mosaics <sup class="cite"><a href="#source-dialog" data-cite="2018-05-21-ravenna-italy" title="Source: Ravenna, Italy">17</a></sup>.</p><p>Art also needs time. A visitor to old buildings wonders what became of the men who spent a life on one façade, and he sees that God is the greatest craftsman, slow with his image in us <sup class="cite"><a href="#source-dialog" data-cite="2015-09-20-views" title="Source: Views">18</a></sup>. One reader went from fishing to painting portraits for a president, and his story shows a gift that opened a door <sup class="cite"><a href="#source-dialog" data-cite="2018-03-27-my-friend-macky" title="Source: My Friend, Macky">19</a></sup>. The same care belongs to words, because a gloss is not a translation and the difference is aesthetic as well as exact <sup class="cite"><a href="#source-dialog" data-cite="2011-02-03-hebrews-1-1-gloss-or-matte-finish" title="Source: Gloss or Matte Finish?">20</a></sup>. The psalmist even speaks of the art of writing, a phrase the Greek tradition supplied <sup class="cite"><a href="#source-dialog" data-cite="2022-08-16-psalm-71-15-now-hear-this" title="Source: Now Hear This">21</a></sup>.</p><p>Art can also teach wrongly. A mistranslation gave Moses horns, and European sculpture copied the error for centuries <sup class="cite"><a href="#source-dialog" data-cite="2018-01-18-exodus-34-29-moses-face" title="Source: Moses’ Face">22</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Beauty and the law</h2></div><div class="section-body"><p>The law arrives with terror and beauty at once. Israel hears the commands at the mountain, and the gift is for Israel first, not for the nations <sup class="cite"><a href="#source-dialog" data-cite="2019-10-02-exodus-20-1-2-a-terrible-beauty-1" title="Source: A Terrible Beauty (1)">23</a></sup>. The opening word is anochi rather than the usual ani, a wider form that the teachers read as a sign of relationship and flexibility <sup class="cite"><a href="#source-dialog" data-cite="2019-10-03-exodus-20-1-2-a-terrible-beauty-2" title="Source: A Terrible Beauty (2)">24</a></sup>.</p><p>The same beauty shows in patient judgement. Wheat and tares grow together, and the skill of the farmer is to wait instead of pulling too soon <sup class="cite"><a href="#source-dialog" data-cite="2015-10-24-matthew-13-30-the-art-of-distinguishing" title="Source: The Art of Distinguishing">25</a></sup>. Isaiah sets the choice as a plain if: listen and eat, refuse and be eaten <sup class="cite"><a href="#source-dialog" data-cite="2023-07-18-isaiah-1-19-20-conditionals-1" title="Source: Conditionals (1)">26</a></sup>. Forgetting is also an art, and Israel lost the story in a single generation <sup class="cite"><a href="#source-dialog" data-cite="2017-06-06-judges-2-10-the-art-of-forgetting" title="Source: The Art of Forgetting">27</a></sup>. God answers by beautifying the afflicted, a Hebrew picture of honour restored <sup class="cite"><a href="#source-dialog" data-cite="2015-01-26-psalm-149-4-biblical-beauty" title="Source: Biblical Beauty">28</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Joy, love and fear</h2></div><div class="section-body"><p>Joy is not a mood but a judgement about what is beautiful. James tells his readers to count trials as joy, and the Greek tradition behind the word tied the highest pleasure to seeing the good <sup class="cite"><a href="#source-dialog" data-cite="2019-06-10-james-1-2-joyful-joyful-we-adore-thee-2-2" title="Source: Joyful, Joyful, We Adore Thee (2)">29</a></sup>. The theme returns years later with the same claim, that joy waits at the end of the trial <sup class="cite"><a href="#source-dialog" data-cite="2025-06-12-james-1-2-joyful-joyful-we-adore-thee-rewind" title="Source: Joyful Joyful We Adore Thee Rewind">30</a></sup>.</p><p>Love casts out fear because love is complete. John says perfect love removes the dread of punishment, and his argument is about family rather than sentiment <sup class="cite"><a href="#source-dialog" data-cite="2019-02-18-1-john-4-18-the-art-of-perfection" title="Source: The Art of Perfection">31</a></sup>. The image of God is the pattern for that likeness, since the believer is remade into the original work of art in the Son <sup class="cite"><a href="#source-dialog" data-cite="2007-08-04-romans-8-29-original-art" title="Source: Original Art">32</a></sup>. Paul finishes his race with excellence and harmony, and he borrows the word of a contest judged for beauty <sup class="cite"><a href="#source-dialog" data-cite="2007-09-21-2-timothy-4-7-with-the-end-in-mind" title="Source: With the End in Mind">33</a></sup>. Even inspiration is not the same as certainty, and Genesis can be read as a crafted book <sup class="cite"><a href="#source-dialog" data-cite="2021-11-25-2-timothy-3-16-a-critical-commentary" title="Source: A Critical Commentary">34</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Beauty at the end</h2></div><div class="section-body"><p>Death is where beauty is tested. John pictures a day when every tear is wiped away, and the cemetery at Staglieno shows how people answer that promise with marble <sup class="cite"><a href="#source-dialog" data-cite="2022-05-01-beautiful-death" title="Source: Beautiful Death">35</a></sup>. The sculptures there try to redeem the decay they mark, and they fail because the dead stay dead <sup class="cite"><a href="#source-dialog" data-cite="2022-08-30-revelation-21-4-kissing-cousins-3" title="Source: Kissing cousins (3)">36</a></sup>. Desire and death are close cousins, and Revelation answers both with a resurrection <sup class="cite"><a href="#source-dialog" data-cite="2022-08-28-revelation-21-4-kissing-cousins-1" title="Source: Kissing cousins (1)">37</a></sup>.</p><p>The ache is real. Job describes a life that is short and restless, and the reader feels a tender and delicate sadness at the list of places never seen <sup class="cite"><a href="#source-dialog" data-cite="2022-10-21-job-14-1-a-tender-and-delicate-sadness" title="Source: A Tender and Delicate Sadness">38</a></sup>. Ecclesiastes calls the whole world vapour, and it still notices that a person is a work of art on a stage <sup class="cite"><a href="#source-dialog" data-cite="2024-03-18-ecclesiastes-1-1-2-reel-life" title="Source: Reel Life">39</a></sup>. The psalm asks who can show us any good, and the answer is God rather than the news <sup class="cite"><a href="#source-dialog" data-cite="2025-10-28-psalm-4-6-its-so-depressing" title="Source: Its So Depressing">40</a></sup>.</p><p>The land keeps its own beauty as a gift to see. A tour announcement describes the forests around Jerusalem and a chance to plant a tree <sup class="cite"><a href="#source-dialog" data-cite="2015-09-02-israel-2016" title="Source: ISRAEL 2016">41</a></sup>. The invitation comes again a month later with the coastal plain and the hills <sup class="cite"><a href="#source-dialog" data-cite="2015-10-04-israel-tour-2016" title="Source: Israel Tour 2016">42</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

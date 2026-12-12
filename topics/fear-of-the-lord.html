@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fear of the Lord</title>
+<meta name="description" content="The Bible uses one word for two very different fears. One fear hides from God and freezes a person; the other stands before him with respect and trust. The Hebrew verb yare carries both senses, and the context decides which one is meant. Grace removes the fear that enslaves, not the awe that worship">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Fear of the Lord</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Fear of the Lord</h1>
+    <p class="lead">The Bible uses one word for two very different fears. One fear hides from God and freezes a person; the other stands before him with respect and trust. The Hebrew verb yare carries both senses, and the context decides which one is meant. Grace removes the fear that enslaves, not the awe that worships. The study follows that difference through the garden, the psalms and the ordinary worries of a week.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>One word, two fears</h2></div><div class="section-body"><p>English hides a problem that Hebrew shows plainly. The verb yare has five senses, and a reader has to ask which one a sentence uses <sup class="cite"><a href="#source-dialog" data-cite="2008-03-01-exodus-18-21-wise-guys-2" title="Source: Wise Guys (2)">1</a></sup>. Fear of the Lord in the wisdom books means respect, devotion and reverence, not terror of a threat <sup class="cite"><a href="#source-dialog" data-cite="2004-09-25-proverbs-14-26-confidence" title="Source: Confidence">2</a></sup>. Once that is clear, a strange line begins to make sense: reverence produces confidence, and the children of such a person have a place to run to.</p><figure class="pullquote"><blockquote>The fear of the Lord is strong confidence; and his children shall have a place of refuge.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2004-09-25-proverbs-14-26-confidence">Confidence</a> <span class="refnum">[2]</span></figcaption></figure><p>The same reverence is called the beginning of wisdom. The Hebrew word for beginning, re&#x27;shiyth, comes from the word for head, and it points to a start that already has a goal in view <sup class="cite"><a href="#source-dialog" data-cite="2006-07-18-proverbs-9-10-goal-and-process" title="Source: Goal and Process">3</a></sup>. Reverence is not the first lesson before the real subject. It sets the direction of everything learned after it.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The fear that enslaves</h2></div><div class="section-body"><p>The other fear starts in the garden. Adam hears God in the garden and hides, and his first sentence is that he was afraid <sup class="cite"><a href="#source-dialog" data-cite="2018-07-20-genesis-3-10-the-most-frightening-thing-on-earth" title="Source: The Most Frightening Thing on Earth">4</a></sup>. Shame and fear arrive together, and the presence that should be home becomes a threat. Peter repeats the pattern at the fire in the courtyard, where a servant girl&#x27;s question is enough to make him deny a friend <sup class="cite"><a href="#source-dialog" data-cite="2012-09-15-matthew-26-72-in-the-face-of-fear" title="Source: In the Face of Fear">5</a></sup>.</p><p>Fear also stops a whole people at the border. The spies return from the land and slander Moses, and the report grows larger than the evidence <sup class="cite"><a href="#source-dialog" data-cite="2022-05-30-numbers-13-31-sneaking-around" title="Source: Sneaking Around">6</a></sup>. Jonah runs in the opposite direction, and the text distinguishes flight that comes from fear from flight that comes from open rebellion <sup class="cite"><a href="#source-dialog" data-cite="2010-03-30-jonah-3-1-fifty-ways-to-leave" title="Source: Fifty Ways To Leave">7</a></sup>. The coward is not merely weak; the coward refuses to trust that God governs what he cannot see <sup class="cite"><a href="#source-dialog" data-cite="2011-10-21-revelation-1-17-18-the-heresy-of-fear" title="Source: The Heresy of Fear">8</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Love that removes dread</h2></div><div class="section-body"><p>The New Testament answers the enslaving fear with adoption. Believers do not receive a spirit of slavery that leads back into fear, but a spirit of adoption, and the proof is the family word Abba <sup class="cite"><a href="#source-dialog" data-cite="2014-12-07-romans-8-14-15-second-verse" title="Source: Second Verse">9</a></sup>. John states the result: perfect love casts out fear, because fear expects punishment <sup class="cite"><a href="#source-dialog" data-cite="2019-02-22-1-john-4-18-up-close-and-personal-2" title="Source: Up Close and Personal">10</a></sup>. Paul tells Timothy that God gives a spirit of power, love and discipline rather than timidity <sup class="cite"><a href="#source-dialog" data-cite="2017-10-17-2-timothy-1-7-the-anti-isaac-god" title="Source: The Anti-Isaac God">11</a></sup>.</p><p>This does not erase the warning of Jesus. He tells his hearers to fear the One who has authority over the soul, and he says it to people who were afraid of the wrong things <sup class="cite"><a href="#source-dialog" data-cite="2019-04-19-luke-12-5-the-eternal-executioner" title="Source: The Eternal Executioner">12</a></sup>. The command not to fear the body&#x27;s killer rests on that larger fear, not on denial. Where the Spirit of the Lord is, the same Paul adds, there is freedom <sup class="cite"><a href="#source-dialog" data-cite="2005-10-31-2-corinthians-3-17-niv-scandalous-risky-and-insane" title="Source: Scandalous, Risky and Insane">13</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Awe and the hidden God</h2></div><div class="section-body"><p>Awe needs something larger than a person to stand before. David says that God made darkness his pavilion, and another psalm repeats the image of a God who hides himself <sup class="cite"><a href="#source-dialog" data-cite="2006-03-03-2-samuel-22-12-god-of-the-dark" title="Source: God of the Dark">14</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2015-12-23-psalm-18-11-the-hidden-god-2" title="Source: The Hidden God">15</a></sup>. The book of Job pushes further, asking whether a person can bind the stars, and it notes that electric light has robbed many people of the plain awe of a night sky <sup class="cite"><a href="#source-dialog" data-cite="2020-09-27-job-38-31-32-paradise-lost" title="Source: Paradise Lost">16</a></sup>.</p><p>The prophets treat that awe as a fact. Amos asks who can keep from trembling when the lion roars <sup class="cite"><a href="#source-dialog" data-cite="2021-03-29-amos-3-8-food-poisoning-2" title="Source: Food Poisoning">17</a></sup>. Micah plays on Hebrew senses, where a person sees the name and hears the rod, and the English verbs miss that overlap <sup class="cite"><a href="#source-dialog" data-cite="2015-04-01-micah-6-9-whos-the-audience" title="Source: Who’s the Audience?">18</a></sup>. The psalm calls this fear clean and enduring, which fits a response to character rather than to danger <sup class="cite"><a href="#source-dialog" data-cite="2011-01-24-psalm-19-9-mrs-malaprop" title="Source: Mrs. Malaprop">19</a></sup>. Job is described as blameless, upright and God-fearing, and the third word is not a flaw in the list <sup class="cite"><a href="#source-dialog" data-cite="2025-03-10-job-1-1-perfection" title="Source: Perfection">20</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Fear in an ordinary week</h2></div><div class="section-body"><p>Most fear is smaller than a lion. Jesus names food, drink and clothing, and the passage treats anxiety as a question about who is in control <sup class="cite"><a href="#source-dialog" data-cite="2024-01-15-matthew-6-25-anxiety-1" title="Source: Anxiety (1)">21</a></sup>. Peter tells the anxious to throw that weight on God, because he cares <sup class="cite"><a href="#source-dialog" data-cite="2021-08-30-1-peter-5-7-13-3-x-2" title="Source: 13.3% X 2">22</a></sup>. Prayer itself can be mostly groaning when the words do not come <sup class="cite"><a href="#source-dialog" data-cite="2009-04-03-romans-8-26-hurting-prayer" title="Source: Hurting Prayer">23</a></sup>.</p><p>Fear grows where a life is divided into sealed rooms. Exposing every room takes courage, and that is why trust and risk belong together <sup class="cite"><a href="#source-dialog" data-cite="2014-02-24-psalm-25-2-watertight" title="Source: Watertight">24</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2013-06-01-psalm-125-1-eternal-security-rewind" title="Source: Eternal Security – Rewind">25</a></sup>. Jesus wept and was greatly disturbed at the tomb, so strong feeling is not the same as unbelief <sup class="cite"><a href="#source-dialog" data-cite="2006-12-06-john-11-38-emotional-management" title="Source: Emotional Management">26</a></sup>. The man who wants to meet God also fears the meeting, because the meeting ends his excuses <sup class="cite"><a href="#source-dialog" data-cite="2015-07-03-isaiah-1-18-not-knowing-what-to-ask" title="Source: Not Knowing What to Ask">27</a></sup>.</p><p>The daily habits of the community carry the answer. The Amidah, the standing prayer of the synagogue, puts the worshipper in that posture of reverence every morning <sup class="cite"><a href="#source-dialog" data-cite="2010-09-11-shabbos-104a" title="Source: Shabbos 104a">28</a></sup>. Seeking God is not a mental exercise, because the Hebrew verb bāqaš is rarely only cognitive <sup class="cite"><a href="#source-dialog" data-cite="2023-04-03-jeremiah-29-13-head-trip" title="Source: Head Trip">29</a></sup>. A demoniac can be afraid of Jesus too, and the gospel keeps that scene personal rather than theoretical <sup class="cite"><a href="#source-dialog" data-cite="2016-07-17-mark-5-7-its-personal" title="Source: It’s Personal">30</a></sup>. A word study matters here, since the Greek word for fear sounded odd to Greek speakers when it was used for worship <sup class="cite"><a href="#source-dialog" data-cite="2013-03-04-philippians-4-8-shrink-wrap" title="Source: Shrink Wrap">31</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Reverence as a way to live</h2></div><div class="section-body"><p>The teacher of Ecclesiastes ends with a short answer: fear God and keep his commandments. Love, grace and mercy feed thanksgiving, yet they do not replace worship <sup class="cite"><a href="#source-dialog" data-cite="2007-09-08-ecclesiastes-12-13-duty-bound" title="Source: Duty-Bound">32</a></sup>. The same writer&#x27;s conclusion is not grim, because grace brings a person into the joy of being bound to God.</p><p>Jesus makes that binding concrete. He tells his followers to deny themselves, take up the cross each day and walk behind him <sup class="cite"><a href="#source-dialog" data-cite="2011-06-07-luke-9-23-the-heart-of-darkness-second-edition" title="Source: The Heart of Darkness – second edition">33</a></sup>. The psalmist then invites anyone who fears God to hear what God has done for his soul <sup class="cite"><a href="#source-dialog" data-cite="2020-01-12-psalm-66-16-beyond-power" title="Source: Beyond Power">34</a></sup>. John falls down as if dead, and the hand that touches him says not to be afraid <sup class="cite"><a href="#source-dialog" data-cite="2011-10-21-revelation-1-17-18-the-heresy-of-fear" title="Source: The Heresy of Fear">8</a></sup>.</p><p>So the practice is plain. Set your source, your rescue and your defense in God, and dread loses its ground <sup class="cite"><a href="#source-dialog" data-cite="2004-01-25-psalm-27-1-dread" title="Source: Dread">35</a></sup>. Take the help he promises, since the Hebrew word for help means to rescue <sup class="cite"><a href="#source-dialog" data-cite="2003-01-03-isaiah-41-13-help-2" title="Source: Help">36</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2005-02-09-isaiah-41-13-do-not-fear" title="Source: Do not fear">37</a></sup>. Remember that he has redeemed you, which is the only reason a person can leave the world of fear <sup class="cite"><a href="#source-dialog" data-cite="2005-05-15-isaiah-43-1-redeemed-2" title="Source: The Reason Why (2)">38</a></sup>. Keep the name of God personal, because the One who holds divine status has a name <sup class="cite"><a href="#source-dialog" data-cite="2018-06-10-psalm-38-1-my-personal-god-2" title="Source: My Personal God">39</a></sup>. Guard the mouth when the wicked are near, and let reverence shape the words <sup class="cite"><a href="#source-dialog" data-cite="2018-12-11-psalm-39-1-headlines" title="Source: Headlines">40</a></sup>. Then the fear of the Lord becomes what the psalm called it: clean, lasting and safe.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

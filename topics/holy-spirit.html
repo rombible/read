@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holy Spirit</title>
+<meta name="description" content="The Spirit of God is the one who gives skill, dwells in a person and teaches the Scriptures. The articles show the Spirit at work from the building of the tabernacle to the prayers of a believer who has no words left. They also warn that a person can grieve the Spirit, and that a work begun in the S">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Holy Spirit</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Holy Spirit</h1>
+    <p class="lead">The Spirit of God is the one who gives skill, dwells in a person and teaches the Scriptures. The articles show the Spirit at work from the building of the tabernacle to the prayers of a believer who has no words left. They also warn that a person can grieve the Spirit, and that a work begun in the Spirit cannot be finished in the flesh. The last section asks what a life led by the Spirit looks like on an ordinary day.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>The Spirit gives and stays</h2></div><div class="section-body"><p>The first work of the Spirit in these articles is skill. Bezalel receives the Spirit for the making of the tabernacle, so the gift is practical before it is emotional <sup class="cite"><a href="#source-dialog" data-cite="2004-01-03-exodus-31-3-4-spirit" title="Source: Spirit">1</a></sup>. The same Spirit gives in a way that leaves the mystery in place, and the one who receives it makes the mystery real in ordinary work <sup class="cite"><a href="#source-dialog" data-cite="2004-01-03-exodus-31-3-4-spirit" title="Source: Spirit">1</a></sup>. Paul goes further and says the Spirit who raised Jesus will give life to mortal bodies, because that Spirit takes up residence <sup class="cite"><a href="#source-dialog" data-cite="2004-04-08-romans-8-11-indwells" title="Source: Indwells">2</a></sup>. The body of a believer is a dwelling, and that changes what a person does with it <sup class="cite"><a href="#source-dialog" data-cite="2015-01-06-1-corinthians-6-19-who-do-you-think-you-are" title="Source: Who Do You Think You Are?">3</a></sup>.</p><p>The Spirit also teaches. Luke says that Jesus opened the minds of the disciples so that they could understand the Scriptures, which means understanding is given <sup class="cite"><a href="#source-dialog" data-cite="2006-08-23-luke-24-45-the-first-fruits-of-thought" title="Source: The First Fruits of Thought">4</a></sup>. The new birth is the work of the Spirit, since what is born of the flesh is flesh and what is born of the Spirit is spirit <sup class="cite"><a href="#source-dialog" data-cite="2008-03-21-john-3-6-birthright" title="Source: Birthright">5</a></sup>. Jesus compares the Spirit to wind, and the Hebrew word ruach carries both meanings at once <sup class="cite"><a href="#source-dialog" data-cite="2013-09-11-john-3-8-ruach" title="Source: Ruach">6</a></sup>. The promise of the Father is given to those who ask, so prayer and gift belong together <sup class="cite"><a href="#source-dialog" data-cite="2014-06-22-luke-11-13-spirit-confusion" title="Source: Spirit Confusion">7</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Begin in the Spirit, finish in the Spirit</h2></div><div class="section-body"><p>Paul asks the Galatians a sharp question about their progress. The life that began with the Spirit cannot be brought to its end by the strength of the flesh <sup class="cite"><a href="#source-dialog" data-cite="2007-06-04-galatians-3-3-finishing-touches" title="Source: Finishing Touches">8</a></sup>. Hebrews calls the readers to leave the first lessons and go on to maturity, and the call assumes that growth is possible <sup class="cite"><a href="#source-dialog" data-cite="2005-02-22-hebrews-6-1-maturity" title="Source: Maturity">9</a></sup>. Paul tells the Ephesians to grow up into the head, and the verb describes a living increase rather than a single decision <sup class="cite"><a href="#source-dialog" data-cite="2011-02-22-ephesians-4-15-down-is-up" title="Source: Down Is Up">10</a></sup>.</p><figure class="pullquote"><blockquote>Having begun by the Spirit, are you now being perfected by the flesh?</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2007-06-04-galatians-3-3-finishing-touches">Finishing Touches</a> <span class="refnum">[8]</span></figcaption></figure><p>The flesh is not only bad behaviour. Paul uses sarx for a whole way of thinking that fights the Spirit, and that way of thinking has a shape a reader can learn to see <sup class="cite"><a href="#source-dialog" data-cite="2008-03-21-john-3-6-birthright" title="Source: Birthright">5</a></sup>. A mind set on the flesh ends in death, while a mind set on the Spirit finds life and peace <sup class="cite"><a href="#source-dialog" data-cite="2017-04-10-romans-8-6-the-perfection-syndrome" title="Source: The Perfection Syndrome">11</a></sup>. The works of the flesh are listed in Galatians, and the list reads like a diagnosis rather than a surprise <sup class="cite"><a href="#source-dialog" data-cite="2020-04-19-galatians-5-19-21-the-sarx-virus" title="Source: The Sárx Virus">12</a></sup>. The fruit of the Spirit is the other kind of evidence, and a vine never feeds itself <sup class="cite"><a href="#source-dialog" data-cite="2009-03-13-galatians-5-22-phantom-grapes" title="Source: Phantom Grapes">13</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The Spirit prays for us</h2></div><div class="section-body"><p>The Spirit does not only command; He helps. Paul says the Spirit of adoption lets a person cry Abba, Father, and the cry is the sound of a child and not of a slave <sup class="cite"><a href="#source-dialog" data-cite="2006-11-25-romans-8-15-the-sound-of-adoption" title="Source: The Sound of Adoption">14</a></sup>. When the prayer is too heavy to carry, the Spirit intercedes with groans that have no words <sup class="cite"><a href="#source-dialog" data-cite="2012-12-07-romans-8-26-rest-and-protection" title="Source: Rest and Protection">15</a></sup>. The heart that receives that help is soft enough to accept what God brings <sup class="cite"><a href="#source-dialog" data-cite="2012-12-17-romans-8-26-a-soft-heart" title="Source: A Soft Heart">16</a></sup>. The Spirit also confirms to the human spirit that the person belongs to God <sup class="cite"><a href="#source-dialog" data-cite="2020-12-06-romans-8-16-17-how-do-we-know" title="Source: How Do We Know?">17</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2020-05-01-romans-8-16-one-more-gust-of-wind" title="Source: One More Gust of Wind">18</a></sup>.</p><figure class="pullquote"><blockquote>When we come to YHWH with prayers so heavy on our souls we can barely carry them, the Spirit falls in with us.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2012-12-07-romans-8-26-rest-and-protection">Rest and Protection</a> <span class="refnum">[15]</span></figcaption></figure><p>Being led by the Spirit is therefore a family matter and not a technique <sup class="cite"><a href="#source-dialog" data-cite="2014-12-06-romans-8-14-15-get-a-grip-2" title="Source: Get a Grip">19</a></sup>. The cry of a child is not a polished sentence, and Paul treats the plain expression as enough <sup class="cite"><a href="#source-dialog" data-cite="2014-12-09-romans-8-14-15-unworthy-expression" title="Source: Unworthy Expression">20</a></sup>. One article asks what the Spirit does with a person who feels unworthy to speak at all, and the answer is that the Spirit speaks in his place <sup class="cite"><a href="#source-dialog" data-cite="2014-12-09-romans-8-14-15-unworthy-expression" title="Source: Unworthy Expression">20</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Do not grieve the Spirit</h2></div><div class="section-body"><p>The Spirit can be resisted. Jesus warns about a word against the Holy Spirit, and the warning is about rejecting the authority behind the work <sup class="cite"><a href="#source-dialog" data-cite="2009-08-27-mark-3-29-blasphemy-against-the-holy-spirit" title="Source: Blasphemy against the Holy Spirit">21</a></sup>. Isaiah is the one Old Testament passage that speaks of grieving God&#x27;s Spirit, and the grief is real <sup class="cite"><a href="#source-dialog" data-cite="2009-08-27-mark-3-29-blasphemy-against-the-holy-spirit" title="Source: Blasphemy against the Holy Spirit">21</a></sup>. Confession is the way back. John writes that God is faithful to forgive when sins are named, and he uses the plural on purpose <sup class="cite"><a href="#source-dialog" data-cite="2009-11-24-1-john-1-9-the-fine-print" title="Source: The Fine Print">22</a></sup>.</p><p>David prays for a clean heart and asks that the Spirit not be taken from him, and both requests belong to the same prayer <sup class="cite"><a href="#source-dialog" data-cite="2014-12-29-psalm-51-10-nearing-the-end-2" title="Source: Nearing the End (2)">23</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2014-12-31-psalm-51-11-nearing-the-end-4" title="Source: Nearing the End (4)">24</a></sup>. Jude describes people who set themselves apart and do not have the Spirit, which is a description of a life rather than a single act <sup class="cite"><a href="#source-dialog" data-cite="2008-09-08-human-reduction" title="Source: Human Reduction">25</a></sup>. A church can keep its routine and lose the presence, and Revelation names that danger <sup class="cite"><a href="#source-dialog" data-cite="2020-06-15-revelation-21-5-the-devils-gonna-get-you" title="Source: The Devil’s Gonna’ Get You">26</a></sup>. The same book warns against a spiritual excitement that comes from somewhere other than God <sup class="cite"><a href="#source-dialog" data-cite="2020-08-20-revelation-1-10-the-man-from-phrygia" title="Source: The Man from Phrygia">27</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Life in the Spirit</h2></div><div class="section-body"><p>The Spirit produces a visible life. Paul tells the Ephesians to imitate God as beloved children, and he expects that they can do it <sup class="cite"><a href="#source-dialog" data-cite="2010-02-13-ephesians-5-1-copy-machine" title="Source: Copy Machine">28</a></sup>. When the Spirit came on Amasai, the picture was a man putting on new clothes, and other people would notice <sup class="cite"><a href="#source-dialog" data-cite="2010-08-31-1-chronicles-12-18-put-on-the-armor" title="Source: Put On The Armor">29</a></sup>. The unity of the Spirit is kept in a bond of peace, and Paul ties that peace to chains rather than to freedom <sup class="cite"><a href="#source-dialog" data-cite="2012-07-29-ephesians-4-3-take-my-yoke" title="Source: Take My Yoke">30</a></sup>. A walk worthy of the calling is the practical form of the doctrine <sup class="cite"><a href="#source-dialog" data-cite="2013-01-01-ephesians-4-1-first-get-a-lawyer" title="Source: First, Get a Lawyer">31</a></sup>.</p><p>The Spirit also marks ordinary life. A mezuzah on the doorpost makes a house a place where God&#x27;s word is kept <sup class="cite"><a href="#source-dialog" data-cite="2008-03-08-deuteronomy-6-9-houses-of-god" title="Source: Houses of God">32</a></sup>. A person who turns away in his heart is warned in Deuteronomy, and the warning is about a root that grows in secret <sup class="cite"><a href="#source-dialog" data-cite="2015-06-25-deuteronomy-29-18-how-do-you-do-that" title="Source: How Do You Do That?">33</a></sup>. Zephaniah describes the complacent who say that God does neither good nor harm <sup class="cite"><a href="#source-dialog" data-cite="2016-01-14-zephaniah-1-12-the-day-of-fools" title="Source: The Day of Fools">34</a></sup>. Samson feels the Spirit stir him at times, and the story shows both the gift and the waste <sup class="cite"><a href="#source-dialog" data-cite="2017-06-05-judges-13-25-gods-foot" title="Source: God’s Foot">35</a></sup>. Saul receives another heart and a new capacity, and the change is given before it is earned <sup class="cite"><a href="#source-dialog" data-cite="2017-01-19-1-samuel-10-6-history-revised" title="Source: History Revised">36</a></sup>.</p><p>So ask for the Spirit and then live like a person who has Him. The psalmist thirsts in a dry land, and the thirst is the right posture for prayer <sup class="cite"><a href="#source-dialog" data-cite="2018-04-09-psalm-63-1-sunburned-5" title="Source: Sunburned (5)">37</a></sup>. The soul blesses God from the inside out, and that praise is learned rather than felt <sup class="cite"><a href="#source-dialog" data-cite="2015-07-25-psalm-103-1-the-genesis-of-psalms" title="Source: The Genesis of Psalms">38</a></sup>. Pure religion visits the widow and keeps a person unstained, which is a life the Spirit can fill <sup class="cite"><a href="#source-dialog" data-cite="2019-07-29-james-1-27-history-lesson-2" title="Source: History Lesson (2)">39</a></sup>. The one who thinks he is spiritual should show it in peace and service, not in display <sup class="cite"><a href="#source-dialog" data-cite="2013-05-17-1-corinthians-14-37-the-greek-navi" title="Source: The Greek navi">40</a></sup>. Comfort belongs to this life too, because God refuses to accept the bad news about His people <sup class="cite"><a href="#source-dialog" data-cite="2007-07-26-isaiah-54-11-bad-news" title="Source: Bad News">41</a></sup>. And the man who thinks he knows the mind of the Lord is asked to remember that Satan has a plan of his own <sup class="cite"><a href="#source-dialog" data-cite="2008-05-03-corinthians-2-11-hard-knocks" title="Source: Hard Knocks">42</a></sup>. Keep the vessel clean and the presence will have room <sup class="cite"><a href="#source-dialog" data-cite="2015-03-15-philippians-2-1-stand-by-me-2" title="Source: Stand by Me (2)">43</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2014-08-14-philippians-2-2-the-last-drop" title="Source: The Last Drop">44</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

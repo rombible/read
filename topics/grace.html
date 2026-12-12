@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grace</title>
+<meta name="description" content="Grace is favor that a person did not earn. The Hebrew hen and the Greek charis both carry giving, delight and welcome. Grace does not cancel the law, because the law was given to help people live inside it. Grace also does not excuse sin, since the same letters warn that God judges what people do. G">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Grace</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Grace</h1>
+    <p class="lead">Grace is favor that a person did not earn. The Hebrew hen and the Greek charis both carry giving, delight and welcome. Grace does not cancel the law, because the law was given to help people live inside it. Grace also does not excuse sin, since the same letters warn that God judges what people do. Grace is enough for today and it teaches a person how to walk.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Favor, not a transaction</h2></div><div class="section-body"><p>The word grace begins as favor. The Hebrew noun is hen, and the Greek word charis carries the same sense of giving, delight and welcome <sup class="cite"><a href="#source-dialog" data-cite="2004-02-20-ephesians-2-8-grace-3" title="Source: Grace">1</a></sup>. Noah found favor in the eyes of the Lord, and the writer calls him the backwards man, because the favor turned his name inward <sup class="cite"><a href="#source-dialog" data-cite="2014-10-07-genesis-6-8-the-backwards-man" title="Source: The Backwards Man">2</a></sup>. Chanan is the basic verb for that favor, and the Greek translates it as charis <sup class="cite"><a href="#source-dialog" data-cite="2007-01-06-jeremiah-3-21-basic-vocabulary" title="Source: Basic Vocabulary">3</a></sup>. A good name and esteem are worth more than silver, and both are gifts of hen <sup class="cite"><a href="#source-dialog" data-cite="2015-05-30-proverbs-22-1-gods-business" title="Source: God’s Business">4</a></sup>.</p><p>Favor also comes with a condition in the older stories. Noah found grace, yet the text places confession and compassion before the demonstration of favor <sup class="cite"><a href="#source-dialog" data-cite="2012-01-06-exodus-34-6-under-his-wings" title="Source: Under His Wings">5</a></sup>. Grace is promised after repentance, not as a substitute for it.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Enough for today</h2></div><div class="section-body"><p>Paul hears one answer to his weakness: my grace is sufficient. The Greek word arkeo means that the supply is enough, not that the trouble is small <sup class="cite"><a href="#source-dialog" data-cite="2003-01-22-ii-corinthians-12-9-sufficient-3" title="Source: Sufficient">6</a></sup>. The letter opens a year with the same line, and the point is a freedom to be content with what God gives <sup class="cite"><a href="#source-dialog" data-cite="2005-01-01-2-corinthians-12-9-sufficient" title="Source: Sufficient">7</a></sup>.</p><figure class="pullquote"><blockquote>God’s grace frees us to be content with His benevolent provision.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-01-01-2-corinthians-12-9-sufficient">Sufficient</a> <span class="refnum">[7]</span></figcaption></figure><p>Israel found grace in the wilderness while it looked for rest, so grace can meet a people between one place and the next <sup class="cite"><a href="#source-dialog" data-cite="2005-05-31-jeremiah-31-2-rest" title="Source: The Context of “Rest”">8</a></sup>. The daily bread of the model prayer asks for enough for the day, and the strange word epiousios keeps the request small and present <sup class="cite"><a href="#source-dialog" data-cite="2009-03-01-matthew-6-11-bridging-the-gap" title="Source: Bridging The Gap">9</a></sup>. Peter tells anxious readers to hand their worry over, because the one who cares is the one who gives <sup class="cite"><a href="#source-dialog" data-cite="2008-01-11-1-peter-5-7-threads-of-grace" title="Source: THREADS OF GRACE">10</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Grace does not erase the law</h2></div><div class="section-body"><p>Paul refuses a bargain. If rescue comes by works, then grace is no longer grace, because the word loses its meaning <sup class="cite"><a href="#source-dialog" data-cite="2004-03-24-romans-1-16-but-if" title="Source: But if">11</a></sup>. The same Paul calls the law holy and good, and a teacher in these articles says the Torah was designed to help people get the most out of grace <sup class="cite"><a href="#source-dialog" data-cite="2012-06-09-romans-7-12-ferrari-grace" title="Source: Ferrari Grace">12</a></sup>. Faith does not nullify the law; it makes the law stand, and the Greek verb is histemi <sup class="cite"><a href="#source-dialog" data-cite="2011-10-28-romans-3-31-paul-of-tarsus-p-a" title="Source: Paul of Tarsus, P.A.">13</a></sup>.</p><p>Grace also ends the old boundary markers. Circumcision counts for nothing, while keeping the commandments is what matters <sup class="cite"><a href="#source-dialog" data-cite="2010-03-11-1-corinthians-7-19-whoa-2" title="Source: Whoa!">14</a></sup>. Paul asks whether grace means that sin should increase, and every Jewish reader would answer no <sup class="cite"><a href="#source-dialog" data-cite="2012-11-08-romans-6-1-logical-alternative" title="Source: Logical Alternative">15</a></sup>. Isaiah says the nations will come to Zion for the law, which leaves no room for a grace that sets the Torah aside <sup class="cite"><a href="#source-dialog" data-cite="2013-07-28-isaiah-2-3b-6-beating-the-dead-horse" title="Source: Beating the Dead Horse">16</a></sup>. A religion without Torah, the articles argue, loses its ethical ground <sup class="cite"><a href="#source-dialog" data-cite="2013-10-27-pillars-of-heaven-the-ethical-dilemma-of-religion-without-torah" title="Source: Pillars of Heaven: The Ethical Dilemma of Religion without Torah">17</a></sup>.</p><p>The dispute has a history. One writer was accused of teaching that law and grace oppose each other, and he answers that the two belong together <sup class="cite"><a href="#source-dialog" data-cite="2009-11-20-law-and-grace-getting-the-difference-straight" title="Source: Law and Grace: Getting The Difference Straight">18</a></sup>. The Pharisees in Acts find nothing wrong with Paul, because he can hold the Messiah, the Gentiles and the Torah at once <sup class="cite"><a href="#source-dialog" data-cite="2016-09-27-acts-23-9-debatable" title="Source: Debatable">19</a></sup>. Jesus says that the one who loves him keeps his commandments, and the keeping is a process, not a finished test <sup class="cite"><a href="#source-dialog" data-cite="2011-02-14-john-14-21-impossible-journey" title="Source: Impossible Journey?">20</a></sup>. Creation itself waits for the choice that follows redemption, which is where the words it was good apply <sup class="cite"><a href="#source-dialog" data-cite="2015-10-11-genesis-1-25-missing" title="Source: Missing">21</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Grace at work in people</h2></div><div class="section-body"><p>Grace makes a person what he is. Paul says that by grace he is what he is, and the sentence leaves no room for self-made status <sup class="cite"><a href="#source-dialog" data-cite="2005-11-26-1-corinthians-15-10-and-what-are-you" title="Source: And what are you?">22</a></sup>. Nehemiah builds because the hand of God was favorable to him, and his letters of authority follow that favor <sup class="cite"><a href="#source-dialog" data-cite="2006-07-26-nehemiah-2-18-sufficient-testimony" title="Source: Sufficient Testimony">23</a></sup>.</p><p>Grace also shapes ordinary work. Epaphras prays with pain so that others may know the same grace <sup class="cite"><a href="#source-dialog" data-cite="2008-06-08-colossians-4-13-prayer-addict-2" title="Source: Prayer Addict (2)">24</a></sup>. The last word of Philippians is grace with all of you, and grace there is an action, like gracing a room with your company <sup class="cite"><a href="#source-dialog" data-cite="2009-10-28-philippians-4-23-event-horizon" title="Source: Event Horizon">25</a></sup>. Husband and wife share one inheritance of grace, which makes the household a place of equal gift <sup class="cite"><a href="#source-dialog" data-cite="2009-02-03-1-peter-3-7-life-together" title="Source: Life Together">26</a></sup>. The gifts of the church are charismata, gifts of grace, and they express the joy of the Father <sup class="cite"><a href="#source-dialog" data-cite="2016-04-29-romans-12-6-worship-and-work-2" title="Source: Worship and Work">27</a></sup>. Thought about how we live is the human side of that gift <sup class="cite"><a href="#source-dialog" data-cite="2015-06-07-feeling-true" title="Source: Feeling True">28</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Grace that judges and restores</h2></div><div class="section-body"><p>Grace does not remove consequences. The psalmist says he has already been to hell on earth, and he is grateful for both the lesson and the grace <sup class="cite"><a href="#source-dialog" data-cite="2005-10-27-psalm-116-3-hell-on-earth" title="Source: Hell on earth">29</a></sup>. Habakkuk asks how God can look on evil, and the question assumes that God&#x27;s eyes are pure <sup class="cite"><a href="#source-dialog" data-cite="2013-02-16-habakkuk-1-13-the-blind-god" title="Source: The Blind God">30</a></sup>. Paul says that every person will appear before the judgment seat of Christ and answer for what he did <sup class="cite"><a href="#source-dialog" data-cite="2018-02-18-2-corinthians-5-10-grace-is-free" title="Source: Grace Is Free">31</a></sup>.</p><p>The letter of Jude makes the same point from history: God saved a people from Egypt and later judged those who did not believe <sup class="cite"><a href="#source-dialog" data-cite="2014-05-06-jude-1-5-safe-and-secure" title="Source: Safe and Secure">32</a></sup>. Aaron, chosen as high priest, could not save himself, which shows that the office never carried the power <sup class="cite"><a href="#source-dialog" data-cite="2009-12-30-exodus-32-25-a-high-priest" title="Source: A High Priest">33</a></sup>. Yet comfort follows. Isaiah says the warfare of Jerusalem is over and her iniquity is pardoned, and the pardon rests on deliberate favor <sup class="cite"><a href="#source-dialog" data-cite="2007-11-15-isaiah-40-1-2-more-than-forgiven" title="Source: More Than Forgiven">34</a></sup>. The mercies of Lamentations are new every morning, even after the darkest night <sup class="cite"><a href="#source-dialog" data-cite="2007-09-13-lamentations-3-23-the-night-before" title="Source: The Night Before">35</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Live as a graced person</h2></div><div class="section-body"><p>John ends his book with grace toward all, and he treats grace as the mark of a follower <sup class="cite"><a href="#source-dialog" data-cite="2005-12-31-revelation-22-21-literal-translation-the-god-of-community" title="Source: The God of Community">36</a></sup>. A person who shows no favor to others is not walking in the way. Jesus calls the blessed happy, because the gift is meant to be enjoyed, not merely admired <sup class="cite"><a href="#source-dialog" data-cite="2005-03-27-1-timothy-1-11-ncv-blessed" title="Source: Be Happy God’s Way">37</a></sup>.</p><p>The practice is simple and hard. Invite the poor and the crippled to the table, since they cannot repay you, and the blessing you receive is barak, God&#x27;s own gift <sup class="cite"><a href="#source-dialog" data-cite="2006-05-06-luke-14-13-14-another-beatitude" title="Source: Another Beatitude">38</a></sup>. James calls the one who endures blessed, because that promise keeps the inner life steady while the outer life is still hard <sup class="cite"><a href="#source-dialog" data-cite="2007-03-07-james-1-12-james-beatitude" title="Source: James’ Beatitude">39</a></sup>. Walk as Jesus walked, and let that walk be the evidence <sup class="cite"><a href="#source-dialog" data-cite="2008-12-17-john-2-5-6-follow-me" title="Source: Follow Me">40</a></sup>. Resist the pull that turns people into animals without the Spirit <sup class="cite"><a href="#source-dialog" data-cite="2008-09-08-human-reduction" title="Source: Human Reduction">41</a></sup>. Faith comes by hearing, so the gift keeps arriving through the word <sup class="cite"><a href="#source-dialog" data-cite="2013-01-06-romans-10-17-empty-hand-faith" title="Source: Empty Hand Faith">42</a></sup>. Believers are justified as a gift, and they greet one another with grace and peace <sup class="cite"><a href="#source-dialog" data-cite="2015-03-09-romans-3-23-24-the-problem-solved-4" title="Source: The Problem—Solved? (4)">43</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2017-07-14-titus-1-4-wishing-you-well" title="Source: Wishing You Well">44</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

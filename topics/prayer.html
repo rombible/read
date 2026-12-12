@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prayer</title>
+<meta name="description" content="Prayer is a duty, a conversation and a school. Jesus calls his disciples to pray at all times, gives them words to use, and shows them a Father who listens. The Psalms supply the range: praise, complaint, silence and tears. The articles also admit the difficulty, and they point to the Spirit who pra">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Prayer</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Prayer</h1>
+    <p class="lead">Prayer is a duty, a conversation and a school. Jesus calls his disciples to pray at all times, gives them words to use, and shows them a Father who listens. The Psalms supply the range: praise, complaint, silence and tears. The articles also admit the difficulty, and they point to the Spirit who prays when words fail and to a community that carries the request.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>What prayer is for</h2></div><div class="section-body"><p>The Hebrew word for prayer, tephilla, comes from a root that means to judge and to discern. Prayer is the place where a person&#x27;s will is clarified and brought into line with the will of God <sup class="cite"><a href="#source-dialog" data-cite="2008-01-21-psalm-4-1-inside-job" title="Source: Inside Job">1</a></sup>. Luke makes prayer a necessity rather than an option: Jesus tells a parable so that his disciples pray at all times and do not lose heart <sup class="cite"><a href="#source-dialog" data-cite="2004-08-24-luke-18-1-ought-2" title="Source: Ought">2</a></sup>. The parable ends with a question about faith, which shows what is at stake <sup class="cite"><a href="#source-dialog" data-cite="2005-10-15-luke-18-8-somethings-missing" title="Source: Something’s Missing">3</a></sup>.</p><p>Prayer also has an order. Jewish liturgy begins with praise, because praise is the ground on which the rest of the prayer stands <sup class="cite"><a href="#source-dialog" data-cite="2014-01-26-luke-6-12-superhuman-prayer" title="Source: Superhuman Prayer">4</a></sup>. The first prayer of the day thanks God for the return of the soul <sup class="cite"><a href="#source-dialog" data-cite="2011-08-15-sleeper-awake" title="Source: Sleeper Awake">5</a></sup>. Jesus spent a whole night in prayer before he chose the twelve, and the gospel records the fact without comment <sup class="cite"><a href="#source-dialog" data-cite="2014-01-26-luke-6-12-superhuman-prayer" title="Source: Superhuman Prayer">4</a></sup>.</p><figure class="pullquote"><blockquote>One begins with praise because praise is the prerequisite and essence of prayer.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2014-01-26-luke-6-12-superhuman-prayer">Superhuman Prayer</a> <span class="refnum">[4]</span></figcaption></figure></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The words Jesus gave</h2></div><div class="section-body"><p>The Lord&#x27;s Prayer opens with our Father, a phrase that was not new to Jewish ears. The word our matters, because it joins the one who prays to a family and a history <sup class="cite"><a href="#source-dialog" data-cite="2009-02-22-matthew-6-9-without-history" title="Source: Without History">6</a></sup>. The prayer asks for bread, and the strange Greek word epiousion appears only here, which is why translators argue about it <sup class="cite"><a href="#source-dialog" data-cite="2003-02-01-matthew-6-11-daily" title="Source: Daily">7</a></sup>. It asks for the day&#x27;s need and not for a stockpile, so it treats even food as a gift <sup class="cite"><a href="#source-dialog" data-cite="2012-02-02-matthew-6-11-only-once-continually" title="Source: Only Once Continually">8</a></sup>.</p><p>The same prayer asks for the kingdom to come, and that request hands the agenda of a life over to the King <sup class="cite"><a href="#source-dialog" data-cite="2006-07-21-matthew-6-10-heaven-is-not-a-democracy" title="Source: Heaven Is Not A Democracy">9</a></sup>. It asks not to be led into temptation, a plea for direction rather than a claim that God tempts anyone <sup class="cite"><a href="#source-dialog" data-cite="2009-03-04-matthew-6-13-street-signs" title="Source: Street Signs">10</a></sup>. Jesus tells his friends to watch and pray, because the spirit is willing and the body is weak <sup class="cite"><a href="#source-dialog" data-cite="2009-03-27-matthew-26-41-guarding-the-gates" title="Source: Guarding The Gates">11</a></sup>. They fell asleep anyway <sup class="cite"><a href="#source-dialog" data-cite="2025-08-11-matthew-26-38-slipped-my-mind" title="Source: Slipped My Mind">12</a></sup>.</p><p>The verb for give is didomi, the plain word for a gift. The request for bread is a request to a giver, not a transaction with a supplier <sup class="cite"><a href="#source-dialog" data-cite="2017-01-06-matthew-6-11-the-god-of-providing" title="Source: The God of Providing">13</a></sup>. A prayer that seeks first the kingdom orders the rest of the list <sup class="cite"><a href="#source-dialog" data-cite="2009-01-04-matthew-6-33-seek-first-part-1" title="Source: SEEK FIRST (Part 1)">14</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>A form that holds</h2></div><div class="section-body"><p>The Psalms are the prayer book of the Bible, and many of them are titled as prayers <sup class="cite"><a href="#source-dialog" data-cite="2007-01-09-psalm-31-22-a-weeping-word" title="Source: A Weeping Word">15</a></sup>. They cry, complain and argue. David brings his case and then muses on the works of God <sup class="cite"><a href="#source-dialog" data-cite="2007-01-17-psalm-143-5-customer-complaints" title="Source: Customer Complaints">16</a></sup>, and he prays at evening, morning and noon <sup class="cite"><a href="#source-dialog" data-cite="2007-02-05-psalm-55-17-three-a-day" title="Source: Three-A-Day">17</a></sup>. The shape of the prayer carries the emotion when the words run out <sup class="cite"><a href="#source-dialog" data-cite="2009-08-01-exodus-15-1-divine-karaoke" title="Source: Divine Karaoke">18</a></sup>.</p><p>The psalms also set an order for the morning: I will order my prayer to you and watch. The Hebrew verb suggests laying the words out in a row <sup class="cite"><a href="#source-dialog" data-cite="2018-05-22-psalm-5-3-sponteneous" title="Source: Sponteneous?">19</a></sup>. Silence belongs to that order too, since the soul waits in silence for God alone <sup class="cite"><a href="#source-dialog" data-cite="2017-06-27-psalm-62-1-losing-the-busy-signal" title="Source: Losing the Busy Signal">20</a></sup>. David calls himself a stranger with God, and he asks to be heard on that ground <sup class="cite"><a href="#source-dialog" data-cite="2018-12-28-psalm-39-12-the-wrong-preposition" title="Source: The Wrong Preposition">21</a></sup>. Creation itself is called to join the song <sup class="cite"><a href="#source-dialog" data-cite="2024-02-25-psalm-96-12-13a-cosmic-prayer" title="Source: Cosmic Prayer">22</a></sup>.</p><p>There is a time to act for God, and the rabbis said that even the study of Torah can give way to drawing near to its author <sup class="cite"><a href="#source-dialog" data-cite="2014-06-20-psalm-119-126-reading-again-again" title="Source: Reading Again (Again)">23</a></sup>. Hannah prayed in her heart with moving lips, and Eli took her for drunk <sup class="cite"><a href="#source-dialog" data-cite="2016-03-21-1-samuel-1-12-13-the-rest-of-the-story" title="Source: The Rest of the Story">24</a></sup>. The psalms of the enemies are prayers too, and they name the adversary seventy times over <sup class="cite"><a href="#source-dialog" data-cite="2022-09-29-psalm-3-1-political-prayer" title="Source: Political Prayer">25</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>When the answer does not come</h2></div><div class="section-body"><p>James names a reason for silence: a person asks and does not receive because the request serves pleasure <sup class="cite"><a href="#source-dialog" data-cite="2007-03-26-james-4-3-too-hard-to-hear" title="Source: Too Hard To Hear">26</a></sup>. Psalm 22 cries by day and by night and hears nothing back, and the psalm asks who made the absence <sup class="cite"><a href="#source-dialog" data-cite="2022-07-14-psalm-22-2-voluntary-absence" title="Source: Voluntary Absence">27</a></sup>. The prayer of the lowly grows faint, and the words come out slowly <sup class="cite"><a href="#source-dialog" data-cite="2013-08-28-psalm-102-1-motion-sickness" title="Source: Motion Sickness">28</a></sup>.</p><p>The Psalms do not always resolve. The poet refuses to be consoled, and the refusal is part of the prayer <sup class="cite"><a href="#source-dialog" data-cite="2024-03-21-psalm-77-2-3-no-aspirins-please" title="Source: No Aspirins, Please">29</a></sup>. Hebrews says that Jesus offered prayers with loud crying and tears, and that he was heard <sup class="cite"><a href="#source-dialog" data-cite="2017-10-05-hebrews-5-7-8-punctuation-removed" title="Source: Punctuation Removed">30</a></sup>. The Spirit helps when a person does not know how to pray and intercedes with groans too deep for words <sup class="cite"><a href="#source-dialog" data-cite="2012-12-07-romans-8-26-rest-and-protection" title="Source: Rest and Protection">31</a></sup>.</p><figure class="pullquote"><blockquote>The purpose of prayer is to be brought to His attention, to be listened to, to be understood by Him; not to know Him, but to be known to Him.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2021-01-19-psalm-102-1-conversing-with-god">Conversing with God?</a> <span class="refnum">[32]</span></figcaption></figure><p>The writer of the letters calls prayer the hardest part of his discipleship, and he says so without shame <sup class="cite"><a href="#source-dialog" data-cite="2012-07-25-a-personal-note" title="Source: A Personal Note">33</a></sup>. Being heard matters more than understanding, because the goal is to be known by God <sup class="cite"><a href="#source-dialog" data-cite="2021-01-19-psalm-102-1-conversing-with-god" title="Source: Conversing with God?">32</a></sup>. A psalmist asks God to hear his prayer and not be silent at his tears <sup class="cite"><a href="#source-dialog" data-cite="2018-12-28-psalm-39-12-the-wrong-preposition" title="Source: The Wrong Preposition">21</a></sup>. The worst outcome is not a late answer but a hidden face <sup class="cite"><a href="#source-dialog" data-cite="2020-08-30-amos-8-11-12-collateral-damage" title="Source: Collateral Damage">34</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Ask with the community</h2></div><div class="section-body"><p>Paul asks a whole church to strive with him in prayer, and he does not treat the request as weakness <sup class="cite"><a href="#source-dialog" data-cite="2005-01-13-romans-15-30-for-me" title="Source: For me">35</a></sup>. The community keeps a list for exactly this reason <sup class="cite"><a href="#source-dialog" data-cite="2009-05-11-need-help-from-the-todays-word-community" title="Source: Need Help from the Today’s Word Community?">36</a></sup>. Requests reach the group within a day <sup class="cite"><a href="#source-dialog" data-cite="2009-10-12-prayer-request-3" title="Source: Prayer Request">37</a></sup>, and they carry ordinary troubles: a sick son <sup class="cite"><a href="#source-dialog" data-cite="2011-02-18-prayer-request-9" title="Source: Prayer Request">38</a></sup>, a family in crisis <sup class="cite"><a href="#source-dialog" data-cite="2010-12-09-family-matters-prayer-request" title="Source: Family Matters – Prayer Request">39</a></sup>, a mother near the end of life <sup class="cite"><a href="#source-dialog" data-cite="2013-04-17-rodney-baker-requests-prayer" title="Source: Rodney Baker Requests Prayer">40</a></sup>.</p><p>A house that will not sell delays a move to serve the poor, and the community is asked to pray for a buyer <sup class="cite"><a href="#source-dialog" data-cite="2011-04-21-prayer-for-christine" title="Source: Prayer for Christine">41</a></sup>. Jesus tells his followers to pray for those who persecute them, which makes prayer an act of sonship <sup class="cite"><a href="#source-dialog" data-cite="2010-01-31-sons" title="Source: Sons">42</a></sup>. Paul prays that a church will be filled with the knowledge of God&#x27;s will, and the request is for depth rather than for comfort <sup class="cite"><a href="#source-dialog" data-cite="2006-09-14-colossians-1-9-spiritually-satisfied" title="Source: Spiritually Satisfied">43</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to begin</h2></div><div class="section-body"><p>The apostles give two tasks to the leaders of the church: prayer and the ministry of the word <sup class="cite"><a href="#source-dialog" data-cite="2015-03-05-acts-6-4-church-business" title="Source: Church Business">44</a></sup>. Everything else can be handed to someone else. Ezra fasted and petitioned, and the answer came, though not on his terms <sup class="cite"><a href="#source-dialog" data-cite="2015-04-19-ezra-8-23-open-ended-answers" title="Source: Open-ended Answers">45</a></sup>. The servant of God is told to serve with all the heart, and the Hebrew word for service is the same word for worship <sup class="cite"><a href="#source-dialog" data-cite="2015-10-21-deuteronomy-11-13-serving-the-lord" title="Source: Serving the Lord">46</a></sup>.</p><p>Jesus says to ask, seek and knock, and he attaches a promise to each verb <sup class="cite"><a href="#source-dialog" data-cite="2023-10-31-matthew-7-7-does-god-answer-prayer" title="Source: Does God Answer Prayer?">47</a></sup>. The psalmist hears the promise that the one who calls will be answered <sup class="cite"><a href="#source-dialog" data-cite="2022-03-10-psalm-91-15-16-what-i-want" title="Source: What I Want">48</a></sup>. God turns his face toward the prayer of the destitute <sup class="cite"><a href="#source-dialog" data-cite="2021-02-16-psalm-102-17-facetime" title="Source: Facetime">49</a></sup>. The request of the disciples is still the best one: Lord, teach us to pray <sup class="cite"><a href="#source-dialog" data-cite="2024-02-12-luke-11-1-futile-exercises" title="Source: Futile Exercises">50</a></sup>.</p><p>Build the habit on the words Jesus gave, on the Psalms and on the plain needs of the day. Pray in the Spirit and keep the request honest <sup class="cite"><a href="#source-dialog" data-cite="2021-08-13-jude-1-20-little-foxes" title="Source: Little Foxes">51</a></sup>. Staking a life on the prayer is what makes it prayer at all <sup class="cite"><a href="#source-dialog" data-cite="2015-11-29-berakhot-4-4-8b-spiritual-warfare" title="Source: Spiritual Warfare">52</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

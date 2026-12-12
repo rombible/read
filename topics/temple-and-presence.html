@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temple and Presence</title>
+<meta name="description" content="The dwelling place of God starts as a tent and ends as a city. The tabernacle showed that God rests among his people before he gives them instruction. Coming near is a gift, and it asks for clean hands, honesty and attention. The New Testament moves the temple from a building to a gathered people, w">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Temple and Presence</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Temple and Presence</h1>
+    <p class="lead">The dwelling place of God starts as a tent and ends as a city. The tabernacle showed that God rests among his people before he gives them instruction. Coming near is a gift, and it asks for clean hands, honesty and attention. The New Testament moves the temple from a building to a gathered people, with the sacrifice made once in a temple not built by hands. The practice is daily: dwell on what is true and live in peace.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>A tent, not a building</h2></div><div class="section-body"><p>God&#x27;s presence in Scripture begins in a tent. The tabernacle was the place where God rested among the people, and only after that did he speak to Moses about sacrifice <sup class="cite"><a href="#source-dialog" data-cite="2008-05-25-leviticus-1-1-the-word-of-the-lord" title="Source: The Word of the Lord">1</a></sup>. The feast of Sukkot keeps the same picture: Israel lives in booths for a week, and the English name feast of Tabernacles hides the point <sup class="cite"><a href="#source-dialog" data-cite="2011-10-12-exodus-23-14-sukkot" title="Source: Sukkot">2</a></sup>. Hebrews calls the true tabernacle one that the Lord pitched, not a man <sup class="cite"><a href="#source-dialog" data-cite="2016-01-10-hebrews-8-2-trading-spaces" title="Source: Trading Spaces">3</a></sup>. Paul boasts in weakness so that the power of Christ may dwell in him, and God sets his tent where we were unable to stand <sup class="cite"><a href="#source-dialog" data-cite="2005-01-10-2-cor-12-9-dwell" title="Source: Dwell">4</a></sup>. David would rather stand at the threshold of that house than sit in the tents of the wicked <sup class="cite"><a href="#source-dialog" data-cite="2014-11-16-psalm-84-10-your-tent" title="Source: Your Tent">5</a></sup>.</p><figure class="pullquote"><blockquote>God dwells in the midst of His people, in the tent He has set up and now, God dwells in us, inside the tent He made in the place where we were unable.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-01-10-2-cor-12-9-dwell">Dwell</a> <span class="refnum">[4]</span></figcaption></figure></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Coming near</h2></div><div class="section-body"><p>The psalms ask who may enter. David asks who may abide in the tent of the Lord, and the answer describes a guest who lives on the hospitality of the owner, not on his own worth <sup class="cite"><a href="#source-dialog" data-cite="2008-05-04-psalm-15-1-guest-worker-program" title="Source: Guest Worker Program">6</a></sup>. The same psalm ends with doing: the one who does these things will not be shaken <sup class="cite"><a href="#source-dialog" data-cite="2009-01-10-psalm-15-5-doing-theology" title="Source: Doing Theology">7</a></sup>. Hebrews adds confidence, because the throne is a throne of grace, and forgiveness is the protection that lets a person come close <sup class="cite"><a href="#source-dialog" data-cite="2006-08-12-hebrews-4-16-star-trek-insanity" title="Source: Star Trek Insanity">8</a></sup>. David prays for one thing, to dwell in the house of the Lord and to see his beauty <sup class="cite"><a href="#source-dialog" data-cite="2015-02-04-psalm-27-4-home-away" title="Source: Home Away">9</a></sup>. He also admits that his weakness slows the walk <sup class="cite"><a href="#source-dialog" data-cite="2015-02-04-psalm-27-4-home-away" title="Source: Home Away">9</a></sup>.</p><p>Seeking is not passive. God says seek my face, and the Hebrew `biqqesh` carries effort; no one finds God by accident <sup class="cite"><a href="#source-dialog" data-cite="2006-12-19-psalm-27-8-the-call-to-worship" title="Source: The Call to Worship">10</a></sup>. The disciples knew many prayers, yet they asked Jesus to teach them to pray, because they wanted to enter that presence <sup class="cite"><a href="#source-dialog" data-cite="2016-10-07-luke-11-1-divine-sensitivity" title="Source: Divine Sensitivity">11</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Where God is found</h2></div><div class="section-body"><p>Jacob woke from a dream and said that YHWH was in the place, and he did not know it <sup class="cite"><a href="#source-dialog" data-cite="2008-09-26-genesis-28-16-hide-and-seek" title="Source: Hide and Seek">12</a></sup>. The presence is often closer than the fear that hides it. When the storm calmed, the disciples were afraid, because the presence of God had arrived in the boat <sup class="cite"><a href="#source-dialog" data-cite="2017-06-11-matthew-8-27-call-of-the-wild-2" title="Source: Call of the Wild (2)">13</a></sup>. Peter wanted three tabernacles on the mountain, and the voice that answered left the group on their faces <sup class="cite"><a href="#source-dialog" data-cite="2004-01-28-matthew-17-4-good" title="Source: Good">14</a></sup>. Isaiah names the danger of near lips and a far heart, a distance the Hebrew word `kavvanah` measures as attention <sup class="cite"><a href="#source-dialog" data-cite="2009-12-08-isaiah-29-13-mile-markers" title="Source: Mile Markers">15</a></sup>. Psalm 46 gives the cure: `raphah`, stop striving, so that the gaps can be still <sup class="cite"><a href="#source-dialog" data-cite="2006-05-24-psalm-46-10-in-the-gaps" title="Source: In the Gaps">16</a></sup>.</p><figure class="pullquote"><blockquote>This biblical account should remind us that whenever God’s presence arrives, we are likely to be afraid.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2017-06-11-matthew-8-27-call-of-the-wild-2">Call of the Wild (2)</a> <span class="refnum">[13]</span></figcaption></figure></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>A temple made of people</h2></div><div class="section-body"><p>Paul calls the body a temple of the Holy Spirit, and the pronoun is plural: the temple is the gathered assembly, not a private claim <sup class="cite"><a href="#source-dialog" data-cite="2015-01-06-1-corinthians-6-19-who-do-you-think-you-are" title="Source: Who Do You Think You Are?">17</a></sup>. Peter speaks of a wife as a vessel with a purpose, a word about service in the house <sup class="cite"><a href="#source-dialog" data-cite="2009-07-25-1-peter-3-7-temple-service" title="Source: Temple Service">18</a></sup>. The Spirit who came on Amasai is described as clothing, a status put on a person <sup class="cite"><a href="#source-dialog" data-cite="2013-06-16-1-chronicles-12-18-getting-dressed" title="Source: Getting Dressed">19</a></sup>. The Hebrew `ruach` names the active presence of God, not a vague force <sup class="cite"><a href="#source-dialog" data-cite="2014-06-22-luke-11-13-spirit-confusion" title="Source: Spirit Confusion">20</a></sup>. Jesus also prepared his followers for a time without the building, when good works would carry the light <sup class="cite"><a href="#source-dialog" data-cite="2012-05-22-matthew-5-16-sacrifice-without-the-temple" title="Source: Sacrifice Without The Temple">21</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2016-05-23-matthew-5-16-sacrifice-without-the-temple-2" title="Source: Sacrifice Without the Temple">22</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>The temple above and the end</h2></div><div class="section-body"><p>Hebrews places the sacrifice in a temple not made by hands, and forgiveness comes from there <sup class="cite"><a href="#source-dialog" data-cite="2012-09-05-hebrews-9-22-a-temple-not-of-human-hands" title="Source: A Temple Not of Human Hands">23</a></sup>. The offering happens `hapax`, once, at the close of the ages <sup class="cite"><a href="#source-dialog" data-cite="2013-08-25-hebrews-9-26-clarity-or-confusion" title="Source: Clarity or Confusion?">24</a></sup>. The atonement keeps the meeting place clean from the pollution of sin and death <sup class="cite"><a href="#source-dialog" data-cite="2013-05-06-some-remarks-from-derek-leman" title="Source: Some remarks from Derek Leman">25</a></sup>. The last pages of Scripture look to a city where God dwells with his people and wipes away every tear <sup class="cite"><a href="#source-dialog" data-cite="2005-11-14-revelation-21-4-divinely-soluble" title="Source: Divinely Soluble">26</a></sup>. John prays for that day to come quickly, and the article says believers lack attention because their own lives crowd it out <sup class="cite"><a href="#source-dialog" data-cite="2013-12-05-revelation-22-20-a-short-delay" title="Source: A Short Delay">27</a></sup>.</p><p>Hope has a shape. The psalm that promises to abide forever speaks first about staying in the land, not about a heavenly home <sup class="cite"><a href="#source-dialog" data-cite="2010-10-29-psalm-37-27-rereading" title="Source: Rereading">28</a></sup>. The testimony of the Lord is a witness, evidence that can be trusted <sup class="cite"><a href="#source-dialog" data-cite="2011-01-15-psalm-19-7-god-repeats-himself" title="Source: God Repeats Himself">29</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Living in the presence</h2></div><div class="section-body"><p>The practice is daily. David lies down in peace because God alone makes him dwell in safety <sup class="cite"><a href="#source-dialog" data-cite="2007-08-03-psalm-4-8-life-assurance" title="Source: Life Assurance">30</a></sup>. When Cain fails, God asks him to do well and lift his face <sup class="cite"><a href="#source-dialog" data-cite="2007-12-01-genesis-4-7-practicing-the-presence" title="Source: Practicing The Presence">31</a></sup>. Jeremiah tells exiles to build houses and live in them, a command to dwell well in a foreign city <sup class="cite"><a href="#source-dialog" data-cite="2017-09-01-jeremiah-29-5-7-hitchhikers-guide-to-babylon-1" title="Source: Hitchhiker’s Guide to Babylon (1)">32</a></sup>. Paul tells the church to dwell on what is true and honorable <sup class="cite"><a href="#source-dialog" data-cite="2018-10-10-philippians-4-8-worth-noting" title="Source: Worth Noting">33</a></sup>, and Proverbs says that many words bring sin, so restraint is wisdom <sup class="cite"><a href="#source-dialog" data-cite="2016-12-22-proverbs-10-19-the-ethics-of-silence" title="Source: The Ethics of Silence">34</a></sup>.</p><p>The archive adds smaller pieces. The half shekel kept money from taking control of worship <sup class="cite"><a href="#source-dialog" data-cite="2007-05-01-exodus-30-13-a-question-of-the-tithe" title="Source: A Question of the Tithe">35</a></sup>. Akiva taught that the fire of the presence warms and does not consume <sup class="cite"><a href="#source-dialog" data-cite="2009-03-06-rabbi-akiva-on-fire" title="Source: Rabbi Akiva on Fire">36</a></sup>. Isaiah invites a people to reason together and then leaves them on their faces in awe <sup class="cite"><a href="#source-dialog" data-cite="2010-03-17-isaiah-1-18-answers-1" title="Source: Answers (1)">37</a></sup>. A fig tree without fruit stands near the temple story <sup class="cite"><a href="#source-dialog" data-cite="2010-05-28-jeremiah-8-13-hebrew-arrangements" title="Source: Hebrew Arrangements">38</a></sup>. The bringing of an offering, `makriv`, carries the same root as `korban`, so approach is itself a sacrifice <sup class="cite"><a href="#source-dialog" data-cite="2015-11-14-leviticus-1-9-self-sacrifice-a-note-by-roi-ziv" title="Source: Self-Sacrifice: A Note by Roi Ziv">39</a></sup>. The man was made for work and struggle <sup class="cite"><a href="#source-dialog" data-cite="2015-08-10-genesis-1-27-who-are-you-4" title="Source: Who Are You?">40</a></sup>, and loneliness is answered by connection <sup class="cite"><a href="#source-dialog" data-cite="2016-03-24-genesis-2-18-connection" title="Source: Connection">41</a></sup>. Being cast from the presence is a kind of death <sup class="cite"><a href="#source-dialog" data-cite="2015-09-25-ezekiel-3-1-egyptian-allusion" title="Source: Egyptian Allusion">42</a></sup>. Two photo posts record a service in a tabernacle and a temple of another god <sup class="cite"><a href="#source-dialog" data-cite="2014-02-27-glad-tidings-tabernacle-service" title="Source: Glad Tidings Tabernacle Service">43</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2015-02-18-temple-of-the-gods" title="Source: Temple of the gods?">44</a></sup>. The temple test in the wilderness warns against using holy ground to test God <sup class="cite"><a href="#source-dialog" data-cite="2014-02-16-matthew-4-6-prosperity-tests" title="Source: Prosperity Tests">45</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heaven and Earth</title>
+<meta name="description" content="Heaven and earth name the whole created order, and the Bible tells their story from the ground up. The articles show the heavens speaking of God&#x27;s glory, heaven as the place of his rule, and earth as the field where that rule is worked out. They also face the end of the present order and the hope of">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Heaven and Earth</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Heaven and Earth</h1>
+    <p class="lead">Heaven and earth name the whole created order, and the Bible tells their story from the ground up. The articles show the heavens speaking of God&#x27;s glory, heaven as the place of his rule, and earth as the field where that rule is worked out. They also face the end of the present order and the hope of a life that outlasts it. The practice is to set the mind above without despising the ground under your feet.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>The frame of the story</h2></div><div class="section-body"><p>Genesis 1:1 sets the frame for everything that follows. The verse declares that God made the heavens and the earth, and the rest of the Bible then looks at the relation between God and creation from the side of the earth <sup class="cite"><a href="#source-dialog" data-cite="2009-01-04-frame-of-reference" title="Source: Frame of Reference">1</a></sup>. The opening chapters answer the question of who rules, not the question of how matter began <sup class="cite"><a href="#source-dialog" data-cite="2010-11-17-genesis-1-1-why-not-how" title="Source: Why, Not How">2</a></sup>.</p><p>The first word, bere&#x27;shiyt, carries the sense of a beginning that also implies an end <sup class="cite"><a href="#source-dialog" data-cite="2023-03-23-genesis-1-1-beginning-again-14-years-later" title="Source: Beginning Again (14 years later)">3</a></sup>. The account is not a rival to the creation stories of the ancient world but a correction of their claims about power <sup class="cite"><a href="#source-dialog" data-cite="2020-08-10-genesis-1-1-the-disney-god" title="Source: The Disney God">4</a></sup>. Read as a statement about the Creator, the verse is a foundation rather than a puzzle <sup class="cite"><a href="#source-dialog" data-cite="2020-10-15-genesis-1-1-fundamentally" title="Source: Fundamentally">5</a></sup>.</p><p>The words for ground matter here. Erets is the lasting territory of God&#x27;s creation, while adamah is the soil that depends on the life and purpose he gives <sup class="cite"><a href="#source-dialog" data-cite="2012-06-17-genesis-2-7-whats-the-difference" title="Source: What’s the Difference?">6</a></sup>. Human beings are formed from that soil and given work to do in it <sup class="cite"><a href="#source-dialog" data-cite="2021-11-07-genesis-1-26-active-directive" title="Source: Active Directive">7</a></sup>. The command to fill the earth comes with a blessing, and the blessing shapes the work <sup class="cite"><a href="#source-dialog" data-cite="2022-12-13-genesis-1-28-a-different-blessing" title="Source: A Different Blessing">8</a></sup>. Painters have tried to picture the image of God in a human face, and the most famous attempt hangs in the Sistine Chapel <sup class="cite"><a href="#source-dialog" data-cite="2017-11-15-genesis-1-26-once-more-with-feeling" title="Source: Once More With Feeling">9</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The heavens speak</h2></div><div class="section-body"><p>Psalm 19 says that the heavens declare the glory of God, and the verb is stronger than a hint or a suggestion <sup class="cite"><a href="#source-dialog" data-cite="2010-06-24-psalm-19-1-faith-of-our-fathers" title="Source: Faith Of Our Fathers">10</a></sup>. The sky keeps a record without words, so the message reaches people who never read a page <sup class="cite"><a href="#source-dialog" data-cite="2009-03-08-speaking-without-words" title="Source: Speaking Without Words">11</a></sup>. David looks up and sees majesty, the vigor of life and the authority of the one who rules it <sup class="cite"><a href="#source-dialog" data-cite="2004-09-15-1-chronicles-29-11-majesty" title="Source: Majesty">12</a></sup>.</p><p>Psalm 8 adds wonder to the sight. David is stunned that the God who set the stars in place would give careful thought to a human being <sup class="cite"><a href="#source-dialog" data-cite="2014-08-20-psalm-8-3-4-wish-upon-a-star" title="Source: Wish Upon a Star">13</a></sup>. The same God circles the earth and watches the hearts of people, a picture the article draws from the Hebrew verb for moving around <sup class="cite"><a href="#source-dialog" data-cite="2010-04-17-2-chronicles-16-9-circling-the-earth" title="Source: Circling The Earth">14</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Heaven as a place and a rule</h2></div><div class="section-body"><p>Paul speaks of blessings in the heavenlies, and the plural points to a location rather than a mood <sup class="cite"><a href="#source-dialog" data-cite="2006-12-04-ephesians-1-3-on-location" title="Source: On Location">15</a></sup>. He also says that believers were transferred out of the authority of darkness, a domain with a ruler and not just a bad attitude <sup class="cite"><a href="#source-dialog" data-cite="2007-08-07-colossians-1-13-google-earth" title="Source: Google Earth">16</a></sup>. Citizenship belongs to that other city, and the church waits there for a Savior <sup class="cite"><a href="#source-dialog" data-cite="2011-07-26-philippians-3-20-politics-as-usual-3" title="Source: Politics as Usual?">17</a></sup>.</p><p>The command to set the mind on things above puts those words first in the sentence, because order shows weight <sup class="cite"><a href="#source-dialog" data-cite="2018-08-02-colossians-3-2-heaven-speak" title="Source: Heaven Speak">18</a></sup>. The Bible also pictures a heavenly court with other beings, a setting the modern reader often forgets <sup class="cite"><a href="#source-dialog" data-cite="2017-08-10-exodus-20-3-the-gods-of-antiquity" title="Source: The gods of Antiquity">19</a></sup>. Dreams can be a door in that world, since God used them to reveal his plans before <sup class="cite"><a href="#source-dialog" data-cite="2014-10-24-genesis-41-1-the-doors-of-heaven-and-hell" title="Source: The Doors of Heaven and Hell">20</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The kingdom coming to earth</h2></div><div class="section-body"><p>The kingdom of heaven is the reign and rule of God, not a place a person travels to after death <sup class="cite"><a href="#source-dialog" data-cite="2005-08-12-matthew-5-3-a-mental-mistake" title="Source: A Mental Mistake">21</a></sup>. Matthew uses the phrase because his readers knew that heaven stands for the one who reigns there <sup class="cite"><a href="#source-dialog" data-cite="2005-08-12-matthew-5-3-a-mental-mistake" title="Source: A Mental Mistake">21</a></sup>. The prayer for the kingdom to come asks God to take over the agenda of a life <sup class="cite"><a href="#source-dialog" data-cite="2006-07-21-matthew-6-10-heaven-is-not-a-democracy" title="Source: Heaven Is Not A Democracy">22</a></sup>.</p><figure class="pullquote"><blockquote>Until you subscribe to God&#x27;s reign and rule, He is not your King and you are not part of His kingdom.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2006-07-21-matthew-6-10-heaven-is-not-a-democracy">Heaven Is Not A Democracy</a> <span class="refnum">[22]</span></figcaption></figure><p>Jesus began to preach with the nearness of that kingdom as the reason to repent <sup class="cite"><a href="#source-dialog" data-cite="2018-04-02-matthew-4-17-circumlocutions" title="Source: Circumlocutions">23</a></sup>. The angels at his birth announced peace on earth, and one article reads that peace as the death notice of an old order rather than a promise that nothing will change <sup class="cite"><a href="#source-dialog" data-cite="2005-12-25-luke-2-14-the-end-at-the-beginning" title="Source: The End at the Beginning">24</a></sup>. Psalm 103:19 joins the throne to the kingdom, since Hebrew poetry pairs the two ideas <sup class="cite"><a href="#source-dialog" data-cite="2015-08-15-psalm-103-19-theological-substitution" title="Source: Theological Substitution">25</a></sup>.</p><p>Paul warns against trying to climb into heaven to bring the word down. The prayer we need is not help with our plans but a sight of our part in God&#x27;s plan <sup class="cite"><a href="#source-dialog" data-cite="2004-01-08-romans-10-6-ascend" title="Source: Ascend">26</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Earth, body and rescue</h2></div><div class="section-body"><p>Heaven and earth pass away, and Jesus says that not one small stroke of the Law passes before they do <sup class="cite"><a href="#source-dialog" data-cite="2004-11-18-matthew-5-18-not" title="Source: Not">27</a></sup>. The point is durability: the word outlasts the sky and the ground <sup class="cite"><a href="#source-dialog" data-cite="2004-11-18-matthew-5-18-not" title="Source: Not">27</a></sup>. The psalms also expect rescue on this side of death, from the depths of the earth and from the hand of the enemy <sup class="cite"><a href="#source-dialog" data-cite="2005-06-06-psalm-71-20-will-bring-me-up" title="Source: Stand!">28</a></sup>. The Hebrew word for that rescue is earthly in its range, because it means deliverance from immediate danger <sup class="cite"><a href="#source-dialog" data-cite="2022-08-03-psalm-71-4-heaven-can-wait" title="Source: Heaven Can Wait">29</a></sup>.</p><p>Salvation in the Hebrew Bible begins as rescue from distress, and the name of Jesus comes from the same root <sup class="cite"><a href="#source-dialog" data-cite="2008-09-29-psalm-13-6-the-name" title="Source: The Name">30</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2008-02-27-psalm-3-8-salvation" title="Source: Salvation!">31</a></sup>. Creation itself waits in the same posture, since the sky can pour out death as well as rain <sup class="cite"><a href="#source-dialog" data-cite="2015-12-19-psalm-18-4-death-in-the-desert" title="Source: Death in the Desert">32</a></sup>. Moses ends his song with teaching that falls like rain and dew on grass, a picture of words that give life to the ground <sup class="cite"><a href="#source-dialog" data-cite="2016-11-28-deuteronomy-32-2-setting-us-up" title="Source: Setting Us Up">33</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>The end and the hope</h2></div><div class="section-body"><p>Psalm 102 says that the heavens wear out like a garment while God endures <sup class="cite"><a href="#source-dialog" data-cite="2021-02-24-psalm-102-26-27-the-eternal-god-2" title="Source: The Eternal God">34</a></sup>. That is not a small adjustment. Genesis 1:1 already implies that what has a beginning can have an end <sup class="cite"><a href="#source-dialog" data-cite="2023-03-23-genesis-1-1-beginning-again-14-years-later" title="Source: Beginning Again (14 years later)">3</a></sup>. The flood shows the same God acting in judgment on a violent earth, and the rainbow marks the limit he set <sup class="cite"><a href="#source-dialog" data-cite="2012-09-07-genesis-6-13-once-again" title="Source: Once Again">35</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2018-10-04-genesis-6-13-once-again-again" title="Source: Once Again (Again)">36</a></sup>.</p><p>Jesus compares the last days to the days of Noah, when people went on with ordinary life until the end came <sup class="cite"><a href="#source-dialog" data-cite="2009-06-26-luke-17-26-surgical-strike" title="Source: Surgical Strike">37</a></sup>. The king of Nineveh speaks for a whole city when he asks who knows what God may do <sup class="cite"><a href="#source-dialog" data-cite="2018-11-05-jonah-3-9-the-hazard-of-the-future" title="Source: The Hazard of the Future">38</a></sup>. Against that uncertainty the New Testament sets eternal life, which John&#x27;s readers would have heard as the age to come <sup class="cite"><a href="#source-dialog" data-cite="2011-05-04-1-john-5-11-life-to-come" title="Source: Life to Come">39</a></sup>. The rabbis developed the same hope, and Jesus used their language <sup class="cite"><a href="#source-dialog" data-cite="2011-12-05-matthew-25-46-hillel-and-yeshua" title="Source: Hillel and Yeshua">40</a></sup>. That life begins now, in the knowledge of God and in the work that follows it <sup class="cite"><a href="#source-dialog" data-cite="2016-05-04-john-17-3-the-difference-2" title="Source: The Difference">41</a></sup>. Paul longs to be home with the Lord, and the longing is for the real to arrive, not for an escape from the struggle <sup class="cite"><a href="#source-dialog" data-cite="2022-10-25-2-corinthians-5-8-going-home-2" title="Source: Going Home">42</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>How to live between the two</h2></div><div class="section-body"><p>The old saying puts the practice well: prepare in the anteroom so that you may enter the banquet hall <sup class="cite"><a href="#source-dialog" data-cite="2015-06-30-pirke-avot-4-21-life-in-the-garden" title="Source: Life in the Garden">43</a></sup>. The wilderness teaches the same lesson, where bread from heaven arrives one day at a time and cannot be stored <sup class="cite"><a href="#source-dialog" data-cite="2019-03-01-exodus-16-4-man-or-manna" title="Source: Man or Manna">44</a></sup>.</p><figure class="pullquote"><blockquote>Prepare yourself in the anteroom so that you may enter the banquet hall.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2015-06-30-pirke-avot-4-21-life-in-the-garden">Life in the Garden</a> <span class="refnum">[43]</span></figcaption></figure><p>Joy under pressure is the mark of people who know where they are going. The disciples left a beating with rejoicing, and the article asks the reader to look hard at that example <sup class="cite"><a href="#source-dialog" data-cite="2019-06-14-acts-5-41-not-going-there" title="Source: Not Going There">45</a></sup>. Praise can sound like a battle cry, because the shout of the psalm is a public claim about who rules <sup class="cite"><a href="#source-dialog" data-cite="2020-01-03-psalm-66-1-bells-and-whistles" title="Source: Bells and Whistles">46</a></sup>. Agreement in prayer on earth is heard in heaven, which keeps the two worlds joined <sup class="cite"><a href="#source-dialog" data-cite="2014-02-14-matthew-18-19-four-part-harmony" title="Source: Four-Part Harmony">47</a></sup>.</p></div></section>
+<section class="section" id="s8"><div class="section-head"><span class="num">8</span><h2>The archive around the theme</h2></div><div class="section-body"><p>Several files treat the furniture of the theme rather than its argument. One weighs the old and new covenant <sup class="cite"><a href="#source-dialog" data-cite="2013-04-30-hebrews-8-13-ignoring-the-greek-text" title="Source: Ignoring the Greek Text">48</a></sup>. One asks whether the sacrifice happened once in history or before the world began <sup class="cite"><a href="#source-dialog" data-cite="2013-08-25-hebrews-9-26-clarity-or-confusion" title="Source: Clarity or Confusion?">49</a></sup>. One sets a Jewish view of cause against a Greek one <sup class="cite"><a href="#source-dialog" data-cite="2013-07-14-psalm-57-5-psychological-paradigms" title="Source: Psychological Paradigms">50</a></sup>. Others cover anger in the heart <sup class="cite"><a href="#source-dialog" data-cite="2013-10-28-ecclesiastes-7-9-the-heart-of-the-matter-2" title="Source: The Heart of the Matter">51</a></sup>, sincerity in love <sup class="cite"><a href="#source-dialog" data-cite="2013-01-26-1-peter-1-22-who-is-that-masked-man" title="Source: Who is that Masked Man?">52</a></sup>, and the single desire that survives loss <sup class="cite"><a href="#source-dialog" data-cite="2012-05-04-psalm-73-25-the-five-words" title="Source: The Five Words">53</a></sup>.</p><p>The topic also gathers studies of the flood&#x27;s language <sup class="cite"><a href="#source-dialog" data-cite="2015-04-23-genesis-7-11-an-egyptian-flood" title="Source: An Egyptian Flood">54</a></sup>, of proof that a life has changed <sup class="cite"><a href="#source-dialog" data-cite="2014-05-17-acts-16-30-proof-of-life" title="Source: Proof of Life">55</a></sup>, of the cost of conversion <sup class="cite"><a href="#source-dialog" data-cite="2008-07-03-john-17-3-the-cost-of-conversion" title="Source: The Cost of Conversion">56</a></sup>, and of Jerusalem as a city claimed by more than one faith <sup class="cite"><a href="#source-dialog" data-cite="2010-02-02-jerusalem-the-dual-city-of-god" title="Source: Jerusalem. The dual city of God.">57</a></sup>. They share the vocabulary of the theme without carrying its main line.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

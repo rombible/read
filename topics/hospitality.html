@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hospitality</title>
+<meta name="description" content="Hospitality is the work of turning a stranger into a friend. Israel learned it from its own history as aliens in Egypt, and the law ties welcome to justice for the weak. God shows the pattern first: he invites guests into his tent, and they come by his generosity, not by their standing. Jesus makes ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Hospitality</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Hospitality</h1>
+    <p class="lead">Hospitality is the work of turning a stranger into a friend. Israel learned it from its own history as aliens in Egypt, and the law ties welcome to justice for the weak. God shows the pattern first: he invites guests into his tent, and they come by his generosity, not by their standing. Jesus makes the welcome personal, sitting beside the guest instead of judging him. The believer then lives as a stranger on earth who knows how a stranger should be treated.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Turning a stranger into a friend</h2></div><div class="section-body"><p>Paul can put the second great commandment into one word: philoxenos, hospitable <sup class="cite"><a href="#source-dialog" data-cite="2017-07-28-titus-1-8-the-other-commandment" title="Source: The Other Commandment">1</a></sup>. The word joins two Greek words, love and stranger, so it means to make a stranger into a friend <sup class="cite"><a href="#source-dialog" data-cite="2017-07-28-titus-1-8-the-other-commandment" title="Source: The Other Commandment">1</a></sup>. That is larger than a dinner invitation <sup class="cite"><a href="#source-dialog" data-cite="2019-09-23-titus-1-8-the-other-commandment-2" title="Source: The Other Commandment">2</a></sup>. Brotherly love in the same letters has the same shape: a warm frame of mind toward the person in front of you <sup class="cite"><a href="#source-dialog" data-cite="2012-07-15-1-peter-3-philanthropy-begins-at-home" title="Source: Philanthropy Begins at Home">3</a></sup>.</p><figure class="pullquote"><blockquote>So philoxenos is literally, “to make a stranger into a friend.” And you thought hospitality was about inviting people for dinner!</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2017-07-28-titus-1-8-the-other-commandment">The Other Commandment</a> <span class="refnum">[1]</span></figcaption></figure><p>Jesus joins the two commands and refuses to separate them: love of God cannot stand without love of the neighbour <sup class="cite"><a href="#source-dialog" data-cite="2016-04-19-exodus-3-14-where-is-god" title="Source: Where Is God?">4</a></sup>. The neighbour in the law is often the foreigner, the person with no claim on the household. Hospitality is therefore a test of love, not a hobby for people who like guests.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>A people who were strangers</h2></div><div class="section-body"><p>Israel had a reason to welcome the outsider. The law says that the stranger who lives among you must be treated as the native and loved as yourself, because you were aliens in Egypt <sup class="cite"><a href="#source-dialog" data-cite="2015-07-18-leviticus-19-33-34-emphatic-ethics" title="Source: Emphatic Ethics">5</a></sup>. The tithe of the third year went to the Levite, the stranger, the fatherless and the widow, so welcome had a budget <sup class="cite"><a href="#source-dialog" data-cite="2009-07-15-deuteronomy-26-12-tithe" title="Source: Tithe">6</a></sup>. Zechariah makes the same demand of leaders: do not oppress the widow, the orphan, the stranger or the poor <sup class="cite"><a href="#source-dialog" data-cite="2014-11-21-zechariah-7-8-10-love-justice" title="Source: Love Justice">7</a></sup>.</p><p>The prophets widen the door. Isaiah says that the sons of the stranger who hold to the covenant and keep the Sabbath are accepted among the people <sup class="cite"><a href="#source-dialog" data-cite="2011-06-20-isaiah-56-6-absorption-rate" title="Source: Absorption Rate">8</a></sup>. Joshua even calls Israel itself a goy, a nation, while it crosses the Jordan, so the word for the outsider is not safe ground for pride <sup class="cite"><a href="#source-dialog" data-cite="2022-03-17-joshua-3-17-neighbor-or-stranger" title="Source: Neighbor or Stranger">9</a></sup>. Hosea adds a warning: the instructions of God can look like a strange thing to the neighbours, which is how the stranger often feels among us <sup class="cite"><a href="#source-dialog" data-cite="2011-03-01-hosea-8-12-alien-righteousness" title="Source: Alien Righteousness">10</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>God sets the table</h2></div><div class="section-body"><p>Psalm 15 asks who may stay in the tent of God. The answer is not a person with a claim, but a guest who lives by the generosity of the host <sup class="cite"><a href="#source-dialog" data-cite="2008-05-04-psalm-15-1-guest-worker-program" title="Source: Guest Worker Program">11</a></sup>. A foreigner needed the hospitality of the owner to remain in the land, and the psalm uses that picture for access to God <sup class="cite"><a href="#source-dialog" data-cite="2008-05-04-psalm-15-1-guest-worker-program" title="Source: Guest Worker Program">11</a></sup>. The move from sojourning to dwelling is a gift before it is a qualification <sup class="cite"><a href="#source-dialog" data-cite="2008-10-26-psalm-15-1-residence-permit" title="Source: Residence Permit">12</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2022-05-25-psalm-15-1-entry-pass" title="Source: Entry Pass">13</a></sup>.</p><p>The invitation is called heavenly, not merely pleasant. The Greek word epouranios gives the calling its majesty and its sacredness <sup class="cite"><a href="#source-dialog" data-cite="2004-08-30-hebrews-3-1-heavenly" title="Source: Heavenly">14</a></sup>. A church is a guest list, and no one enters without the invitation <sup class="cite"><a href="#source-dialog" data-cite="2006-05-30-ephesians-4-1-3-the-charter-of-the-church-4" title="Source: The Charter of the Church (4)">15</a></sup>. Paul describes the change for outsiders: once strangers to the covenants, they now belong to the family that holds the promises <sup class="cite"><a href="#source-dialog" data-cite="2008-05-09-ephesians-2-12-outside-in" title="Source: Outside In">16</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2009-09-19-ephesians-2-12-now-things-have-changed" title="Source: Now Things Have Changed">17</a></sup>. Citizenship in that family is a privilege granted, not a birthright <sup class="cite"><a href="#source-dialog" data-cite="2008-05-23-ephesians-2-12-gods-politics" title="Source: God’s Politics">18</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The guest in front of you</h2></div><div class="section-body"><p>Martha welcomed Jesus into her home, and the story turns on what she did next. The welcome was real, but her sister chose the better part: parakathezomai, to sit beside the guest <sup class="cite"><a href="#source-dialog" data-cite="2017-08-06-luke-10-38-im-not-appreciated" title="Source: I’m Not Appreciated">19</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2018-04-30-luke-10-42-gasping-for-control" title="Source: Gasping for Control">20</a></sup>. The same account is retold as a lesson about presence over perfection <sup class="cite"><a href="#source-dialog" data-cite="2021-07-28-luke-10-42-im-not-appreciated-2" title="Source: I’m Not Appreciated">21</a></sup>. The host who says please honour me with your presence opens both arms and heart.</p><figure class="pullquote"><blockquote>Please honor me with your presence.” She opened her arms and her heart.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2018-04-30-luke-10-42-gasping-for-control">Gasping for Control</a> <span class="refnum">[20]</span></figcaption></figure><p>Simon the Pharisee shows the failure. He decided that Jesus could not be a prophet because Jesus let the wrong woman near him <sup class="cite"><a href="#source-dialog" data-cite="2012-01-10-luke-7-39-wrapping-paper" title="Source: Wrapping Paper">22</a></sup>. Paul answers that habit of judgment with a command: accept the one who is weak in faith, and do not argue over opinions <sup class="cite"><a href="#source-dialog" data-cite="2017-03-03-romans-14-1-whos-invited" title="Source: Who’s Invited?">23</a></sup>. Table fellowship carries the welcome: eat together and let the guest talk <sup class="cite"><a href="#source-dialog" data-cite="2017-03-05-romans-14-3-lets-eat" title="Source: Let’s Eat">24</a></sup>. To receive the one sent is to receive the sender <sup class="cite"><a href="#source-dialog" data-cite="2014-10-17-john-13-20-chain-of-command-3" title="Source: Chain of Command">25</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Strangers on the earth</h2></div><div class="section-body"><p>Peter calls his readers aliens with a green card, people who finish the job and go home <sup class="cite"><a href="#source-dialog" data-cite="2004-07-05-1-peter-1-1-aliens" title="Source: Aliens">26</a></sup>. The Greek word paroikos describes someone who does not belong, who travels through the land and does not know its customs <sup class="cite"><a href="#source-dialog" data-cite="2006-02-20-1-peter-2-11-passing-through" title="Source: Passing Through">27</a></sup>. Another word, parepídēmois, places the believer between earth and heaven rather than in a refuge from either <sup class="cite"><a href="#source-dialog" data-cite="2020-07-21-1-peter-1-1-stranger-in-a-strange-land" title="Source: Stranger in a Strange Land">28</a></sup>.</p><p>The psalmist takes the same stance: I am a stranger on the earth, so do not hide your commandments from me <sup class="cite"><a href="#source-dialog" data-cite="2013-11-24-psalm-119-19-going-home" title="Source: Going Home">29</a></sup>. A stranger needs directions, and the loss of direction is what makes the world feel foreign <sup class="cite"><a href="#source-dialog" data-cite="2016-11-03-psalm-119-19-lost-along-the-way" title="Source: Lost Along the Way">30</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2016-11-08-what-happens-next" title="Source: What Happens Next">31</a></sup>. David goes further and calls himself a stranger with God, a sojourner like his fathers <sup class="cite"><a href="#source-dialog" data-cite="2018-12-28-psalm-39-12-the-wrong-preposition" title="Source: The Wrong Preposition">32</a></sup>. This memory is what makes welcome possible: the host never forgets that he was once the guest.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Welcome as a daily practice</h2></div><div class="section-body"><p>Rahab hid the spies and then asked for kindness in return, so hesed runs both ways between host and guest <sup class="cite"><a href="#source-dialog" data-cite="2011-05-25-joshua-2-9-pillow-talk" title="Source: Pillow Talk">33</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2011-05-26-joshua-2-9-i-o-u" title="Source: I.O.U.">34</a></sup>. Ruth came as a foreigner to seek refuge under the wings of God, and the harvest field became her welcome <sup class="cite"><a href="#source-dialog" data-cite="2005-02-01-ruth-2-12-seek-refuge" title="Source: Seek refuge">35</a></sup>. Lot shows the opposite path, since a man learns the customs of the place where he chooses to live <sup class="cite"><a href="#source-dialog" data-cite="2016-07-03-genesis-13-12-you-learn-where-you-live" title="Source: You Learn Where You Live">36</a></sup>.</p><p>Welcome also costs something. Job longs for rest and calls it a welcome mat after a life of loss <sup class="cite"><a href="#source-dialog" data-cite="2025-04-22-job-3-17-18-welcome-mat" title="Source: Welcome Mat">37</a></sup>. A church that argues over doctrine still has to welcome the disputant, because hairesis only later became a label for forbidden belief <sup class="cite"><a href="#source-dialog" data-cite="2014-05-04-1-corinthians-11-19-welcome-heretics-a-rewind" title="Source: Welcome Heretics (A Rewind)">38</a></sup>. Zephaniah pictures God preparing a feast and consecrating his guests <sup class="cite"><a href="#source-dialog" data-cite="2021-08-15-zephaniah-1-7-8-a-feast-to-forget" title="Source: A Feast to Forget">39</a></sup>. Isaiah ties the neglect of the stranger to the forsaking of God himself <sup class="cite"><a href="#source-dialog" data-cite="2023-07-07-isaiah-1-4-idolatry-in-action-3" title="Source: Idolatry in Action">40</a></sup>.</p><p>Start small. Send the card, make the call, set one extra place at the table <sup class="cite"><a href="#source-dialog" data-cite="2012-12-03-update-irenes-birthday" title="Source: Update: Irene’s Birthday">41</a></sup>. Then sit beside your guest instead of performing for him <sup class="cite"><a href="#source-dialog" data-cite="2018-04-30-luke-10-42-gasping-for-control" title="Source: Gasping for Control">20</a></sup>. The stranger you welcome may be the one who tells you what God is doing.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

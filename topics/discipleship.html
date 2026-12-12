@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discipleship</title>
+<meta name="description" content="A disciple is an apprentice who stays with the teacher until the work looks the same. The articles say that information alone does not make one, that the call comes before baptism and costs comfort, and that the apprentice watches the master day by day. They also show the discipline of prayer, the h">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Discipleship</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Discipleship</h1>
+    <p class="lead">A disciple is an apprentice who stays with the teacher until the work looks the same. The articles say that information alone does not make one, that the call comes before baptism and costs comfort, and that the apprentice watches the master day by day. They also show the discipline of prayer, the hard road that follows obedience, and the care a community owes its leaders. The practice is to keep watching, keep working and keep awake.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>An apprentice, not a pupil</h2></div><div class="section-body"><p>Matthew 28:19 is often read as a command to pass on the right facts. The article on choosing an apprentice says that verbal and written instruction are not enough <sup class="cite"><a href="#source-dialog" data-cite="2008-02-17-matthew-28-19-choosing-an-apprentice" title="Source: Choosing An Apprentice">1</a></sup>. A disciple learns by living beside the teacher, the way a trade is learned in a workshop <sup class="cite"><a href="#source-dialog" data-cite="2008-02-17-matthew-28-19-choosing-an-apprentice" title="Source: Choosing An Apprentice">1</a></sup>.</p><figure class="pullquote"><blockquote>We tend to think that making disciples is just a matter of transferring the right information to another person so that person believes the same thing we believe.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2008-02-17-matthew-28-19-choosing-an-apprentice">Choosing An Apprentice</a> <span class="refnum">[1]</span></figcaption></figure><p>Luke 6:40 sets the finish line: a trained disciple becomes like the teacher <sup class="cite"><a href="#source-dialog" data-cite="2008-10-18-luke-6-40-graduation-day" title="Source: Graduation Day">2</a></sup>. Jesus used the word for replacement, so the work is complete when another person can carry it <sup class="cite"><a href="#source-dialog" data-cite="2008-10-18-luke-6-40-graduation-day" title="Source: Graduation Day">2</a></sup>. The model for this is Jesus himself, an apprentice of the Father who did nothing except what he saw the Father do <sup class="cite"><a href="#source-dialog" data-cite="2009-03-02-nothing-except-the-path-of-the-apprentice" title="Source: Nothing Except: The path of the apprentice">3</a></sup>. His yoke, in the words of one article, was his teaching <sup class="cite"><a href="#source-dialog" data-cite="2016-12-06-matthew-11-29-the-rabbi" title="Source: The Rabbi">4</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The cost and the order</h2></div><div class="section-body"><p>The call comes with a price before it comes with a promise. Discipling comes before baptism, and baptism marks a conversion that has already begun <sup class="cite"><a href="#source-dialog" data-cite="2008-07-03-john-17-3-the-cost-of-conversion" title="Source: The Cost of Conversion">5</a></sup>. One man asked to bury his father first, and the request showed that he had the order of his loyalties wrong <sup class="cite"><a href="#source-dialog" data-cite="2012-08-11-matthew-8-21-ordinal-insanity" title="Source: Ordinal Insanity">6</a></sup>.</p><figure class="pullquote"><blockquote>Discipling precedes baptism, and since baptism is a sign of conversion, we see that Jesus asks us to disciple before we sell tickets to heaven.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2008-07-03-john-17-3-the-cost-of-conversion">The Cost of Conversion</a> <span class="refnum">[5]</span></figcaption></figure><p>Philippians 1:29 treats suffering as a gift given along with faith, so the pain is part of the worthiness and not a sign that something went wrong <sup class="cite"><a href="#source-dialog" data-cite="2005-03-21-philippians-1-29-suffer" title="Source: The Measure of Worthiness">7</a></sup>. Jesus consecrated himself for the sake of his students, and their sanctification follows his <sup class="cite"><a href="#source-dialog" data-cite="2013-02-01-john-17-19-preparations" title="Source: Preparations">8</a></sup>. The new birth is not a suggestion: necessity runs through the plan of salvation <sup class="cite"><a href="#source-dialog" data-cite="2004-08-22-john-3-7-must" title="Source: Must">9</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Watch and pray</h2></div><div class="section-body"><p>In the garden Jesus asked his friends to stay awake, using the Greek verb gregoreo, to arouse or keep watch <sup class="cite"><a href="#source-dialog" data-cite="2025-08-11-matthew-26-38-slipped-my-mind" title="Source: Slipped My Mind">10</a></sup>. He made a request they could not handle, and the failure is recorded without excuse <sup class="cite"><a href="#source-dialog" data-cite="2025-08-11-matthew-26-38-slipped-my-mind" title="Source: Slipped My Mind">10</a></sup>. A little later he told them to get up and go, because the hour had come and their slow answer could not stop it <sup class="cite"><a href="#source-dialog" data-cite="2004-04-27-matthew-26-46-arise-2" title="Source: Arise">11</a></sup>.</p><p>Prayer is the school of the apprentice. The disciples asked to be taught, and the request was not foolish, because prayer is a conversation and not a speech <sup class="cite"><a href="#source-dialog" data-cite="2018-05-07-luke-11-1-the-sublime-wilderness" title="Source: The Sublime Wilderness">12</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2024-02-13-luke-11-1-purposeful-prayer" title="Source: Purposeful Prayer">13</a></sup>. Jesus also promised that agreement between two of his followers carries weight in heaven <sup class="cite"><a href="#source-dialog" data-cite="2014-02-14-matthew-18-19-four-part-harmony" title="Source: Four-Part Harmony">14</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>The workman&#x27;s ethic</h2></div><div class="section-body"><p>Paul tells Timothy to be diligent, using the Greek word spoudazo, and to handle the word of truth like a workman who cuts a straight line <sup class="cite"><a href="#source-dialog" data-cite="2011-05-09-2-timothy-2-15-the-followers-work-ethic" title="Source: The Follower’s Work Ethic">15</a></sup>. Jude says the same thing in a shorter form: building yourself up in the faith is not optional <sup class="cite"><a href="#source-dialog" data-cite="2021-08-25-jude-1-20-21-now-get-to-work-1" title="Source: Now Get To Work (1)">16</a></sup>.</p><p>The great commission is not a program for recruiting members. The article on Matthew 16:18 rejects church planting as the goal and asks for believers who are equipped to do the work God gave them <sup class="cite"><a href="#source-dialog" data-cite="2009-10-01-matthew-16-18-the-great-commission" title="Source: The Great Commission">17</a></sup>. Philippians 2:8 supplies the posture: hupekoos means to place yourself under the will of another <sup class="cite"><a href="#source-dialog" data-cite="2007-12-10-philippians-2-8-road-signs" title="Source: Road Signs">18</a></sup>. Nehemiah adds the motive, the fear of God that keeps conduct clean before outsiders <sup class="cite"><a href="#source-dialog" data-cite="2010-01-12-nehemiah-5-9-why-bother" title="Source: Why Bother?">19</a></sup>. And the assembly is told to appreciate the people who labor and instruct <sup class="cite"><a href="#source-dialog" data-cite="2013-06-23-1-thessalonians-5-12-support-appeal" title="Source: Support Appeal">20</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>When the path is hard</h2></div><div class="section-body"><p>The psalms do not hide the cost. The enemy crushes the life of the singer, and the article notes that a turn toward holiness draws the whole army of the enemy <sup class="cite"><a href="#source-dialog" data-cite="2006-07-13-psalm-143-3-face-down-fighting" title="Source: Face Down Fighting">21</a></sup>. Fear is the first weapon used against the apprentice, and Jesus answered it with a word about faith <sup class="cite"><a href="#source-dialog" data-cite="2004-12-23-luke-8-50-afraid" title="Source: Afraid">22</a></sup>. In the storm the disciples forgot the one fact that mattered: Jesus was in the boat with them <sup class="cite"><a href="#source-dialog" data-cite="2008-03-27-matthew-8-25-in-the-boat" title="Source: In The Boat">23</a></sup>.</p><p>Grief can carry compassion. Jeremiah links the two, and the man of sorrows learns to feel for others <sup class="cite"><a href="#source-dialog" data-cite="2005-12-11-lamentations-3-32-the-man-of-sorrows" title="Source: The Man of Sorrows">24</a></sup>. Guilt is a poor teacher, because suffering is not always the receipt for a particular sin <sup class="cite"><a href="#source-dialog" data-cite="2011-02-19-john-9-2-blame" title="Source: Blame">25</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2010-09-30-ecclesiastes-7-20-read-carefully" title="Source: Read Carefully">26</a></sup>. Jesus also corrected the idea that his followers never resist evil; he sent them back to the original command <sup class="cite"><a href="#source-dialog" data-cite="2010-04-18-matthew-5-39-the-back-handed-compliment" title="Source: The Back-handed Compliment">27</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Leaders and the body</h2></div><div class="section-body"><p>Paul warned the Ephesian elders to stay alert, because the danger comes from inside as well as outside <sup class="cite"><a href="#source-dialog" data-cite="2007-09-05-acts-20-31-lullaby" title="Source: Lullaby">28</a></sup>. The people marked for leadership often wish they had not been chosen, and that reluctance is a safeguard <sup class="cite"><a href="#source-dialog" data-cite="2018-08-19-leviticus-4-3-reluctant-leaders-rewind" title="Source: Reluctant Leaders (Rewind)">29</a></sup>. Nobody follows alone: the encouragement of the assembly comes from others who are also walking <sup class="cite"><a href="#source-dialog" data-cite="2015-03-14-philippians-2-1-stand-by-me-1" title="Source: Stand by Me (1)">30</a></sup>.</p><p>At his baptism Jesus said that it was fitting for us to fulfill all righteousness, and the plural is the point <sup class="cite"><a href="#source-dialog" data-cite="2004-01-06-matthew-3-15-us" title="Source: Us">31</a></sup>. Following him means walking in daylight, because the one who follows will not walk in darkness <sup class="cite"><a href="#source-dialog" data-cite="2006-03-09-john-8-12-blind-light" title="Source: Blind Light">32</a></sup>. The work that began in a person is finished by the one who started it <sup class="cite"><a href="#source-dialog" data-cite="2011-09-18-philippians-1-6-begin-at-the-end" title="Source: Begin at the End">33</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>The archive around the theme</h2></div><div class="section-body"><p>Some files under this topic teach a related idea rather than the call itself. One traces the shift from spoken prophecy to the study of a text <sup class="cite"><a href="#source-dialog" data-cite="2022-07-05-ezra-7-10-the-end-of-the-beginning-1" title="Source: The End of the Beginning (1)">34</a></sup>. One argues that theology as thinking about God is not a Hebrew habit <sup class="cite"><a href="#source-dialog" data-cite="2020-03-18-jeremiah-1-2-the-doomsday-prophet-2" title="Source: The Doomsday Prophet (2)">35</a></sup>. One follows the emotional turns of a psalm <sup class="cite"><a href="#source-dialog" data-cite="2020-11-22-psalm-63-7-the-playwright" title="Source: The Playwright">36</a></sup>. Others ask who counts as a Jew <sup class="cite"><a href="#source-dialog" data-cite="2024-04-23-romans-9-6-7a-who-is-a-jew" title="Source: Who Is a Jew?">37</a></sup>, what a genealogy assumes <sup class="cite"><a href="#source-dialog" data-cite="2014-11-24-matthew-1-1-simple-simon-2" title="Source: Simple Simon">38</a></sup>, and what the sonship of Jesus means for the kingdom <sup class="cite"><a href="#source-dialog" data-cite="2014-06-03-matthew-24-36-the-trinity-who-knows" title="Source: The Trinity: Who Knows?">39</a></sup>.</p><p>The topic also collects travel reports and community notes, which share the vocabulary of the road and the gathering rather than a lesson. They record flights and conferences <sup class="cite"><a href="#source-dialog" data-cite="2012-04-02-japan-singapore-india-and-back" title="Source: Japan, Singapore, India and back">40</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2016-02-17-tacoma-wow" title="Source: TACOMA! WOW!">41</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2017-04-23-spokane-now" title="Source: SPOKANE NOW!">42</a></sup>, a personal update <sup class="cite"><a href="#source-dialog" data-cite="2019-12-12-the-state-of-the-state-update" title="Source: The State of the State Update">43</a></sup>, a seminar announcement <sup class="cite"><a href="#source-dialog" data-cite="2023-09-04-in-case-you-missed-it" title="Source: In Case You Missed It">44</a></sup>, a painting seen on a trip <sup class="cite"><a href="#source-dialog" data-cite="2021-06-10-an-italian-crucifixion" title="Source: An Italian Crucifixion">45</a></sup>, a landscape lost to an earthquake <sup class="cite"><a href="#source-dialog" data-cite="2022-09-30-three-things-you-can-never-see-again" title="Source: Three Things You Can Never See Again">46</a></sup>, a birthday <sup class="cite"><a href="#source-dialog" data-cite="2012-12-12-irene-turns-15" title="Source: IRENE TURNS 15">47</a></sup>, and a note about local contacts <sup class="cite"><a href="#source-dialog" data-cite="2009-07-15-connections-step-2" title="Source: CONNECTIONS: Step 2">48</a></sup>. They are part of the archive, not part of the argument.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

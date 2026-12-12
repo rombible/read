@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mission and Witness</title>
+<meta name="description" content="A witness in Scripture is a person who stakes a life on what they have seen. The calling runs from Isaiah to the disciples and it rests on the character of God, not on a method. The archive is wary of campaigns and sure about presence: quiet conduct, honest speech, a marriage that shows love, and a ">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Mission and Witness</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Mission and Witness</h1>
+    <p class="lead">A witness in Scripture is a person who stakes a life on what they have seen. The calling runs from Isaiah to the disciples and it rests on the character of God, not on a method. The archive is wary of campaigns and sure about presence: quiet conduct, honest speech, a marriage that shows love, and a life given for others. This study sets out what a witness is, why the church so often misses it, and how to begin.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>What a witness is</h2></div><div class="section-body"><p>The Greek word for witness is martus, and English takes the word martyr from it. A witness, in that language, is one who stakes his life on the truth of the claim <sup class="cite"><a href="#source-dialog" data-cite="2006-08-24-luke-24-48-nothing-but-the-facts" title="Source: Nothing But The Facts">1</a></sup>. The Hebrew word ed works the same way in a court. One witness cannot convict a person, and two or three are required to establish a matter <sup class="cite"><a href="#source-dialog" data-cite="2011-06-19-who-accuses-you" title="Source: Who Accuses You?">2</a></sup>. Jesus appeals to that rule when he says his own testimony is true because he knows where he came from <sup class="cite"><a href="#source-dialog" data-cite="2009-09-01-john-8-14-the-questions-answered" title="Source: The Questions Answered">3</a></sup>.</p><figure class="pullquote"><blockquote>The Greek word is martus from which we derive the English “martyr.” A witness in Greek is one who stakes his life on the claim of truth.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2006-08-24-luke-24-48-nothing-but-the-facts">Nothing But The Facts</a> <span class="refnum">[1]</span></figcaption></figure><p>Proverbs sets a faithful witness against a false one, and the study notes that the Hebrew emunah covers both faithful and truthful <sup class="cite"><a href="#source-dialog" data-cite="2005-12-28-proverbs-14-5-biblical-tautology" title="Source: Biblical Tautology">4</a></sup>. At Shechem the people agree to be witnesses against themselves when they promise to serve the Lord <sup class="cite"><a href="#source-dialog" data-cite="2007-07-10-joshua-24-22-the-reasonable-thing-to-do" title="Source: The Reasonable Thing To Do">5</a></sup>. To witness is to be bound by what you have said.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Chosen to testify</h2></div><div class="section-body"><p>Isaiah 43:10 gives the job to a servant: you are my witnesses, chosen so that you may know and believe. The word for believe there carries the sense of stability and support <sup class="cite"><a href="#source-dialog" data-cite="2007-07-21-isaiah-43-10-three-transformations" title="Source: Three Transformations">6</a></sup>. The same verse grounds a Hebrew approach to evangelism, where the argument rests on who God is rather than on a technique <sup class="cite"><a href="#source-dialog" data-cite="2010-06-08-isaiah-43-10-hebrew-evangelism" title="Source: Hebrew Evangelism">7</a></sup>.</p><p>The witness is also a matter of conduct. Moses tells Israel that keeping the commandments lets them be a witness, which is the purpose of a life shaped by the teaching <sup class="cite"><a href="#source-dialog" data-cite="2008-01-20-deuteronomy-6-4-inside-the-text" title="Source: Inside the Text">8</a></sup>. The command to love God with all the heart joins love to action on his behalf, in the work of restoring the world <sup class="cite"><a href="#source-dialog" data-cite="2010-06-27-deuteronomy-6-5-the-shema-3" title="Source: The Shema (3)">9</a></sup>. Paul says faith establishes the law, and the aim is a world that returns to God <sup class="cite"><a href="#source-dialog" data-cite="2008-05-08-romans-3-31-back-to-moses" title="Source: Back to Moses">10</a></sup>. Those testimonies are founded forever, which makes them worth building a life on <sup class="cite"><a href="#source-dialog" data-cite="2013-01-14-psalm-119-152-situational-legislation" title="Source: Situational Legislation">11</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>Tactics and tone</h2></div><div class="section-body"><p>Paul says he became all things to all people to save some, and the study treats the sentence as a word about tactics, the daily work of a plan rather than the plan itself <sup class="cite"><a href="#source-dialog" data-cite="2004-06-30-1-corinthians-9-22-by-all-means" title="Source: By all means">12</a></sup>. The servant in Isaiah does not cry out or raise his voice in the street, so the loudest method is not the model <sup class="cite"><a href="#source-dialog" data-cite="2016-04-27-isaiah-42-2-hebrew-evangelism-2" title="Source: Hebrew Evangelism">13</a></sup>. Paul also speaks of being pressed in the spirit, driven past his own comfort toward the work <sup class="cite"><a href="#source-dialog" data-cite="2005-01-14-acts-18-5-kjv-8495-2" title="Source: Pressed">14</a></sup>.</p><p>The proof Paul offers is not a fine sermon. He says his word came with the power of the Spirit, shown in a life <sup class="cite"><a href="#source-dialog" data-cite="2008-05-19-corinthians-2-4-back-to-basics" title="Source: Back to Basics">15</a></sup>. Timothy is told to preach in season and out of season, a charge set before God and the judgment <sup class="cite"><a href="#source-dialog" data-cite="2011-10-14-2-timothy-4-1-2-content-and-context" title="Source: Content and Context">16</a></sup>. Jesus told his friends what would happen so that the event would confirm the word, since a spoken testimony carries what a printed page cannot <sup class="cite"><a href="#source-dialog" data-cite="2010-06-20-john-14-29-verbal-confirmation" title="Source: Verbal Confirmation">17</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Not a program</h2></div><div class="section-body"><p>Making a disciple is not the transfer of information. Jesus tells his followers to teach what he commanded, and the study points out that instruction alone will not do it <sup class="cite"><a href="#source-dialog" data-cite="2008-02-17-matthew-28-19-choosing-an-apprentice" title="Source: Choosing An Apprentice">18</a></sup>. The measure of a church may be the number of people it no longer has to keep, because they have gone out to form their own circles <sup class="cite"><a href="#source-dialog" data-cite="2011-07-28-matthew-28-19-empty-nesters" title="Source: Empty-nesters">19</a></sup>. The sending is the pattern: as the Father sent the Son, so the Son sends his friends <sup class="cite"><a href="#source-dialog" data-cite="2013-11-11-john-18-37-the-great-commission-2" title="Source: The Great Commission">20</a></sup>.</p><p>The most ordinary setting can carry the message. Jesus gives a new command to love one another, and the study calls a marriage the best living sign of that love <sup class="cite"><a href="#source-dialog" data-cite="2008-07-19-john-13-34-sacred-evangelism" title="Source: Sacred Evangelism">21</a></sup>. Where a family keeps that command, the witness needs no stage.</p><figure class="pullquote"><blockquote>Marriage is our best living evangelistic billboard.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2008-07-19-john-13-34-sacred-evangelism">Sacred Evangelism</a> <span class="refnum">[21]</span></figcaption></figure></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>What gets in the way</h2></div><div class="section-body"><p>The church borrows its methods from the culture when it stops listening to its Lord, and the study of Matthew 4:19 treats that as a warning <sup class="cite"><a href="#source-dialog" data-cite="2012-11-14-matthew-4-19-impulse-evangelism" title="Source: Impulse Evangelism">22</a></sup>. Words can crush. Job complains that his friends break him with speech, and the study asks whether our usual approach would feel the same to a stranger <sup class="cite"><a href="#source-dialog" data-cite="2011-02-11-job-19-12-words-of-life" title="Source: Words of Life?">23</a></sup>. The first battle is not a mailing list or a brochure, because the word is taken from a hearer before it can root <sup class="cite"><a href="#source-dialog" data-cite="2007-10-27-mark-4-15-spiritual-theft" title="Source: Spiritual Theft">24</a></sup>.</p><p>Jesus warns about teachers who say the right thing and live the opposite, and he still tells the crowd to do what they say <sup class="cite"><a href="#source-dialog" data-cite="2014-02-10-matthew-23-2-3-material-witness" title="Source: Material Witness">25</a></sup>. A witness who hates idols is not the same as one who hates people <sup class="cite"><a href="#source-dialog" data-cite="2018-06-29-psalm-31-6-a-reason-to-hate" title="Source: A Reason to Hate">26</a></sup>. The hardest ground is the neighbour we count as an enemy. Acts 1:8 sends the disciples to Samaria, and the study calls that a map of the mind that has to change <sup class="cite"><a href="#source-dialog" data-cite="2008-06-20-acts-1-8-mental-geography" title="Source: Mental Geography">27</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>How to begin</h2></div><div class="section-body"><p>Start with the people already near you. Paul was willing to give not only the good news but his own life, because the church had become dear to him <sup class="cite"><a href="#source-dialog" data-cite="2009-04-01-1-thessalonians-2-8-st-francis-of-assisi" title="Source: St. Francis of Assisi">28</a></sup>. A member of the community wrote about running a small business and finding a way to serve others through it <sup class="cite"><a href="#source-dialog" data-cite="2010-04-20-a-testimony-from-one-of-us" title="Source: A testimony from one of us">29</a></sup>. A bicycle crash gave another writer a week of forced stillness and a fresh account of mercy to tell <sup class="cite"><a href="#source-dialog" data-cite="2021-06-23-italian-souvenirs" title="Source: Italian Souvenirs">30</a></sup>.</p><p>Then speak of what you have seen. The psalmist promises to come with the mighty deeds of the Lord and to make mention of his righteousness, and the verb behind that promise asks for attention, not volume <sup class="cite"><a href="#source-dialog" data-cite="2022-08-17-psalm-71-16-wallflower-witnessing" title="Source: Wallflower Witnessing">31</a></sup>. John opens his first letter with what the community heard and touched <sup class="cite"><a href="#source-dialog" data-cite="2020-07-23-1-john-1-1-john-the-philosopher" title="Source: John, the Philosopher">32</a></sup>. Isaiah looks ahead to nations who come to learn the ways of God, so the welcome matters as much as the words <sup class="cite"><a href="#source-dialog" data-cite="2023-08-02-isaiah-2-3-the-god-of-everyone" title="Source: The God of Everyone">33</a></sup>.</p><p>Keep the confession costly and the hope personal. Paul says the mouth confesses and the heart believes, and in his world that confession risked a life <sup class="cite"><a href="#source-dialog" data-cite="2019-12-22-romans-10-9-benefits-evangelism-2" title="Source: Benefits Evangelism">34</a></sup>. The Spirit testifies with our spirit that we are children, which makes the witness a family report rather than a sales pitch <sup class="cite"><a href="#source-dialog" data-cite="2020-05-01-romans-8-16-one-more-gust-of-wind" title="Source: One More Gust of Wind">35</a></sup><sup class="cite"><a href="#source-dialog" data-cite="2020-12-07-romans-8-17-pauls-redemption" title="Source: Paul’s Redemption">36</a></sup>. Sin waits at the door and must be mastered <sup class="cite"><a href="#source-dialog" data-cite="2009-01-07-genesis-4-7-theological-correctness" title="Source: Theological Correctness">37</a></sup>, the teaching must be sought, done and then taught <sup class="cite"><a href="#source-dialog" data-cite="2009-03-14-ezra-7-10-biblical-deductive-logic" title="Source: Biblical Deductive Logic">38</a></sup>, and work itself becomes service when it is done for God <sup class="cite"><a href="#source-dialog" data-cite="2010-07-14-genesis-2-5-false-dichotomy" title="Source: False Dichotomy">39</a></sup>. The generation that refuses to see will answer for it <sup class="cite"><a href="#source-dialog" data-cite="2010-12-23-matthew-23-36-born-or-adopted" title="Source: Born Or Adopted?">40</a></sup>, and the choice is still set before us <sup class="cite"><a href="#source-dialog" data-cite="2016-02-16-deuteronomy-30-19-vive-la-difference-2" title="Source: Vive la Differénce (2)">41</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

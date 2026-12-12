@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Truth</title>
+<meta name="description" content="Truth in Scripture is a way of life before it is a set of facts. The Hebrew word emet means what is firm and reliable, and it belongs with loyal love. The study follows truth through the courtroom, the tongue, the hidden purposes of God and the test of what we hear. It ends with the practice of walk">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Truth</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Truth</h1>
+    <p class="lead">Truth in Scripture is a way of life before it is a set of facts. The Hebrew word emet means what is firm and reliable, and it belongs with loyal love. The study follows truth through the courtroom, the tongue, the hidden purposes of God and the test of what we hear. It ends with the practice of walking in the truth rather than only arguing for it.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Truth is a way of life</h2></div><div class="section-body"><p>The Bible treats truth as something a person does. John says that a claim to fellowship while walking in darkness is a lie, and he adds that such a person does not practice the truth <sup class="cite"><a href="#source-dialog" data-cite="2005-11-01-1-john-1-6-forgetting" title="Source: Forgetting">1</a></sup>. Jesus prays that his followers be sanctified in the truth, and he calls God&#x27;s word truth <sup class="cite"><a href="#source-dialog" data-cite="2007-12-06-john-17-17-what-is-the-truth" title="Source: What Is The Truth?">2</a></sup>. What is at stake is the character of God himself <sup class="cite"><a href="#source-dialog" data-cite="2007-12-06-john-17-17-what-is-the-truth" title="Source: What Is The Truth?">2</a></sup>.</p><figure class="pullquote"><blockquote>The Biblical view of truth is not simply a list of “correct” doctrines or beliefs.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2005-11-01-1-john-1-6-forgetting">Forgetting</a> <span class="refnum">[1]</span></figcaption></figure><p>Hebrew pairs truth with loyal love. One psalm says that hesed and &#x27;emet go before God, and the two are not separate qualities <sup class="cite"><a href="#source-dialog" data-cite="2014-11-20-psalm-89-14-the-holy-combination" title="Source: The Holy Combination">3</a></sup>. Another calls all his paths kindness and truth for those who keep his covenant <sup class="cite"><a href="#source-dialog" data-cite="2014-03-11-psalm-25-10-backtracking" title="Source: Backtracking">4</a></sup>. Hezekiah is praised for doing what was good, right and true, three Hebrew words in one line <sup class="cite"><a href="#source-dialog" data-cite="2014-01-22-2-chronicles-31-20-god-and-politics" title="Source: God and Politics">5</a></sup>. Micah turns the demand into action: do justice, love mercy, walk humbly, here and now <sup class="cite"><a href="#source-dialog" data-cite="2010-04-22-micah-6-8-duty-calls" title="Source: Duty Calls">6</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>The Hebrew word behind truth</h2></div><div class="section-body"><p>Emet carries the sense of firmness and reliability, so a true word is a word you can stand on. Greek uses aletheia, and the two words do not cover the same ground <sup class="cite"><a href="#source-dialog" data-cite="2016-07-19-john-14-6-says-who" title="Source: Says Who?">7</a></sup>. Paul tells the Philippians to dwell on what is true, and he plays on the Greek idea that truth is what is not forgotten <sup class="cite"><a href="#source-dialog" data-cite="2013-03-03-philippians-4-8-total-recall" title="Source: Total Recall">8</a></sup>. When Jesus says that he is the truth, he answers a question Pilate asked <sup class="cite"><a href="#source-dialog" data-cite="2017-03-14-john-14-6-the-impossible-truth" title="Source: The Impossible Truth">9</a></sup>.</p><figure class="pullquote"><blockquote>Alethia (Greek – truth) is not the same as ‘emunah (Hebrew – true).</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2016-07-19-john-14-6-says-who">Says Who?</a> <span class="refnum">[7]</span></figcaption></figure><p>Pilate&#x27;s question has a long history. Plato built an academy on the belief that truth exists in a finished form in the soul, and that search shaped the West <sup class="cite"><a href="#source-dialog" data-cite="2015-08-22-john-18-38-the-academy" title="Source: The Academy">10</a></sup>. Jesus does not offer a method. He offers himself, and the article says that love and truth lead the soul out together <sup class="cite"><a href="#source-dialog" data-cite="2017-03-14-john-14-6-the-impossible-truth" title="Source: The Impossible Truth">9</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>The truth that frees</h2></div><div class="section-body"><p>The promise that truth sets people free comes with a condition. Jesus says it to those who continue in his word, so discipleship comes before freedom <sup class="cite"><a href="#source-dialog" data-cite="2004-07-09-john-8-32-and" title="Source: And">11</a></sup>. A yoke can cancel the promise, and Peter warns against a burden that neither the fathers nor their children could carry <sup class="cite"><a href="#source-dialog" data-cite="2004-07-12-acts-15-10-yoke" title="Source: Yoke">12</a></sup>. The truth frees a person to be joined to Jesus alone <sup class="cite"><a href="#source-dialog" data-cite="2004-07-12-acts-15-10-yoke" title="Source: Yoke">12</a></sup>.</p><p>Wealth can blind as easily as it can feed. The church in Laodicea says it needs nothing, and the text answers that it does not know it is poor and blind <sup class="cite"><a href="#source-dialog" data-cite="2005-06-01-revelation-3-17-do-not-know" title="Source: Blinding Knowledge">13</a></sup>. Evidence does not help a person who is fixed on what can be seen <sup class="cite"><a href="#source-dialog" data-cite="2005-06-01-revelation-3-17-do-not-know" title="Source: Blinding Knowledge">13</a></sup>. Paul narrows his message to one thing, Jesus Christ and him crucified, and calls that the cure for the cult of self-esteem <sup class="cite"><a href="#source-dialog" data-cite="2007-08-19-corinthians-2-2-lower-self-esteem" title="Source: Lower Self-Esteem">14</a></sup>. Money also sets the exchange rate for decisions, and Proverbs says to buy truth and never sell it <sup class="cite"><a href="#source-dialog" data-cite="2009-02-07-determining-the-exchange-rate-a-look-at-personal-investment-satisfaction" title="Source: Determining the Exchange Rate: A Look at Personal Investment Satisfaction">15</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Truth in the mouth</h2></div><div class="section-body"><p>A courtroom gives the plainest picture. The high priest adjures Jesus by the living God, which binds the answer under oath, and the same oath binds the priest to listen <sup class="cite"><a href="#source-dialog" data-cite="2004-04-14-matthew-26-63-adjure" title="Source: Adjure">16</a></sup>. The ninth commandment speaks in court language and forbids a false witness against a neighbour <sup class="cite"><a href="#source-dialog" data-cite="2008-02-21-deuteronomy-5-20-hitch-hiker" title="Source: Hitch-hiker">17</a></sup>. A witness in a capital case is not allowed to stay out of it, and the Mishnah treats silence as a crime <sup class="cite"><a href="#source-dialog" data-cite="2007-05-09-the-truth-and-nothing-but-the-truth" title="Source: The Truth, And Nothing But The Truth">18</a></sup>. The law demands a true word because a false one can cost a life <sup class="cite"><a href="#source-dialog" data-cite="2007-05-09-the-truth-and-nothing-but-the-truth" title="Source: The Truth, And Nothing But The Truth">18</a></sup>.</p><p>James measures religion by the tongue. A person who does not bridle it deceives his own heart, and his worship is worthless <sup class="cite"><a href="#source-dialog" data-cite="2012-10-09-james-1-26-true-religion-1" title="Source: True Religion (1)">19</a></sup>. Jeremiah reports a nation where truth has perished and is cut off from the mouth <sup class="cite"><a href="#source-dialog" data-cite="2017-12-26-jeremiah-7-28-the-collection" title="Source: The Collection">20</a></sup>. Jesus uses salt to make the same point: salt that has lost its taste is good for nothing, and a truth that never stings has stopped working <sup class="cite"><a href="#source-dialog" data-cite="2006-04-23-matthew-5-13-making-no-difference" title="Source: Making No Difference">21</a></sup>. The prophet is told to search the streets for one person who seeks truth <sup class="cite"><a href="#source-dialog" data-cite="2016-11-24-jeremiah-5-1-seek-and-find" title="Source: Seek and Find">22</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Truth that lasts, truth that hides</h2></div><div class="section-body"><p>Jesus sets a limit on the world and no limit on his words. Heaven and earth pass, and his words do not <sup class="cite"><a href="#source-dialog" data-cite="2005-07-12-mark-13-31-truth-that-lasts" title="Source: Truth that Lasts">23</a></sup>. The psalmist calls the sum of God&#x27;s word truth, and the Hebrew word for sum can mean the head or the source <sup class="cite"><a href="#source-dialog" data-cite="2005-07-08-psalm-119-160-sum" title="Source: The Best You Can Get">24</a></sup>. That is a firm place to stand when everything else is grass <sup class="cite"><a href="#source-dialog" data-cite="2009-03-07-isaiah-40-6-truth-or-fiction" title="Source: Truth or Fiction">25</a></sup>.</p><p>God also hides. Job says that God conceals his purpose in his heart, and the verb tsafan is used for hiding a child from danger <sup class="cite"><a href="#source-dialog" data-cite="2009-12-22-job-10-13-the-hidden-god" title="Source: The Hidden God">26</a></sup>. Qohelet says that a person cannot discover the work done under the sun, however hard he looks <sup class="cite"><a href="#source-dialog" data-cite="2019-02-03-ecclesiastes-8-17-destination-unknown" title="Source: Destination Unknown">27</a></sup>. We build explanations so that we feel we are heading somewhere, and the explanations are often fiction <sup class="cite"><a href="#source-dialog" data-cite="2019-02-03-ecclesiastes-8-17-destination-unknown" title="Source: Destination Unknown">27</a></sup>. A story such as Hagar in the desert shows the gap between a plain reading and a scripted one <sup class="cite"><a href="#source-dialog" data-cite="2018-06-14-genesis-21-17-based-on-a-true-story" title="Source: “Based on a True Story”">28</a></sup>. Archaeology cannot settle what a text means, as Finkelstein himself notes <sup class="cite"><a href="#source-dialog" data-cite="2017-05-18-exodus-20-2-the-end-and-the-beginning" title="Source: The End and the Beginning">29</a></sup>. Translation adds another layer, since Hebrew carries meanings that one English line cannot hold <sup class="cite"><a href="#source-dialog" data-cite="2018-10-29-jeremiah-1-4-in-translation" title="Source: In Translation">30</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Test what you hear</h2></div><div class="section-body"><p>The Bereans are praised for checking a sermon against Scripture every day <sup class="cite"><a href="#source-dialog" data-cite="2010-12-10-acts-17-11-to-be-berean" title="Source: To Be Berean">31</a></sup>. Paul charges Timothy to preach the word and to stay ready in season and out of season <sup class="cite"><a href="#source-dialog" data-cite="2011-10-14-2-timothy-4-1-2-content-and-context" title="Source: Content and Context">32</a></sup>. Scripture is useful for teaching, correction and training, and the truth of it can overturn a settled position <sup class="cite"><a href="#source-dialog" data-cite="2018-02-27-2-timothy-3-16-erasing-the-bible" title="Source: Erasing the Bible">33</a></sup>. Any message that twists the gospel is to be refused, even from an angel <sup class="cite"><a href="#source-dialog" data-cite="2012-06-23-deuteronomy-12-32-the-truth-from-the-inside" title="Source: The Truth from the Inside">34</a></sup>.</p><p>Translations carry the theology of their makers. One word, even, in Galatians 6:16 can decide whether the church has replaced Israel <sup class="cite"><a href="#source-dialog" data-cite="2008-07-04-galatians-6-16-subliminal-theology" title="Source: Subliminal Theology">35</a></sup>. A reader who wants truth must look at the choices behind the text <sup class="cite"><a href="#source-dialog" data-cite="2008-07-04-galatians-6-16-subliminal-theology" title="Source: Subliminal Theology">35</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>Truth and the heart</h2></div><div class="section-body"><p>Truth is walked, not only argued. John says his greatest joy is to hear that his children walk in the truth, and the Greek verb means to walk about <sup class="cite"><a href="#source-dialog" data-cite="2012-10-26-the-road-less-traveled" title="Source: The Road Less Traveled">36</a></sup>. Knowing God is the one ground for boasting, according to Jeremiah <sup class="cite"><a href="#source-dialog" data-cite="2015-01-23-james-1-27-jeremiah-9-24-true-religion-1-2" title="Source: True Religion (1)">37</a></sup>. The psalmist asks God to remove the false way, and he admits that correction hurts <sup class="cite"><a href="#source-dialog" data-cite="2019-05-29-psalm-119-29-no-thank-you" title="Source: No Thank You">38</a></sup>. The old teachers said that giving thought to the way we live is the path to life <sup class="cite"><a href="#source-dialog" data-cite="2015-06-07-feeling-true" title="Source: Feeling True">39</a></sup>.</p><p>Jesus warns that many who call him Lord will be turned away, which is a terrifying truth for anyone who trusts in results <sup class="cite"><a href="#source-dialog" data-cite="2007-02-21-matthew-7-21-terrifying-truth" title="Source: Terrifying Truth">40</a></sup>. A true believer is known by action, not by the label <sup class="cite"><a href="#source-dialog" data-cite="2013-08-29-acts-3-13-true-believer-1" title="Source: True Believer (1)">41</a></sup>. Light and darkness describe two ways of life, and the call is to walk as children of light <sup class="cite"><a href="#source-dialog" data-cite="2003-02-14-ephesians-5-8-darkness" title="Source: Darkness">42</a></sup>. David finds a new view in a cave, where the light has come and the dark cannot win <sup class="cite"><a href="#source-dialog" data-cite="2013-07-21-psalm-57-10-change-of-perspective" title="Source: Change of Perspective">43</a></sup>. Eve&#x27;s choice shows how beauty and desire can dress up a lie <sup class="cite"><a href="#source-dialog" data-cite="2009-06-05-genesis-3-6-the-good-the-true-and-the-beautiful" title="Source: The Good, The True and the Beautiful">44</a></sup>. A faith that insists on certainty has missed the point; the Helper is given to people who can live with mystery <sup class="cite"><a href="#source-dialog" data-cite="2019-07-10-john-14-16-the-uncomfortable-man-of-faith" title="Source: The Uncomfortable Man of Faith">45</a></sup>. The next step is to name one belief you have not tested, and test it this week.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>

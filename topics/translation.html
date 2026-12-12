@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Translation</title>
+<meta name="description" content="Every translation makes choices, and some of those choices carry a doctrine. The articles show words that hide the Jewish setting, lines added by later hands and lines that drop out. They also show what Hebrew carries that English leaves behind, from shema to the small particle vav. The last part gi">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f5f1;--bg-soft:#efede6;--surface:#ffffff;--ink:#1b1a17;--ink-soft:#3c3a34;
+  --muted:#6d6a62;--line:#e3dfd4;--accent:#9a5b1f;--accent-ink:#7d4712;--accent-soft:#f6e7d5;
+  --radius:18px;--max:920px;
+  --shadow:0 1px 2px rgba(27,26,23,.05),0 14px 34px -14px rgba(27,26,23,.2);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12120f;--bg-soft:#1a1a15;--surface:#1c1c17;--ink:#ece8df;--ink-soft:#d8d3c8;
+    --muted:#a29c90;--line:#2d2d25;--accent:#e0ad74;--accent-ink:#f0c69b;--accent-soft:#2b2419;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 42px -18px rgba(0,0,0,.7);
+  }
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.7}
+a{color:var(--accent-ink)}
+button{font-family:inherit}
+@media (prefers-color-scheme:dark){a{color:#40ff00}}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,4vw,40px);background:var(--bg);border-bottom:1px solid var(--line);font-size:13px}
+.brand{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.topbar-topic{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,40px) 96px}
+.hero{margin:0 0 56px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+h1{margin:0;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+.lead{margin:30px 0 0;padding:24px 26px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);font-size:19px;line-height:1.6;color:var(--ink-soft)}
+.section{margin:0 0 46px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin:0 0 12px}
+.num{font-size:12px;font-weight:700;line-height:1;padding:4px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+h2{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.25;letter-spacing:-.01em}
+.section-body{font-size:18.5px;line-height:1.75;color:var(--ink-soft)}
+.section-body p{margin:0 0 18px}
+.points{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:10px}
+.points li{position:relative;padding-left:26px}
+.points li::before{content:"";position:absolute;left:6px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pullquote{margin:26px 0;padding:20px 24px;background:var(--bg-soft);border-left:2px solid var(--accent);border-radius:14px}
+.pullquote blockquote{margin:0;font-size:19px;font-style:italic;line-height:1.55;color:var(--ink)}
+.pullquote figcaption{margin-top:12px;font-size:13px;color:var(--muted);font-style:normal}
+.cite{font-size:.62em;line-height:0;vertical-align:super}
+.cite a{display:inline-block;margin-left:2px;padding:2px 5px;border-radius:5px;background:var(--accent-soft);color:var(--accent-ink);font-weight:600;line-height:1.2;text-decoration:none;font-variant-numeric:tabular-nums;transition:background .15s,color .15s}
+.refnum{font-size:.72em;color:var(--muted);font-variant-numeric:tabular-nums}
+.cite a:hover,.cite a:focus-visible{background:var(--accent);color:var(--surface);outline:none}
+.cite a:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+@media (prefers-color-scheme:dark){.cite a{color:#40ff00}.cite a:hover,.cite a:focus-visible{background:#40ff00;color:#12120f}}
+dialog{border:0;padding:0;background:transparent;color:var(--ink);width:min(760px,94vw);max-width:min(760px,94vw)}
+dialog::backdrop{background:rgba(12,12,10,.55);backdrop-filter:blur(4px)}
+.dlg{display:flex;flex-direction:column;max-height:88vh;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.dlg-head{position:relative;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dlg-kicker{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink)}
+.dlg-head h2{margin:0 40px 10px 0;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.dlg-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.chip{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);font-size:12px;color:var(--ink-soft)}
+.dlg-close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--bg-soft);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.dlg-close:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.dlg-body{padding:22px 28px 30px;overflow-y:auto;font-size:16px;line-height:1.65}
+.dlg-body h3{margin:24px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dlg-body p{margin:0 0 12px}
+.verse{margin:0 0 20px;padding:18px 20px;background:var(--accent-soft);border-radius:14px;font-size:18px;line-height:1.55;color:var(--ink)}
+.verse .ref{display:block;margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.dlg-body .body-text{font-size:17px;color:var(--ink-soft)}
+@media (max-width:640px){
+  .topbar{padding:10px 16px}
+  .brand{display:none}
+  .lead{padding:18px;font-size:17px}
+  .section-body{font-size:17.5px}
+  .dlg{max-height:92vh;border-radius:16px}
+  .dlg-head{padding:20px 18px 14px}
+  .dlg-body{padding:18px 18px 24px}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff;color:#000}
+  .lead,.pullquote{box-shadow:none;border-color:#999}
+  .cite a{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Today's Word Study</span>
+  <span class="topbar-topic">Translation</span>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Topic study</p>
+    <h1>Translation</h1>
+    <p class="lead">Every translation makes choices, and some of those choices carry a doctrine. The articles show words that hide the Jewish setting, lines added by later hands and lines that drop out. They also show what Hebrew carries that English leaves behind, from shema to the small particle vav. The last part gives a simple method: compare versions, follow the key word and read the verse in its own world.</p>
+  </header>
+  <article>
+<section class="section" id="s1"><div class="section-head"><span class="num">1</span><h2>Every version makes a choice</h2></div><div class="section-body"><p>Luke 17:21 is printed as the kingdom of God within you in older Bibles and in your midst in newer ones. The change follows a shift that began when Luther rendered Hebrews 11:1 with a word for assurance rather than evidence <sup class="cite"><a href="#source-dialog" data-cite="2006-04-07-luke-17-21-prepositional-theology" title="Source: Prepositional Theology">1</a></sup>. A version is never neutral. The study of Luke 2:49 notes that the words necessary will appear nowhere in the English verse, yet they shape how the sentence is heard <sup class="cite"><a href="#source-dialog" data-cite="2004-06-23-luke-2-49-necessary-will-had" title="Source: Necessary will (had)">2</a></sup>. Micah 6:9 shows a great deal of translator liberty <sup class="cite"><a href="#source-dialog" data-cite="2015-04-01-micah-6-9-whos-the-audience" title="Source: Who’s the Audience?">3</a></sup>, and the heading of Psalm 60, shushan eduth, is a musical term that nobody can define with certainty <sup class="cite"><a href="#source-dialog" data-cite="2015-08-23-psalm-60-1-2-hebrew-text-overture" title="Source: Overture">4</a></sup>.</p></div></section>
+<section class="section" id="s2"><div class="section-head"><span class="num">2</span><h2>Words that hide the setting</h2></div><div class="section-body"><p>One repeated loss is the Jewish setting of the text. Acts 7:38 speaks of the congregation in the wilderness, and ekklesia becomes church, which feeds the idea that God replaced Israel with a new body <sup class="cite"><a href="#source-dialog" data-cite="2009-01-11-acts-7-38-justification-theology" title="Source: Justification Theology">5</a></sup>. The word for place in Genesis 1:9, maqom, can name a gathering, yet translators avoid synagogue by giving ekklesia a special sense <sup class="cite"><a href="#source-dialog" data-cite="2012-06-13-genesis-1-9-the-first-synagogue-2" title="Source: The First Synagogue">6</a></sup>. Acts 21:40 says Paul spoke in the Hebrew dialect while the notes say Aramaic, and that small bias builds a gap between Jewish faith and Christianity <sup class="cite"><a href="#source-dialog" data-cite="2009-04-26-acts-21-40-assumptive-theology" title="Source: Assumptive Theology">7</a></sup>. A loose paraphrase can remove Israel from the text altogether <sup class="cite"><a href="#source-dialog" data-cite="2009-01-11-acts-7-38-justification-theology" title="Source: Justification Theology">5</a></sup>.</p></div></section>
+<section class="section" id="s3"><div class="section-head"><span class="num">3</span><h2>What the old versions carry</h2></div><div class="section-body"><p>The King James Version shaped English faith for four centuries, and some of its readings are additions. The sentence about the Father, the Word and the Holy Spirit in 1 John 5:7 entered the text through Priscillian, a Spanish monk <sup class="cite"><a href="#source-dialog" data-cite="2011-05-06-1-john-5-7-a-history-lesson" title="Source: A History Lesson">8</a></sup>. In 1 Timothy 3:16 the KJV reads God where older manuscripts read who, and that one letter carried a doctrine <sup class="cite"><a href="#source-dialog" data-cite="2015-05-02-1-timothy-3-16-gloss-olalia-2" title="Source: Gloss-olalia">9</a></sup>. Matthew quotes Isaiah 6:9-10 in the Greek of the Septuagint rather than the Hebrew, which tells us which text he used <sup class="cite"><a href="#source-dialog" data-cite="2011-03-02-isaiah-6-9-10-changing-isaiah" title="Source: Changing Isaiah">10</a></sup>.</p></div></section>
+<section class="section" id="s4"><div class="section-head"><span class="num">4</span><h2>Lines that drop or grow</h2></div><div class="section-body"><p>Psalm 145 is an acrostic, and the stanza for nun is missing from the Hebrew, so the psalm has twenty-one verses instead of twenty-two <sup class="cite"><a href="#source-dialog" data-cite="2022-10-28-psalm-145-13-missing-faithful-words" title="Source: Missing “Faithful Words”">11</a></sup>. The Masoretic text of 1 Kings 12:28 includes the one in Bethel, a phrase the NASB leaves out <sup class="cite"><a href="#source-dialog" data-cite="2021-11-30-1-kings-12-28-30-whats-missing" title="Source: What’s Missing?">12</a></sup>. Other verses gain a word. Leviticus 19:18 never says hate your enemy, yet the saying was in the air and Jesus rejects it <sup class="cite"><a href="#source-dialog" data-cite="2010-04-19-leviticus-19-18-textual-emendation" title="Source: Textual Emendation">13</a></sup>. A definite article turns an acceptable time into the acceptable time <sup class="cite"><a href="#source-dialog" data-cite="2008-07-14-corinthians-6-2-theological-substitutions" title="Source: Theological Substitutions">14</a></sup>, and doubt enters Deuteronomy 28:66 where the Hebrew says a life hangs anxious <sup class="cite"><a href="#source-dialog" data-cite="2012-10-19-deuteronomy-28-66-life-in-the-noose" title="Source: Life in the Noose">15</a></sup>.</p></div></section>
+<section class="section" id="s5"><div class="section-head"><span class="num">5</span><h2>Hebrew under the Greek</h2></div><div class="section-body"><p>Paul writes Greek and thinks Hebrew. Romans 8:28 promises good, and the word behind it is yatav, the Hebrew sense of what is pleasant and fitting <sup class="cite"><a href="#source-dialog" data-cite="2008-03-06-romans-8-28-the-end-in-mind-new-testament-version" title="Source: The End in Mind (New Testament Version)">16</a></sup>. Psalm 13:6 is often printed as salvation, while the Hebrew means rescue from danger <sup class="cite"><a href="#source-dialog" data-cite="2008-09-29-psalm-13-6-the-name" title="Source: The Name">17</a></sup>. Hebrew also packs two ideas into one word, since shema means to hear and to obey <sup class="cite"><a href="#source-dialog" data-cite="2015-04-11-psalm-56-3-hebrew-umbrellas" title="Source: Hebrew Umbrellas">18</a></sup>.</p><p>Small particles carry weight. The formula amar with lemor adds saying, and that turn never reaches English <sup class="cite"><a href="#source-dialog" data-cite="2015-02-16-matthew-5-2-untranslated-yeshua" title="Source: Untranslated Yeshua">19</a></sup>. Anochi, the I of Isaiah 43:11, carries the weight of the divine speaker <sup class="cite"><a href="#source-dialog" data-cite="2015-02-21-isaiah-43-11-lost-in-translation" title="Source: Lost in Translation">20</a></sup>. The qol at Sinai is a voice and also thunder <sup class="cite"><a href="#source-dialog" data-cite="2015-02-27-exodus-19-19-zeus-or-yhvh" title="Source: Zeus or YHVH?">21</a></sup> <sup class="cite"><a href="#source-dialog" data-cite="2015-10-29-1-kings-19-12-talk-about-not-talking" title="Source: Talk about Not Talking">22</a></sup>. The righteous deeds of Psalm 103:6 are concrete acts for the oppressed, not a mood <sup class="cite"><a href="#source-dialog" data-cite="2015-07-31-psalm-103-6-loosely-translated" title="Source: Loosely Translated">23</a></sup>. One vav changes the prayer of Psalm 51:15 <sup class="cite"><a href="#source-dialog" data-cite="2015-09-29-psalm-51-15-just-a-small-change" title="Source: Just a Small Change">24</a></sup>, Rachel&#x27;s wrestling gains a divine sense that English hides <sup class="cite"><a href="#source-dialog" data-cite="2015-10-10-genesis-30-8-altered-states" title="Source: Altered States">25</a></sup>, a nes is a military banner <sup class="cite"><a href="#source-dialog" data-cite="2015-08-30-psalm-60-4-nicodemus-and-the-pole" title="Source: Nicodemus and the Pole">26</a></sup>, and the demut of Ezekiel is a likeness rather than a photograph <sup class="cite"><a href="#source-dialog" data-cite="2015-11-10-ezekiel-1-5-what-you-dont-read" title="Source: What You Don’t Read">27</a></sup>.</p></div></section>
+<section class="section" id="s6"><div class="section-head"><span class="num">6</span><h2>Words that decide a doctrine</h2></div><div class="section-body"><p>Galatians 2:16 can read faith in Christ or the faithfulness of Christ, and the two readings give different gospels <sup class="cite"><a href="#source-dialog" data-cite="2013-09-09-galatians-2-16-either-or-2" title="Source: Either Or">28</a></sup>. Colossians 2:15 says God disarmed the rulers and put them to open shame, yet the popular line about forgiveness of sin is not in the sentence <sup class="cite"><a href="#source-dialog" data-cite="2013-05-22-colossians-2-15-a-public-display" title="Source: A Public Display">29</a></sup>. Hebrews 8:13 is used as proof that the Torah is abolished, and the article tests whether the Greek carries that load <sup class="cite"><a href="#source-dialog" data-cite="2022-02-21-hebrews-8-13-an-exegetical-review-of-hebrews-813-2" title="Source: An Exegetical Review of Hebrews 8:13">30</a></sup>. Exodus 1:21 gives the midwives homes rather than families <sup class="cite"><a href="#source-dialog" data-cite="2014-02-15-exodus-1-21-translating-without-reading" title="Source: Translating without Reading">31</a></sup>, and episkopos is an overseer rather than a bishop with an office <sup class="cite"><a href="#source-dialog" data-cite="2011-07-02-1-timothy-3-1-the-boss-man" title="Source: The Boss-man?">32</a></sup>. Matthew 22:40 says the whole law hangs on two commands, and holos means all of it <sup class="cite"><a href="#source-dialog" data-cite="2011-11-03-matthew-22-40-melanchthon-lives" title="Source: Melanchthon Lives">33</a></sup>. Psalm 73:10 is damaged enough that translators guess <sup class="cite"><a href="#source-dialog" data-cite="2012-04-05-psalm-73-10-exegetical-guesswork" title="Source: Exegetical Guesswork">34</a></sup>, and hamushim in Joshua 4:12 is glossed as armed when it may mean by fifties <sup class="cite"><a href="#source-dialog" data-cite="2022-04-27-joshua-4-12-a-just-war" title="Source: A Just War">35</a></sup>.</p></div></section>
+<section class="section" id="s7"><div class="section-head"><span class="num">7</span><h2>How to read a translation</h2></div><div class="section-body"><p>Kenneth Bailey compared reading a translation to kissing a bride through a veil <sup class="cite"><a href="#source-dialog" data-cite="2010-11-26-luke-16-19-cultural-translation" title="Source: Cultural Translation">36</a></sup>. His own rendering of the rich man shows what the veil hides: the Greek says he feasted sumptuously, not that he lived gaily <sup class="cite"><a href="#source-dialog" data-cite="2010-11-26-luke-16-19-cultural-translation" title="Source: Cultural Translation">36</a></sup>.</p><figure class="pullquote"><blockquote>Reading the Bible in a translation is like kissing your new bride through a veil.</blockquote><figcaption>&mdash; <a href="#source-dialog" data-cite="2010-11-26-luke-16-19-cultural-translation">Cultural Translation</a> <span class="refnum">[36]</span></figcaption></figure><p>Test a version before you trust it. Set the NIV&#x27;s can be trusted in Proverbs 27:6 beside the literal faithful are the wounds of a friend <sup class="cite"><a href="#source-dialog" data-cite="2022-06-13-proverbs-27-6-the-best-wounds" title="Source: The Best Wounds">37</a></sup>, and notice where a modern text softens a scene, as in Genesis 38:16 <sup class="cite"><a href="#source-dialog" data-cite="2022-07-19-genesis-38-16a-a-moral-blow" title="Source: A Moral Blow">38</a></sup>. Follow a name, since Onesimus means useful and Paul plays on it <sup class="cite"><a href="#source-dialog" data-cite="2022-01-30-philemon-1-20-lost-in-translation-2" title="Source: Lost in Translation">39</a></sup>. Check the verb: paqad in Job 10:12 is care that keeps watch <sup class="cite"><a href="#source-dialog" data-cite="2023-01-30-job-10-12-gift-of-the-giver-3" title="Source: Gift of the Giver (3)">40</a></sup>, ad in Isaiah 45:17 reaches to eternity <sup class="cite"><a href="#source-dialog" data-cite="2023-03-14-isaiah-45-17-diy" title="Source: DIY">41</a></sup>, and aharit in Exodus 33:23 means what lies behind as well as what comes next <sup class="cite"><a href="#source-dialog" data-cite="2023-07-27-exodus-33-23-dont-wait-for-it" title="Source: Don’t Wait for It">42</a></sup>. Read Genesis 1:3 as a voice that creates rather than a wish <sup class="cite"><a href="#source-dialog" data-cite="2021-09-07-genesis-1-3-silent-running" title="Source: Silent Running">43</a></sup>, and Psalm 42:11 as an argument with the self <sup class="cite"><a href="#source-dialog" data-cite="2021-10-04-psalm-42-11-self-help-talk" title="Source: Self-Help Talk">44</a></sup>. Welcome in Luke 10:42 is stronger than a greeting <sup class="cite"><a href="#source-dialog" data-cite="2021-07-28-luke-10-42-im-not-appreciated-2" title="Source: I’m Not Appreciated">45</a></sup>, a name in 2 Samuel 12:24 can belong to the mother <sup class="cite"><a href="#source-dialog" data-cite="2021-04-07-2-samuel-12-24-the-name-game" title="Source: The Name Game">46</a></sup>, and fashion in Isaiah 3:16 is about pride <sup class="cite"><a href="#source-dialog" data-cite="2023-09-19-isaiah-3-16-17-fashion-ista" title="Source: Fashion-ista">47</a></sup>. The Psalms are tehillim, praises, and the Greek title hides that <sup class="cite"><a href="#source-dialog" data-cite="2007-01-13-psalm-145-1-what-the-title-says" title="Source: What The Title Says">48</a></sup>. Greatness in Jeremiah 33:3 is measured on God&#x27;s scale <sup class="cite"><a href="#source-dialog" data-cite="2005-06-14-jeremiah-33-3-great" title="Source: God’s Version of Bigger and Better">49</a></sup>, the trees of Genesis 2:9 carry chamad, desire <sup class="cite"><a href="#source-dialog" data-cite="2009-11-15-genesis-2-9-desperado" title="Source: Desperado">50</a></sup>, and the name in Revelation 13:8 depends on where a phrase attaches <sup class="cite"><a href="#source-dialog" data-cite="2013-01-07-revelation-13-8-naming-the-beast" title="Source: Naming the Beast">51</a></sup>.</p></div></section>
+  </article>
+</main>
+<dialog id="source-dialog" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <header class="dlg-head">
+      <p class="dlg-kicker">Source article</p>
+      <h2 id="dlg-title">Article</h2>
+      <p class="dlg-meta" id="dlg-meta"></p>
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+    </header>
+    <div class="dlg-body" id="dlg-body"></div>
+  </div>
+</dialog>
+<script>(function(){
+  var dialog=document.getElementById('source-dialog');
+  if(!dialog) return;
+  var titleEl=document.getElementById('dlg-title');
+  var metaEl=document.getElementById('dlg-meta');
+  var bodyEl=document.getElementById('dlg-body');
+  var closeBtn=dialog.querySelector('.dlg-close');
+  var sources={};
+  var asked=false;
+  var askedTimer=0;
+  var pending=null;
+
+  function esc(value){
+    return String(value==null?'':value).replace(/[&<>"']/g,function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function chip(text){return '<span class="chip">'+esc(text)+'</span>';}
+
+  function showDialog(){
+    if(typeof dialog.showModal==='function'){dialog.showModal();}
+    else{dialog.setAttribute('open','');}
+  }
+
+  function renderSource(article,id){
+    titleEl.textContent=article.title||id;
+    var meta=[];
+    if(article.published_date) meta.push(article.published_date);
+    if(article.bible_passage) meta.push(article.bible_passage);
+    if(article.author) meta.push(article.author);
+    metaEl.innerHTML=meta.map(chip).join('');
+
+    var out='';
+    if(article.bible_verse){
+      out+='<blockquote class="verse">'+esc(article.bible_verse);
+      if(article.bible_passage){out+='<span class="ref">'+esc(article.bible_passage)+'</span>';}
+      out+='</blockquote>';
+    }
+    if(article.summary){out+='<h3>Summary</h3><p>'+esc(article.summary)+'</p>';}
+    if(article.keywords&&article.keywords.length){
+      out+='<h3>Keywords</h3><div class="chips">'+article.keywords.map(chip).join('')+'</div>';
+    }
+    var topics=[];
+    if(article.main_topic) topics.push('<span class="chip"><strong>Main:</strong> '+esc(article.main_topic)+'</span>');
+    (article.sub_topics||[]).forEach(function(topic){topics.push(chip(topic));});
+    if(topics.length){out+='<h3>Topics</h3><div class="chips">'+topics.join('')+'</div>';}
+    if(article.content){
+      var paras=String(article.content).split(/\n{2,}/).filter(Boolean).map(function(para){
+        return '<p>'+esc(para)+'</p>';
+      }).join('');
+      out+='<h3>Article</h3><div class="body-text">'+paras+'</div>';
+    }
+    bodyEl.innerHTML=out;
+    bodyEl.scrollTop=0;
+    showDialog();
+  }
+
+  // Every file in sources/ calls this with its own article:
+  //   cSourceAdd("2003-01-02-...", {...});
+  window.cSourceAdd=function(id,article){
+    sources[id]=article;
+    if(pending===id){
+      pending=null;
+      renderSource(article,id);
+    }
+  };
+
+  function loadSource(id){
+    if(sources[id]){
+      renderSource(sources[id],id);
+      return;
+    }
+    pending=id;
+    titleEl.textContent='Source article';
+    metaEl.innerHTML='';
+    bodyEl.innerHTML='<p class="dlg-load">Loading the source article&hellip;</p>';
+    showDialog();
+    var script=document.createElement('script');
+    script.src='sources/'+id+'.js';
+    script.onerror=function(){
+      bodyEl.innerHTML='<p class="dlg-load">The source file did not load. It must sit in the folder '
+        +'<code>sources/</code> next to this page, as <code>'+esc(id)+'.js</code>.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
+  // Inside the reader the source goes to the right panel. Send it there and
+  // show the dialog only when the reader does not answer.
+  function vAskApp(id,title){
+    var cParent=window.parent;
+    if(!cParent||cParent===window) return false;
+    try{ cParent.postMessage('vSource:'+id+'|'+title,'*'); }
+    catch(e){ return false; }
+    asked=true;
+    clearTimeout(askedTimer);
+    askedTimer=setTimeout(function(){ if(asked){ asked=false; loadSource(id); } },800);
+    return true;
+  }
+  window.addEventListener('message',function(event){
+    if(event.data==='vSourceOk'){ asked=false; clearTimeout(askedTimer); }
+  });
+  function vOpenCite(link){
+    var id=link.getAttribute('data-cite');
+    var title=link.getAttribute('title')||'';
+    if(asked) return;
+    if(vAskApp(id,title)) return;
+    loadSource(id);
+  }
+
+  function closeDialog(){
+    if(typeof dialog.close==='function'){dialog.close();}
+    else{dialog.removeAttribute('open');}
+  }
+
+  document.addEventListener('click',function(event){
+    var link=event.target.closest('[data-cite]');
+    if(link){
+      event.preventDefault();
+      vOpenCite(link);
+    }
+  });
+  closeBtn.addEventListener('click',closeDialog);
+  dialog.addEventListener('click',function(event){
+    if(event.target===dialog) closeDialog();
+  });
+})();
+</script>
+</body>
+</html>
