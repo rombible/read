@@ -8,7 +8,7 @@
 :root{color-scheme:dark;--bg:#15150f;--surface:#1e1e17;--ink:#ece8df;--ink-soft:#d5d0c4;--muted:#a29c90;--line:#33332a;--accent:#e0ad74;--accent-soft:#2b2419}
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
-body{padding:18px 20px 40px;font-family:Verdana,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.4}
+body{padding:18px 20px 40px;font-family:Verdana,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.4;overflow-wrap:break-word}
 .kicker{margin:0 0 6px;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
 h1{margin:0 0 10px;font-size:21px;line-height:1.25;letter-spacing:-.01em}
 .meta{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
@@ -29,6 +29,7 @@ code{font-size:.92em;color:var(--accent)}
 (function(){
   var view=document.getElementById('view');
   var wanted=readId();
+  var shownId='';
 
   // The id can stand after "?" or after "#". The reader app cannot load a
   // page that has "?id=", so the app uses the "#" form.
@@ -83,23 +84,30 @@ code{font-size:.92em;color:var(--accent)}
       out+='<h2>Article</h2><div class="body-text">'+paras+'</div>';
     }
     view.innerHTML=out;
+    shownId=id;
     window.scrollTo(0,0);
   }
 
+  function loadArticle(sId){
+    wanted=sId;
+    view.innerHTML='<p class="msg">Loading the source article&hellip;</p>';
+    var script=document.createElement('script');
+    script.src='sources/'+sId+'.js';
+    script.onerror=function(){
+      view.innerHTML='<p class="msg">The file <code>sources/'+esc(sId)+'.js</code> did not load.</p>';
+    };
+    document.body.appendChild(script);
+  }
+
   function show(){
-    wanted=readId();
-    if(!wanted){
+    var sId=readId();
+    if(!sId){
       view.innerHTML='<p class="msg">No source was chosen. Open this page as '
         +'<code>source.html#ARTICLE_ID</code>.</p>';
       return;
     }
-    view.innerHTML='<p class="msg">Loading the source article&hellip;</p>';
-    var script=document.createElement('script');
-    script.src='sources/'+wanted+'.js';
-    script.onerror=function(){
-      view.innerHTML='<p class="msg">The file <code>sources/'+esc(wanted)+'.js</code> did not load.</p>';
-    };
-    document.body.appendChild(script);
+    if(sId===shownId) return;
+    loadArticle(sId);
   }
 
   // Each file in sources/ calls this with its own article:
@@ -111,6 +119,17 @@ code{font-size:.92em;color:var(--accent)}
   // The reader app loads this page without an id and puts the id after "#"
   // when the page has loaded, so show the article on every change.
   window.addEventListener('hashchange', show);
+
+  // A page opened from disk (file://) cannot take a hash from the app, so the
+  // app sends the id with postMessage too: "source:ARTICLE_ID".
+  window.addEventListener('message', function(event){
+    var data=event.data;
+    if(typeof data!=='string' || data.indexOf('source:')!==0) return;
+    var sId=data.substring(7);
+    if(!sId || sId===shownId) return;
+    loadArticle(sId);
+  });
+
   show();
 })();
 </script>
