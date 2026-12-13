@@ -745,7 +745,8 @@ function vChangeBookChapter(iInBookIndex, iInChapterIndex, bOpen)
 	
 	//todo link to load
 	var cDlgText = document.getElementById("bookChapterWest");
-	var sText = "<div style='padding:6px;'><font face='verdana' size=2 >", sItem;
+	/* White text and light green links, also for the book and chapter lists. */
+	var sText = "<div style='padding:6px;color:#ffffff;'><font face='verdana' size=2 >", sItem;
 	for(i = 0; i < saBookName.length; i++)
 	{
 		sEachBook = saBookName[i]
@@ -772,14 +773,14 @@ function vChangeBookChapter(iInBookIndex, iInChapterIndex, bOpen)
 		//if(saBold.indexOf(sEachBook) != -1)
 		//	sItem = "<b>" + sItem + "</b>";
 			
-		sText += "<a href='javascript:vChangeBookChapter(" + i + ", iTmpChapterIndex, false);'>" + sItem + "</a>&nbsp;";
+		sText += "<a style='color:#40ff00;' href='javascript:vChangeBookChapter(" + i + ", iTmpChapterIndex, false);'>" + sItem + "</a>&nbsp;";
 		
 	}
 	sText += "</font></div>";
 	cDlgText.innerHTML = sText;
 
 	var cChapterText = document.getElementById("bookChapterCenter");
-	var sText = "<div style='padding:6px;'><font face='verdana' size=2 >";
+	var sText = "<div style='padding:6px;color:#ffffff;'><font face='verdana' size=2 >";
 	
 	//iaChapter[iBookIndex] = 150
 	for(i = 0; i < iaChapter[iInBookIndex]; i++)
@@ -794,7 +795,7 @@ function vChangeBookChapter(iInBookIndex, iInChapterIndex, bOpen)
 		else
 			sItem = sEachBook + " ";
 			
-				sText += "<a href='javascript:vChangeBookChapter(iTmpBookIndex, " + i + ", true);'>" + sItem + "</a>&nbsp;";			
+				sText += "<a style='color:#40ff00;' href='javascript:vChangeBookChapter(iTmpBookIndex, " + i + ", true);'>" + sItem + "</a>&nbsp;";			
 		
 	}
 	
@@ -4174,6 +4175,7 @@ function vTopicsLoad(vCallback)
 function vShowTopics()
 {
 	vTopicsStyles();
+	vTopicsStyle();
 	sPickTab = vPickTabLast();
 	vTopicsLoad(vTopicsBuild);
 }
@@ -4454,7 +4456,7 @@ function vVerseOpen(sId)
 		cWestInnerLayout.getRegion('south').hide();
 	}
 	sMode = '';
-	cFrame.src = sUrl;
+	vFrameLoad(cFrame, sUrl);
 	sOldCenterFileName = cFrame.src;
 	bShowBible = false;
 	if(cCenterPanel)
@@ -4600,24 +4602,57 @@ function vTopicsOpen(sSlug)
    view back in the middle panel. */
 var oTopicsCenter = null;
 var cTopicsButton = null;
+var bTopicsOn = false;
+
+/* The Ext theme shows too little on a phone, so the button gets a light green
+   frame and a darker face while browsing is on. */
+function vTopicsStyle()
+{
+	if(document.getElementById('topics-on-style'))
+		return;
+	var cStyle = document.createElement('style');
+	cStyle.id = 'topics-on-style';
+	cStyle.textContent = '#topics.v-topics-on{border-radius:3px;box-shadow:inset 0 0 0 2px #40ff00;}'
+		+ '#topics.v-topics-on .x-btn-center{background-color:#33421f;}';
+	document.head.appendChild(cStyle);
+}
+
+/* Remove one class from an element without touching the other classes. */
+function vNoClass(cEl, sName)
+{
+	var sAll = ' ' + (cEl.className || '') + ' ';
+	while(sAll.indexOf(' ' + sName + ' ') >= 0)
+		sAll = sAll.replace(' ' + sName + ' ', ' ');
+	cEl.className = sAll.replace(/^\s+|\s+$/g, '');
+}
 
 function vTopicsBtn(bOn)
 {
+	bTopicsOn = !!bOn;
+	vTopicsStyle();
 	try
 	{
+		var cEl = document.getElementById('topics');
+		if(cEl)
+		{
+			if(bTopicsOn)
+			{
+				if((' ' + cEl.className + ' ').indexOf(' v-topics-on ') < 0)
+					cEl.className += ' v-topics-on';
+			}
+			else
+			{
+				/* A touch screen keeps the hover style, so clear it too. */
+				vNoClass(cEl, 'v-topics-on');
+				vNoClass(cEl, 'x-btn-pressed');
+				vNoClass(cEl, 'x-btn-over');
+			}
+		}
 		var cButton = cTopicsButton;
 		if(!cButton && typeof Ext !== 'undefined' && Ext.getCmp)
 			cButton = Ext.getCmp('topics');
-		if(!cButton)
-			return;
-		if(typeof cButton.toggle === 'function')
-			cButton.toggle(!!bOn, true);
-		else
-		{
-			cButton.pressed = !!bOn;
-			if(cButton.el)
-				cButton.el.toggleClass('x-btn-pressed', !!bOn);
-		}
+		if(cButton && typeof cButton.toggle === 'function')
+			cButton.toggle(!!bOn);
 	}
 	catch (e) {}
 }
@@ -4647,7 +4682,7 @@ function vCenterRestore()
 		return;
 	var cFrame = document.getElementById('mainCenter');
 	if(cFrame && oSaved.src && cFrame.src !== oSaved.src)
-		cFrame.src = oSaved.src;
+		vFrameLoad(cFrame, oSaved.src);
 	sOldCenterFileName = oSaved.old || '';
 	sMode = oSaved.mode || '';
 	bShowBible = !!oSaved.bible;
@@ -4995,6 +5030,54 @@ if (window.addEventListener)
 /* ---------- Source article in the right panel ---------- */
 var bSourceTabShown = false;
 
+/* The reader app on a phone cannot open a page that has "?" or "#" in its
+   address. So the page loads without them, and the part after "#" goes in
+   when the page has loaded. */
+function vAbsUrl(sUrl)
+{
+	var cLink = document.createElement('a');
+	cLink.href = sUrl;
+	return cLink.href;
+}
+
+function vFrameHash(cFrame, sHash)
+{
+	try
+	{
+		if(cFrame.contentWindow.location.hash !== '#' + sHash)
+			cFrame.contentWindow.location.hash = sHash;
+	}
+	catch (e) {}
+}
+
+function vFrameLoad(cFrame, sUrl)
+{
+	if(!cFrame || !sUrl)
+		return;
+	var iHash = sUrl.indexOf('#');
+	var sBase = (iHash === -1) ? sUrl : sUrl.substring(0, iHash);
+	var sHash = (iHash === -1) ? '' : sUrl.substring(iHash + 1);
+	var sNow = '';
+	try { sNow = String(cFrame.src || '').split('#')[0]; } catch (e) {}
+	if(sNow && sNow === vAbsUrl(sBase))
+	{
+		if(sHash)
+			vFrameHash(cFrame, sHash);
+		return;
+	}
+	if(sHash)
+	{
+		var cOnce = function()
+		{
+			cFrame.removeEventListener('load', cOnce);
+			vFrameHash(cFrame, sHash);
+			setTimeout(function(){ vFrameHash(cFrame, sHash); }, 300);
+		};
+		cFrame.addEventListener('load', cOnce);
+	}
+	cFrame.src = sBase;
+}
+
 function vFindTab(cTabs, sId)
 {
 	for (var i = 0; i < cTabs.getCount(); i++)
@@ -5030,7 +5113,7 @@ function vShowSource(sId, sTitle)
 	bSourceTabShown = true;
 	try { cMainLayout.getRegion('east').expand(); } catch (e) {}
 	try { cTabs.unhideTab('mainSourceEastCenter'); } catch (e) {}
-	cFrame.src = sUrl;
+	vFrameLoad(cFrame, sUrl);
 	var cTab = vFindTab(cTabs, 'mainSourceEastCenter');
 	if (cTab)
 	{
