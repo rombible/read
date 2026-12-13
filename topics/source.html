@@ -8,14 +8,14 @@
 :root{color-scheme:dark;--bg:#15150f;--surface:#1e1e17;--ink:#ece8df;--ink-soft:#d5d0c4;--muted:#a29c90;--line:#33332a;--accent:#e0ad74;--accent-soft:#2b2419}
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
-body{padding:18px 20px 40px;font-family:Verdana,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.62}
+body{padding:18px 20px 40px;font-family:Verdana,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.4}
 .kicker{margin:0 0 6px;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
 h1{margin:0 0 10px;font-size:21px;line-height:1.25;letter-spacing:-.01em}
 .meta{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
 .chip{display:inline-block;padding:2px 8px;border:1px solid var(--line);border-radius:999px;background:#232319;font-size:11px;color:var(--ink-soft)}
 h2{margin:20px 0 6px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 p{margin:0 0 10px}
-.verse{margin:0 0 16px;padding:12px 14px;background:var(--accent-soft);border-radius:10px;font-size:17px;line-height:1.5;color:var(--ink)}
+.verse{margin:0 0 16px;padding:12px 14px;background:var(--accent-soft);border-radius:10px;font-size:17px;line-height:1.4;color:var(--ink)}
 .verse .ref{display:block;margin-top:8px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
 .chips{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}
 .body-text{font-size:16px;color:var(--ink-soft)}
@@ -30,7 +30,16 @@ code{font-size:.92em;color:var(--accent)}
   var view=document.getElementById('view');
   var wanted=readId();
 
+  // The id can stand after "?" or after "#". The reader app cannot load a
+  // page that has "?id=", so the app uses the "#" form.
   function readId(){
+    var hash=String(location.hash||'').replace(/^#/,'');
+    if(hash.indexOf('id=')===0) hash=hash.substring(3);
+    hash=hash.split('&')[0];
+    if(hash){
+      try{ return decodeURIComponent(hash.replace(/\+/g,' ')); }
+      catch(e){ return hash; }
+    }
     var found=/[?&]id=([^&]*)/.exec(location.search||'');
     if(!found) return '';
     try{ return decodeURIComponent(found[1].replace(/\+/g,' ')); }
@@ -79,7 +88,7 @@ code{font-size:.92em;color:var(--accent)}
 
   if(!wanted){
     view.innerHTML='<p class="msg">No source was chosen. Open this page as '
-      +'<code>source.html?id=ARTICLE_ID</code>.</p>';
+      +'<code>source.html#ARTICLE_ID</code>.</p>';
     return;
   }
 
