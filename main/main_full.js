@@ -1462,12 +1462,19 @@ cMainToolBar.add({
         
 cMainToolBar.add(
     {
-      handler: function(){ vShowTopics(); },
       id: 'topics',
       icon: sImagePath + 'hash.png',
       cls: 'x-btn-text-icon save',
       //text: '<b>Topics</b>',
-      tooltip: 'Browse the <b>Topics</b>'
+      enableToggle: true,
+      pressed: false,
+      tooltip: 'Browse the <b>Topics</b>',
+      toggleHandler: function(cButton, bPressed)
+      {
+        if(cButton && cButton.el)
+          cTopicsButton = cButton;
+        vTopicsToggle(bPressed);
+      }
     },
     '-');
         
@@ -4038,13 +4045,50 @@ eventer(messageEvent,function(event)
 
 
 
-/* ---------- Topics popup: button in the toolbar, list with a filter ---------- */
+/* ---------- Topic and verse picker: toolbar button, two tabs, a filter ---------- */
 var caTopics = null;
+var caVerses = null;
 var cTopicsOverlay = null;
 var cTopicsList = null;
+var cVersesList = null;
 var cTopicsFilter = null;
 var caTopicsShown = [];
+var caVersesShown = [];
 var iTopicsIndex = -1;
+var iVerseIndex = -1;
+var sPickTab = 'topics';
+
+/* The last chosen topic, verse and tab are remembered and marked on open. */
+function vTopicsRemember(sSlug)
+{
+	try { window.localStorage.setItem('vLastTopic', sSlug); } catch (e) {}
+}
+
+function vTopicsLast()
+{
+	try { return window.localStorage.getItem('vLastTopic') || ''; } catch (e) { return ''; }
+}
+
+function vVerseRemember(sId)
+{
+	try { window.localStorage.setItem('vLastVerse', sId); } catch (e) {}
+}
+
+function vVerseLast()
+{
+	try { return window.localStorage.getItem('vLastVerse') || ''; } catch (e) { return ''; }
+}
+
+function vPickTabLast()
+{
+	try
+	{
+		var sTab = window.localStorage.getItem('vLastPickerTab');
+		if(sTab === 'verses' || sTab === 'topics')
+			return sTab;
+	} catch (e) {}
+	return 'topics';
+}
 
 function vTopicsEscape(sText)
 {
@@ -4060,22 +4104,49 @@ function vTopicsStyles()
 	var cStyle = document.createElement('style');
 	cStyle.id = 'topics-style';
 	cStyle.textContent = [
-		'.topics-overlay{position:fixed;top:0;right:0;bottom:0;left:0;z-index:100000;display:none;background:rgba(0,0,0,.68);}',
-		'.topics-overlay.open{display:block;}',
-		'.topics-box{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:560px;max-width:92vw;height:80vh;display:flex;flex-direction:column;background:#1b1b16;color:#ece8df;border:1px solid #3b3a31;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.7);font-family:verdana,sans-serif;overflow:hidden;color-scheme:dark;}',
+		'.topics-overlay{position:fixed;top:0;right:0;bottom:0;left:0;z-index:100000;display:none;background:rgba(0,0,0,.68);box-sizing:border-box;overflow:hidden;}',
+		'.topics-overlay.open{display:flex;align-items:center;justify-content:center;padding:12px;}',
+		'.topics-box{position:relative;width:560px;max-width:100%;height:80%;max-height:100%;display:flex;flex-direction:column;background:#1b1b16;color:#ece8df;border:1px solid #3b3a31;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.7);font-family:verdana,sans-serif;overflow:hidden;color-scheme:dark;}',
 		'.topics-head{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-bottom:1px solid #3b3a31;font-size:15px;font-weight:bold;color:#f0e4d4;}',
 		'.topics-close{border:0;background:transparent;font-size:24px;line-height:1;cursor:pointer;color:#c9c3b7;}',
 		'.topics-close:hover{color:#fff;}',
-		'.topics-filter{margin:10px 14px;padding:8px 10px;font-size:14px;background:#26261f;color:#ece8df;border:1px solid #4d4c40;border-radius:6px;width:calc(100% - 28px);box-sizing:border-box;}',
+		'.topics-filter{margin:10px 14px;padding:8px 10px;font-size:16px;background:#26261f;color:#ece8df;border:1px solid #4d4c40;border-radius:6px;width:calc(100% - 28px);box-sizing:border-box;}',
 		'.topics-filter::placeholder{color:#8d877b;}',
 		'.topics-filter:focus{outline:2px solid #c98a4b;outline-offset:0;}',
-		'.topics-list{flex:1;overflow:auto;padding:0 6px 10px;}',
+		'.topics-list{flex:1;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch;padding:0 6px 10px;}',
 		'.topics-item{display:flex;justify-content:space-between;gap:12px;padding:8px 10px;border-radius:6px;cursor:pointer;font-size:13px;}',
 		'.topics-item:hover,.topics-item.active{background:#2f2a21;}',
 		'.topics-item .count{color:#9e988c;white-space:nowrap;}',
-		'.topics-empty{padding:14px;color:#9e988c;font-size:13px;}'
+		'.topics-empty{padding:14px;color:#9e988c;font-size:13px;}',
+		'.picker-tabs{display:flex;gap:6px;margin:10px 14px 0;}',
+		'.picker-tab{flex:1;padding:7px 10px;border:1px solid #4d4c40;border-radius:6px;background:#26261f;color:#c9c3b7;font:bold 13px verdana,sans-serif;cursor:pointer;}',
+		'.picker-tab:hover{color:#fff;}',
+		'.picker-tab.on{background:#2f2a21;border-color:#c98a4b;color:#f0e4d4;}',
+		'.verse-book{margin:10px 10px 2px;font-size:10px;font-weight:bold;letter-spacing:.14em;text-transform:uppercase;color:#c98a4b;}'
 	].join('\n');
 	document.head.appendChild(cStyle);
+}
+
+/* Keep the popup inside the visible part of the screen, also when a phone keyboard is open. */
+function vTopicsFit()
+{
+	if(!cTopicsOverlay)
+		return;
+	var iLeft = 0, iTop = 0, iWidth = window.innerWidth, iHeight = window.innerHeight;
+	var cView = window.visualViewport;
+	if(cView && cView.width)
+	{
+		iLeft = cView.offsetLeft;
+		iTop = cView.offsetTop;
+		iWidth = cView.width;
+		iHeight = cView.height;
+	}
+	cTopicsOverlay.style.left = iLeft + 'px';
+	cTopicsOverlay.style.top = iTop + 'px';
+	cTopicsOverlay.style.width = iWidth + 'px';
+	cTopicsOverlay.style.height = iHeight + 'px';
+	cTopicsOverlay.style.right = 'auto';
+	cTopicsOverlay.style.bottom = 'auto';
 }
 
 function vTopicsLoad(vCallback)
@@ -4103,6 +4174,7 @@ function vTopicsLoad(vCallback)
 function vShowTopics()
 {
 	vTopicsStyles();
+	sPickTab = vPickTabLast();
 	vTopicsLoad(vTopicsBuild);
 }
 
@@ -4115,28 +4187,282 @@ function vTopicsBuild()
 	cOverlay.className = 'topics-overlay open';
 	cOverlay.innerHTML =
 		'<div class="topics-box" role="dialog" aria-modal="true">'
-		+ '<div class="topics-head"><span>Topics</span>'
+		+ '<div class="topics-head"><span>Browse</span>'
 		+ '<button class="topics-close" type="button" aria-label="Close">&times;</button></div>'
+		+ '<div class="picker-tabs">'
+		+ '<button class="picker-tab" type="button" data-tab="topics">Topics</button>'
+		+ '<button class="picker-tab" type="button" data-tab="verses">Verses</button>'
+		+ '</div>'
 		+ '<input class="topics-filter" type="text" placeholder="Filter topics">'
-		+ '<div class="topics-list"></div>'
+		+ '<div class="topics-list" data-pane="topics"></div>'
+		+ '<div class="topics-list" data-pane="verses" hidden></div>'
 		+ '</div>';
 	document.body.appendChild(cOverlay);
 
 	cTopicsOverlay = cOverlay;
 	cTopicsFilter = cOverlay.querySelector('.topics-filter');
-	cTopicsList = cOverlay.querySelector('.topics-list');
-	cOverlay.querySelector('.topics-close').onclick = vCloseTopics;
-	// The box stays open until a topic is chosen or the close button is used.
+	cTopicsList = cOverlay.querySelector('[data-pane="topics"]');
+	cVersesList = cOverlay.querySelector('[data-pane="verses"]');
+	cOverlay.querySelector('.topics-close').onclick = vTopicsCancel;
+	var caTabs = cOverlay.querySelectorAll('.picker-tab');
+	for(var i = 0; i < caTabs.length; i++)
+	{
+		caTabs[i].onclick = (function(sTab){
+			return function(){ vPickTabSet(sTab, true); };
+		})(caTabs[i].getAttribute('data-tab'));
+	}
+	// The box stays open until a topic or a verse is chosen, or the close button is used.
 	cOverlay.addEventListener('click', function(e){ if(e.target === cOverlay) cTopicsFilter.focus(); });
 	cOverlay.addEventListener('keydown', function(e){
 		if(e.key === 'Escape'){ e.preventDefault(); cTopicsFilter.focus(); }
-		else if(e.key === 'ArrowDown'){ e.preventDefault(); vTopicsMove(1); }
-		else if(e.key === 'ArrowUp'){ e.preventDefault(); vTopicsMove(-1); }
-		else if(e.key === 'Enter'){ e.preventDefault(); vTopicsOpenSelected(); }
+		else if(e.key === 'ArrowDown'){ e.preventDefault(); vPickMove(1); }
+		else if(e.key === 'ArrowUp'){ e.preventDefault(); vPickMove(-1); }
+		else if(e.key === 'Enter'){ e.preventDefault(); vPickOpenSelected(); }
 	});
-	cTopicsFilter.addEventListener('input', vTopicsFill);
-	vTopicsFill();
+	cTopicsFilter.addEventListener('input', vPickFill);
+	if(window.visualViewport)
+	{
+		window.visualViewport.addEventListener('resize', vTopicsFit);
+		window.visualViewport.addEventListener('scroll', vTopicsFit);
+	}
+	window.addEventListener('resize', vTopicsFit);
+	vTopicsFit();
+	vPickTabSet(sPickTab, true);
 	cTopicsFilter.focus();
+	// The phone keyboard shrinks the visible area, so fit the popup again after it opens.
+	setTimeout(vTopicsFit, 300);
+}
+
+/* The two tabs share the filter field. A tab is remembered for the next open. */
+function vPickTabSet(sTab, bFill)
+{
+	if(!cTopicsOverlay)
+		return;
+	sPickTab = (sTab === 'verses') ? 'verses' : 'topics';
+	try { window.localStorage.setItem('vLastPickerTab', sPickTab); } catch (e) {}
+	var caTabs = cTopicsOverlay.querySelectorAll('.picker-tab');
+	for(var i = 0; i < caTabs.length; i++)
+	{
+		var bOn = caTabs[i].getAttribute('data-tab') === sPickTab;
+		caTabs[i].className = bOn ? 'picker-tab on' : 'picker-tab';
+	}
+	if(cTopicsList)
+		cTopicsList.hidden = (sPickTab !== 'topics');
+	if(cVersesList)
+		cVersesList.hidden = (sPickTab !== 'verses');
+	if(cTopicsFilter)
+		cTopicsFilter.placeholder = (sPickTab === 'verses') ? 'Filter verses' : 'Filter topics';
+	if(!bFill)
+		return;
+	if(cTopicsFilter)
+		cTopicsFilter.value = '';
+	vPickFill();
+	/* Mark the remembered item of this tab. */
+	if(sPickTab === 'verses')
+		vVersesSelectLast();
+	else
+		vTopicsSelectLast();
+	if(cTopicsFilter)
+		cTopicsFilter.focus();
+}
+
+function vPickFill()
+{
+	if(!cTopicsOverlay)
+		return;
+	if(sPickTab === 'verses')
+	{
+		vVersesLoad(function(){ if(cTopicsOverlay) vVersesFill(); });
+		return;
+	}
+	vTopicsFill();
+}
+
+function vPickMove(iDelta)
+{
+	if(sPickTab === 'verses')
+		vVersesMove(iDelta);
+	else
+		vTopicsMove(iDelta);
+}
+
+function vPickOpenSelected()
+{
+	if(sPickTab === 'verses')
+		vVersesOpenSelected();
+	else
+		vTopicsOpenSelected();
+}
+
+function vVersesLoad(vCallback)
+{
+	if(caVerses)
+	{
+		vCallback();
+		return;
+	}
+	var cScript = document.createElement('script');
+	cScript.src = '../topics/verses.js';
+	cScript.onload = function()
+	{
+		caVerses = (typeof caVerseList !== 'undefined') ? caVerseList : [];
+		vCallback();
+	};
+	cScript.onerror = function()
+	{
+		caVerses = [];
+		vCallback();
+	};
+	document.head.appendChild(cScript);
+}
+
+/* A filter on "psalm 23" must also find "Psalms 23:1". */
+function vVersePlain(sText)
+{
+	return String(sText == null ? '' : sText).toLowerCase().replace(/psalms/g, 'psalm')
+		.replace(/^\s+|\s+$/g, '');
+}
+
+/* The list keeps the order of the Bible books and shows a heading for each book. */
+function vVersesFill()
+{
+	iVerseIndex = -1;
+	caVersesShown = [];
+	if(!cVersesList)
+		return;
+	if(!caVerses || !caVerses.length)
+	{
+		cVersesList.innerHTML = '<div class="topics-empty">No verse list found. Run build_verses.py, '
+			+ 'then copy verses.js into site/topics.</div>';
+		return;
+	}
+	var sFilter = vVersePlain(cTopicsFilter.value);
+	for(var i = 0; i < caVerses.length; i++)
+	{
+		var oVerse = caVerses[i];
+		if(sFilter && vVersePlain(oVerse.title + ' ' + oVerse.ref + ' ' + oVerse.book).indexOf(sFilter) === -1)
+			continue;
+		caVersesShown.push(oVerse);
+	}
+	if(!caVersesShown.length)
+	{
+		cVersesList.innerHTML = '<div class="topics-empty">No verse matches that text.</div>';
+		return;
+	}
+	var sHtml = '';
+	var sBook = '';
+	for(var j = 0; j < caVersesShown.length; j++)
+	{
+		var cEach = caVersesShown[j];
+		if(cEach.book !== sBook)
+		{
+			sBook = cEach.book;
+			sHtml += '<div class="verse-book">' + vTopicsEscape(sBook) + '</div>';
+		}
+		sHtml += '<div class="topics-item verse-item" data-id="' + vTopicsEscape(cEach.id) + '">'
+			+ '<span>' + vTopicsEscape(cEach.title) + '</span>'
+			+ '<span class="count">' + vTopicsEscape(cEach.ref) + '</span>'
+			+ '</div>';
+	}
+	cVersesList.innerHTML = sHtml;
+
+	var caItems = cVersesList.querySelectorAll('.verse-item');
+	for(var k = 0; k < caItems.length; k++)
+	{
+		caItems[k].onclick = (function(sId){
+			return function(){ vVerseOpen(sId); };
+		})(caItems[k].getAttribute('data-id'));
+	}
+}
+
+function vVersesSelectLast()
+{
+	var sLast = vVerseLast();
+	if(!sLast || !cVersesList)
+		return;
+	var caItems = cVersesList.querySelectorAll('.verse-item');
+	for(var i = 0; i < caItems.length; i++)
+	{
+		if(caItems[i].getAttribute('data-id') !== sLast)
+			continue;
+		iVerseIndex = i;
+		caItems[i].className = 'topics-item verse-item active';
+		var cBox = cVersesList.getBoundingClientRect();
+		var cItem = caItems[i].getBoundingClientRect();
+		cVersesList.scrollTop += (cItem.top - cBox.top) - (cBox.height / 2 - cItem.height / 2);
+		return;
+	}
+}
+
+function vVersesMove(iDelta)
+{
+	if(!caVersesShown.length || !cVersesList)
+		return;
+	iVerseIndex += iDelta;
+	if(iVerseIndex < 0)
+		iVerseIndex = 0;
+	if(iVerseIndex > caVersesShown.length - 1)
+		iVerseIndex = caVersesShown.length - 1;
+	var caItems = cVersesList.querySelectorAll('.verse-item');
+	for(var i = 0; i < caItems.length; i++)
+	{
+		if(i === iVerseIndex)
+		{
+			caItems[i].className = 'topics-item verse-item active';
+			caItems[i].scrollIntoView({block: 'nearest'});
+		}
+		else
+			caItems[i].className = 'topics-item verse-item';
+	}
+}
+
+function vVersesOpenSelected()
+{
+	if(iVerseIndex >= 0 && iVerseIndex < caVersesShown.length)
+		vVerseOpen(caVersesShown[iVerseIndex].id);
+}
+
+function vVerseFind(sId)
+{
+	if(!caVerses)
+		return null;
+	for(var i = 0; i < caVerses.length; i++)
+	{
+		if(caVerses[i].id === sId)
+			return caVerses[i];
+	}
+	return null;
+}
+
+/* A chosen verse opens its source article in the middle panel. */
+function vVerseOpen(sId)
+{
+	var oVerse = vVerseFind(sId);
+	vVerseRemember(sId);
+	vCloseTopics();
+
+	var sUrl = '../topics/source.html#' + encodeURIComponent(sId);
+	var cFrame = document.getElementById('mainCenter');
+	if(!cFrame)
+	{
+		window.open(sUrl, '_blank');
+		return;
+	}
+	if(audio && audio.playing)
+	{
+		audio.pause();
+		cWestInnerLayout.getRegion('south').hide();
+	}
+	sMode = '';
+	cFrame.src = sUrl;
+	sOldCenterFileName = cFrame.src;
+	bShowBible = false;
+	if(cCenterPanel)
+	{
+		cCenterPanel.setTitle('<b>Verse</b>'
+			+ (oVerse && oVerse.ref ? ' - ' + vTopicsEscape(oVerse.ref) : '')
+			+ ' - <font size=4>' + vTopicsEscape(oVerse ? oVerse.title : sId) + '</font>');
+	}
 }
 
 function vTopicsFill()
@@ -4183,6 +4509,28 @@ function vTopicsFill()
 	}
 }
 
+function vTopicsSelectLast()
+{
+	var sLast = vTopicsLast();
+	if(!sLast || !caTopicsShown.length)
+		return;
+	var caItems = cTopicsList.querySelectorAll('.topics-item');
+	for(var i = 0; i < caTopicsShown.length; i++)
+	{
+		if(caTopicsShown[i].slug !== sLast)
+			continue;
+		iTopicsIndex = i;
+		if(caItems[i])
+		{
+			caItems[i].className = 'topics-item active';
+			var cBox = cTopicsList.getBoundingClientRect();
+			var cItem = caItems[i].getBoundingClientRect();
+			cTopicsList.scrollTop += (cItem.top - cBox.top) - (cBox.height / 2 - cItem.height / 2);
+		}
+		return;
+	}
+}
+
 function vTopicsMove(iDelta)
 {
 	if(!caTopicsShown.length)
@@ -4226,6 +4574,7 @@ function vTopicsName(sSlug)
 function vTopicsOpen(sSlug)
 {
 	var sName = vTopicsName(sSlug);
+	vTopicsRemember(sSlug);
 	vCloseTopics();
 
 	var cFrame = document.getElementById('mainCenter');
@@ -4247,14 +4596,338 @@ function vTopicsOpen(sSlug)
 		cCenterPanel.setTitle('<b>Topic</b> - <font size=4>' + vTopicsEscape(sName) + '</font>');
 }
 
+/* The toolbar button is a toggle. On shows the picker. Off puts the Bible
+   view back in the middle panel. */
+var oTopicsCenter = null;
+var cTopicsButton = null;
+
+function vTopicsBtn(bOn)
+{
+	try
+	{
+		var cButton = cTopicsButton;
+		if(!cButton && typeof Ext !== 'undefined' && Ext.getCmp)
+			cButton = Ext.getCmp('topics');
+		if(!cButton)
+			return;
+		if(typeof cButton.toggle === 'function')
+			cButton.toggle(!!bOn, true);
+		else
+		{
+			cButton.pressed = !!bOn;
+			if(cButton.el)
+				cButton.el.toggleClass('x-btn-pressed', !!bOn);
+		}
+	}
+	catch (e) {}
+}
+
+/* Remember the middle panel only once, when the browsing starts. */
+function vCenterSave()
+{
+	if(oTopicsCenter)
+		return;
+	var cFrame = document.getElementById('mainCenter');
+	if(!cFrame)
+		return;
+	oTopicsCenter = {
+		src: cFrame.src,
+		title: (cCenterPanel && cCenterPanel.title) ? cCenterPanel.title : '',
+		mode: sMode,
+		bible: bShowBible,
+		old: sOldCenterFileName
+	};
+}
+
+function vCenterRestore()
+{
+	var oSaved = oTopicsCenter;
+	oTopicsCenter = null;
+	if(!oSaved)
+		return;
+	var cFrame = document.getElementById('mainCenter');
+	if(cFrame && oSaved.src && cFrame.src !== oSaved.src)
+		cFrame.src = oSaved.src;
+	sOldCenterFileName = oSaved.old || '';
+	sMode = oSaved.mode || '';
+	bShowBible = !!oSaved.bible;
+	if(cCenterPanel && oSaved.title)
+		cCenterPanel.setTitle(oSaved.title);
+}
+
+function vTopicsToggle(bPressed)
+{
+	if(bPressed)
+	{
+		vCenterSave();
+		vTopicsBtn(true);
+		vShowTopics();
+		return;
+	}
+	vCloseTopics();
+	vCenterRestore();
+	vTopicsBtn(false);
+}
+
+function vTopicsCancel()
+{
+	vTopicsToggle(false);
+}
+
 function vCloseTopics()
 {
+	if(window.visualViewport)
+	{
+		window.visualViewport.removeEventListener('resize', vTopicsFit);
+		window.visualViewport.removeEventListener('scroll', vTopicsFit);
+	}
+	window.removeEventListener('resize', vTopicsFit);
 	if(cTopicsOverlay && cTopicsOverlay.parentNode)
 		cTopicsOverlay.parentNode.removeChild(cTopicsOverlay);
 	cTopicsOverlay = null;
 	cTopicsList = null;
+	cVersesList = null;
 	cTopicsFilter = null;
 	iTopicsIndex = -1;
+	iVerseIndex = -1;
+	caTopicsShown = [];
+	caVersesShown = [];
+}
+
+
+/* ---------- Font size of the three panels ---------- */
+/* The right panel has one frame for each tab. */
+var caFontEastFrames = ['mainNotesEastCenter', 'mainNoteEastCenter', 'mainParallelEastCenter',
+	'mainCrossRefEastCenter', 'mainLexiconEastCenter', 'mainCommentaryEastCenter',
+	'mainTopicEastCenter', 'mainKnowlegeEastCenter', 'mainSearchEastCenter',
+	'mainOtherEastCenter', 'mainStrongEastCenter', 'mainSourceEastCenter'];
+
+/* The shift moves the buttons to the right on the title bar. */
+var caFontPanels = [
+	{key: 'vCenterFont', value: 0, frames: ['mainCenter'], box: null, onHead: true, shift: 70},
+	{key: 'vWestFont', value: 0, frames: ['mainWestCenter'], box: null, onHead: true, shift: 30},
+	{key: 'vEastFont', value: 0, frames: caFontEastFrames, box: null, onHead: true, shift: 30}
+];
+
+function vFontRead(oPanel)
+{
+	if(oPanel.value)
+		return oPanel.value;
+	var iValue = 0;
+	try { iValue = parseInt(window.localStorage.getItem(oPanel.key), 10); } catch (e) {}
+	if(!iValue || isNaN(iValue))
+		iValue = 100;
+	if(iValue < 70)
+		iValue = 70;
+	if(iValue > 200)
+		iValue = 200;
+	oPanel.value = iValue;
+	return iValue;
+}
+
+function vFontSave(oPanel, iValue)
+{
+	oPanel.value = iValue;
+	try { window.localStorage.setItem(oPanel.key, String(iValue)); } catch (e) {}
+}
+
+/* The pages come from other folders, so each frame is scaled. The frame is made
+   bigger again by the same amount and the panel body clips the rest. So the panel
+   keeps its size and shows no scrollbar. */
+function vFontApply(oPanel)
+{
+	var fZoom = vFontRead(oPanel) / 100;
+	for(var i = 0; i < oPanel.frames.length; i++)
+		vFontSize(oPanel, document.getElementById(oPanel.frames[i]), fZoom);
+}
+
+function vFontSize(oPanel, cFrame, fZoom)
+{
+	if(!cFrame || !cFrame.parentNode)
+		return;
+	var cBody = cFrame.parentNode;
+	var iWidth = cBody.clientWidth;
+	var iHeight = cBody.clientHeight;
+	if(!iWidth || !iHeight)
+		return;
+	cBody.style.overflow = 'hidden';
+	cFrame.style.zoom = '';
+	cFrame.style.boxSizing = 'border-box';
+	cFrame.style.transformOrigin = 'top left';
+	if(fZoom === 1)
+	{
+		cFrame.style.transform = '';
+		cFrame.style.width = iWidth + 'px';
+		cFrame.style.height = iHeight + 'px';
+	}
+	else
+	{
+		cFrame.style.transform = 'scale(' + fZoom + ')';
+		cFrame.style.width = Math.round(iWidth / fZoom) + 'px';
+		cFrame.style.height = Math.round(iHeight / fZoom) + 'px';
+	}
+}
+
+/* The bar with the title of a panel, just above the frame. A panel can sit in
+   one or more other panels, so the nearest bar that is on screen wins. */
+function vFontHeader(cFrame)
+{
+	var cEl = cFrame.parentNode;
+	var cOuter = null;
+	var cBest = null;
+	var iBest = -99999;
+	for(var i = 0; i < 8 && cEl && cEl.nodeType === 1; i++, cEl = cEl.parentNode)
+	{
+		if(!cOuter && cEl.getBoundingClientRect)
+			cOuter = cEl.getBoundingClientRect();
+		for(var j = 0; j < cEl.children.length; j++)
+		{
+			var cHead = cEl.children[j];
+			var sCls = ' ' + (cHead.className || '') + ' ';
+			if(sCls.indexOf(' x-layout-panel-hd ') < 0)
+				continue;
+			var cRect = cHead.getBoundingClientRect();
+			if(!cRect.width || !cRect.height)
+				continue;
+			/* The bar must be just above the frame. */
+			if(cRect.bottom > cOuter.top + 4 || cRect.bottom < cOuter.top - 60)
+				continue;
+			if(cRect.bottom > iBest)
+			{
+				iBest = cRect.bottom;
+				cBest = cHead;
+			}
+		}
+	}
+	return cBest;
+}
+
+/* Put the buttons at the top right corner of the panel that is on screen. */
+function vFontPlaceOn(oPanel)
+{
+	if(!oPanel.box)
+		return;
+	var cPlace = null;
+	var cFrame = null;
+	for(var i = 0; i < oPanel.frames.length; i++)
+	{
+		var cTry = document.getElementById(oPanel.frames[i]);
+		if(!cTry || !cTry.parentNode)
+			continue;
+		var cRect = cTry.parentNode.getBoundingClientRect();
+		if(cRect && cRect.width)
+		{
+			cPlace = cTry.parentNode;
+			cFrame = cTry;
+			break;
+		}
+	}
+	if(!cPlace)
+		return;
+	var cBox = cPlace.getBoundingClientRect();
+	var iRight = cBox.right - 6;
+	var iTop = cBox.top + 6;
+	/* The left and middle panels: the buttons go on the title bar. */
+	if(oPanel.onHead)
+	{
+		var cHead = vFontHeader(cFrame);
+		var cHeadBox = cHead ? cHead.getBoundingClientRect() : null;
+		if(cHeadBox && cHeadBox.width && cHeadBox.height)
+		{
+			var iTools = 0;
+			for(var j = 0; j < cHead.children.length; j++)
+			{
+				var sCls = ' ' + (cHead.children[j].className || '') + ' ';
+				if(sCls.indexOf(' x-layout-panel-hd-tools ') >= 0)
+					iTools = cHead.children[j].offsetWidth;
+			}
+			iRight = cHeadBox.right - iTools - 6;
+			iTop = cHeadBox.top + Math.round((cHeadBox.height - oPanel.box.offsetHeight) / 2);
+		}
+	}
+	/* Keep the box inside the panel. */
+	iRight += oPanel.shift || 0;
+	var iMax = document.documentElement.clientWidth - 2;
+	if(cBox.right && cBox.right < iMax)
+		iMax = cBox.right - 2;
+	if(iRight > iMax)
+		iRight = iMax;
+	var iLeft = iRight - oPanel.box.offsetWidth;
+	if(iLeft < cBox.left + 4)
+		iLeft = cBox.left + 4;
+	oPanel.box.style.left = Math.round(iLeft) + 'px';
+	oPanel.box.style.top = Math.round(iTop) + 'px';
+}
+
+function vFontPlaceAll()
+{
+	for(var i = 0; i < caFontPanels.length; i++)
+	{
+		vFontApply(caFontPanels[i]);
+		vFontPlaceOn(caFontPanels[i]);
+	}
+}
+
+function vFontStep(oPanel, iDelta)
+{
+	var iValue = vFontRead(oPanel) + iDelta;
+	if(iValue < 70)
+		iValue = 70;
+	if(iValue > 200)
+		iValue = 200;
+	vFontSave(oPanel, iValue);
+	vFontPlaceAll();
+}
+
+function vFontStyle()
+{
+	if(document.getElementById('font-box-style'))
+		return;
+	var cStyle = document.createElement('style');
+	cStyle.id = 'font-box-style';
+	cStyle.textContent = '.v-font-box{position:fixed;z-index:90000;display:flex;gap:4px;padding:3px;border-radius:6px;'
+		+ 'background:rgba(24,24,19,.85);border:1px solid #4a4940;box-shadow:0 2px 8px rgba(0,0,0,.4);}'
+		+ '.v-font-box button{width:24px;height:22px;margin:0;padding:0;border:0;border-radius:4px;background:#3a3a32;'
+		+ 'color:#ece8df;font:bold 15px/1 Verdana,Arial,sans-serif;cursor:pointer;}'
+		+ '.v-font-box button:hover{background:#57574a;color:#fff;}'
+		+ '.v-font-box button:active{background:#6a6a58;}';
+	document.head.appendChild(cStyle);
+}
+
+function vFontBuild()
+{
+	vFontStyle();
+	for(var i = 0; i < caFontPanels.length; i++)
+	{
+		var oPanel = caFontPanels[i];
+		vFontApply(oPanel);
+		if(oPanel.box)
+			continue;
+		var cBox = document.createElement('div');
+		cBox.className = 'v-font-box';
+		cBox.innerHTML = '<button type="button" title="Smaller text">&minus;</button>'
+			+ '<button type="button" title="Bigger text">+</button>';
+		document.body.appendChild(cBox);
+		oPanel.box = cBox;
+		cBox.querySelectorAll('button')[0].onclick = (function(oEach){
+			return function(){ vFontStep(oEach, -10); };
+		})(oPanel);
+		cBox.querySelectorAll('button')[1].onclick = (function(oEach){
+			return function(){ vFontStep(oEach, 10); };
+		})(oPanel);
+	}
+	vFontPlaceAll();
+	// The panels are drawn after the load event, so place the buttons again.
+	setTimeout(vFontPlaceAll, 400);
+	setTimeout(vFontPlaceAll, 1200);
+}
+
+if(window.addEventListener)
+{
+	window.addEventListener('load', function(){ setTimeout(vFontBuild, 600); });
+	window.addEventListener('resize', function(){ vFontPlaceAll(); setTimeout(vFontPlaceAll, 200); });
+	// A new tab or a new page can change the panel size, so fit and place again.
+	document.addEventListener('click', function(){ setTimeout(vFontPlaceAll, 80); });
 }
 
 
@@ -4348,6 +5021,8 @@ function vHideSourceTab()
 
 function vShowSource(sId, sTitle)
 {
+	// The reader app cannot load a page with "?id=" on a phone, so the id goes after "#".
+	var sUrl = '../topics/source.html#' + encodeURIComponent(sId);
 	var cFrame = document.getElementById('mainSourceEastCenter');
 	if (!cFrame)
 		return;
@@ -4355,7 +5030,7 @@ function vShowSource(sId, sTitle)
 	bSourceTabShown = true;
 	try { cMainLayout.getRegion('east').expand(); } catch (e) {}
 	try { cTabs.unhideTab('mainSourceEastCenter'); } catch (e) {}
-	cFrame.src = '../topics/source.html?id=' + encodeURIComponent(sId);
+	cFrame.src = sUrl;
 	var cTab = vFindTab(cTabs, 'mainSourceEastCenter');
 	if (cTab)
 	{
