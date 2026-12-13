@@ -768,8 +768,9 @@ function vChangeBookChapter(iInBookIndex, iInChapterIndex, bOpen)
 		if(saUnderlined.indexOf(sEachBook) != -1)
 			sItem = "<u>" + sItem + "</u>";
 			
+		/* Light blue, because pure blue is hard to read on the dark background. */
 		if(saBlue.indexOf(sEachBook) != -1)
-			sItem = "<font color=blue>" + sItem + "</font>";
+			sItem = "<font color=#80d4ff>" + sItem + "</font>";
 		//if(saBold.indexOf(sEachBook) != -1)
 		//	sItem = "<b>" + sItem + "</b>";
 			
@@ -4805,6 +4806,33 @@ function vFontSize(oPanel, cFrame, fZoom)
 
 /* The bar with the title of a panel, just above the frame. A panel can sit in
    one or more other panels, so the nearest bar that is on screen wins. */
+/* A frame keeps the size it got before the panel changed size, so the right and
+   the bottom of the page are cut off. Make the frame fill its panel again. */
+function vFrameFit(cFrame)
+{
+	if(!cFrame || !cFrame.parentNode || !cFrame.id)
+		return;
+	for(var i = 0; i < caFontPanels.length; i++)
+	{
+		var oPanel = caFontPanels[i];
+		for(var j = 0; j < oPanel.frames.length; j++)
+		{
+			if(oPanel.frames[j] === cFrame.id)
+			{
+				vFontSize(oPanel, cFrame, vFontRead(oPanel) / 100);
+				return;
+			}
+		}
+	}
+}
+
+/* The panel can grow or shrink just after the load, so fit again later. */
+function vFrameFitLater(cFrame)
+{
+	setTimeout(function(){ vFrameFit(cFrame); }, 300);
+	setTimeout(function(){ vFrameFit(cFrame); }, 1200);
+}
+
 function vFontHeader(cFrame)
 {
 	var cEl = cFrame.parentNode;
@@ -5042,12 +5070,21 @@ function vAbsUrl(sUrl)
 
 function vFrameHash(cFrame, sHash)
 {
+	var bHash = false;
 	try
 	{
 		if(cFrame.contentWindow.location.hash !== '#' + sHash)
 			cFrame.contentWindow.location.hash = sHash;
+		bHash = true;
 	}
-	catch (e) {}
+	catch (e) { bHash = false; }
+	/* A page that opens from disk (file://) has another origin, so the app cannot
+	   set its hash. Send the id as a message too. The page keeps the same id. */
+	if(!bHash)
+	{
+		try { cFrame.contentWindow.postMessage('source:' + sHash, '*'); }
+		catch (e) {}
+	}
 }
 
 function vFrameLoad(cFrame, sUrl)
@@ -5061,21 +5098,27 @@ function vFrameLoad(cFrame, sUrl)
 	try { sNow = String(cFrame.src || '').split('#')[0]; } catch (e) {}
 	if(sNow && sNow === vAbsUrl(sBase))
 	{
+		vFrameFit(cFrame);
 		if(sHash)
 			vFrameHash(cFrame, sHash);
 		return;
 	}
-	if(sHash)
+	var cOnce = function()
 	{
-		var cOnce = function()
+		cFrame.removeEventListener('load', cOnce);
+		/* The panel changes size when the page shows, so fit the frame again. */
+		vFrameFit(cFrame);
+		vFrameFitLater(cFrame);
+		if(sHash)
 		{
-			cFrame.removeEventListener('load', cOnce);
 			vFrameHash(cFrame, sHash);
 			setTimeout(function(){ vFrameHash(cFrame, sHash); }, 300);
-		};
-		cFrame.addEventListener('load', cOnce);
-	}
+		}
+	};
+	cFrame.addEventListener('load', cOnce);
 	cFrame.src = sBase;
+	/* The load event may not fire for a page that is already in the cache. */
+	vFrameFitLater(cFrame);
 }
 
 function vFindTab(cTabs, sId)
